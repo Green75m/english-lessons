@@ -1,0 +1,72 @@
+{
+  "title": "Lesson 4: Incoterms & Trade Terms",
+  "vocab": [
+    ["Incoterms", "/ˈɪnkəʊtɜːmz/", "Международные правила толкования торговых терминов"],
+    ["FOB (Free On Board)", "/ef əʊ biː/", "ФОБ (свободно на борту судна)"],
+    ["CIF (Cost, Insurance, Freight)", "/sɪf/", "СИФ (стоимость, страхование и фрахт)"],
+    ["risk transfer", "/rɪsk ˈtrænsfɜː/", "переход рисков"],
+    ["freight forwarder", "/freɪt ˈfɔːwədə/", "экспедитор (организатор перевозки)"],
+    ["customs clearance", "/ˈkʌstəmz ˈklɪərəns/", "таможенная очистка"],
+    ["port of loading", "/pɔːt əv ˈləʊdɪŋ/", "порт погрузки"],
+    ["port of discharge", "/pɔːt əv dɪsˈtʃɑːdʒ/", "порт выгрузки"],
+    ["title of goods", "/ˈtaɪtl əv ɡʊdz/", "право собственности на товар"],
+    ["to bear costs", "/beə kɒsts/", "нести расходы"],
+    ["vessel nomination", "/ˈvesl ˌnɒmɪˈneɪʃən/", "номинация судна (выбор судна покупателем)"],
+    ["demurrage", "/dɪˈmʌrɪdʒ/", "демередж (штраф за простой судна)"]
+  ],
+  "phrases": [
+    ["«Under FOB, the risk transfers when the cargo is on board.»", "«По условиям FOB риск переходит, когда груз находится на борту судна»."],
+    ["«CIF means the seller pays for cost, insurance, and freight.»", "«CIF означает, что продавец оплачивает стоимость, страховку и фрахт»."],
+    ["«Who is responsible for customs clearance?»", "«Кто несет ответственность за таможенную очистку?»"],
+    ["«We need to avoid demurrage charges.»", "«Нам нужно избежать штрафов за простой судна»."]
+  ],
+  "dialogue": [
+    ["Buyer", "We are reviewing your offer for the copper concentrate. Are you quoting on a FOB or CIF basis?"],
+    ["You", "We usually sell on a CIF basis. We will bear the cost of freight and insurance to the port of discharge."],
+    ["Buyer", "If it's CIF, you are responsible for booking the vessel. But when exactly does the risk transfer to us?"],
+    ["You", "Under CIF, the risk transfers to you at the port of loading, as soon as the cargo is on board the vessel."],
+    ["Buyer", "Understood. And who handles the customs clearance at our end?"],
+    ["You", "You will be responsible for import customs clearance and any local port charges. We will handle the export clearance."],
+    ["Buyer", "Agreed. Please make sure the vessel nomination is sent to us early to avoid any demurrage."]
+  ],
+  "reading": "<p>In international commodity trading, understanding <b>Incoterms</b> (International Commercial Terms) is absolutely essential. They define the responsibilities of buyers and sellers regarding the delivery of goods, <b>risk transfer</b>, and who <b>bears costs</b>.</p><p>Two of the most common terms used in metals trading are <b>FOB (Free On Board)</b> and <b>CIF (Cost, Insurance, Freight)</b>. </p><p>Under <b>FOB</b>, the seller delivers the goods onto the <b>vessel</b> nominated by the buyer at the <b>port of loading</b>. The risk transfers to the buyer once the cargo is on board. The buyer is responsible for booking the ship and paying the main freight. </p><p>Under <b>CIF</b>, the seller has more responsibility. The seller must arrange and pay for the main carriage (freight) and insurance up to the <b>port of discharge</b>. However, it is crucial to understand that under CIF, the <b>risk transfer</b> still happens at the port of loading, not at the destination. The seller does not guarantee that the goods will arrive safely, only that they were shipped safely.</p><p>Both terms require the seller to handle export <b>customs clearance</b>, while the buyer handles import clearance. The <b>title of goods</b> is usually transferred via the <b>bill of lading</b>. A <b>freight forwarder</b> is often hired to manage the complex logistics. Finally, traders must be very careful with timing to avoid <b>demurrage</b>—heavy penalties for keeping a ship waiting at the port.</p>",
+  "translation": "<p>В международной торговле сырьевыми товарами понимание <b>Инкотермс</b> (Международных коммерческих терминов) абсолютно необходимо. Они определяют обязанности покупателей и продавцов относительно поставки товаров, <b>перехода рисков</b> и того, кто <b>несет расходы</b>.</p><p>Два наиболее распространенных термина в торговле металлами — это <b>FOB (Свободно на борту)</b> и <b>CIF (Стоимость, страхование, фрахт)</b>.</p><p>По условиям <b>FOB</b> продавец доставляет товар на <b>судно</b>, номинированное покупателем в <b>порту погрузки</b>. Риск переходит к покупателю, как только груз оказывается на борту. Покупатель отвечает за бронирование судна и оплату основного фрахта.</p><p>По условиям <b>CIF</b> на продавце лежит больше ответственности. Продавец должен организовать и оплатить основную перевозку (фрахт) и страхование до <b>порта выгрузки</b>. Однако крайне важно понимать, что по CIF <b>переход рисков</b> все равно происходит в порту погрузки, а не в пункте назначения. Продавец не гарантирует, что товар прибудет в целости, он гарантирует лишь, что товар был безопасно отгружен.</p><p>Оба термина требуют от продавца оформления экспортной <b>таможенной очистки</b>, а покупатель занимается импортной. <b>Право собственности на товар</b> обычно передается через <b>коносамент</b>. Для управления сложной логистикой часто нанимают <b>экспедитора</b>. И, наконец, трейдеры должны быть очень осторожны со сроками, чтобы избежать <b>демереджа</b> — крупных штрафов за простой судна в порту.</p>",
+  "exercises": {
+    "A": { "note": "Incoterms · FOB · CIF · risk transfer · customs clearance · port of loading · port of discharge · demurrage", "items": [
+      ["The rules defining trade terms are called ___.", "Incoterms"],
+      ["Under ___, the seller pays for freight and insurance.", "CIF"],
+      ["Under ___, the buyer arranges the main carriage.", "FOB"],
+      ["The moment the risk moves from seller to buyer is called ___.", "risk transfer"],
+      ["The place where goods are loaded onto the ship is the ___.", "port of loading"],
+      ["The place where goods are unloaded is the ___.", "port of discharge"],
+      ["Paying a penalty for a ship waiting too long is called ___.", "demurrage"],
+      ["Handling taxes and regulations at the border is ___.", "customs clearance"]
+    ]},
+    "B": { "items": [
+      ["По условиям FOB риск переходит на борту судна.", "Under FOB, the risk transfers on board the vessel."],
+      ["CIF включает стоимость, страхование и фрахт.", "CIF includes cost, insurance, and freight."],
+      ["Продавец оплачивает экспортную таможенную очистку.", "The seller pays for export customs clearance."],
+      ["Мы хотим избежать штрафов за простой судна.", "We want to avoid demurrage charges."],
+      ["Коносамент подтверждает право собственности.", "The bill of lading confirms the title of goods."]
+    ]},
+    "C": [
+      { "q": "What does FOB stand for?", "options": ["Free On Board", "Freight Over Board", "Full Overseas Box"], "answer": "Free On Board" },
+      { "q": "Under CIF, who pays for the main freight?", "options": ["the seller", "the buyer", "the forwarder"], "answer": "the seller" },
+      { "q": "Under CIF, when does the risk transfer to the buyer?", "options": ["at the port of loading", "at the port of discharge", "when the ship arrives"], "answer": "at the port of loading" },
+      { "q": "What is a penalty for a ship waiting at port?", "options": ["demurrage", "surcharge", "freight"], "answer": "demurrage" },
+      { "q": "Who usually arranges the complex logistics?", "options": ["freight forwarder", "smelter", "buyer"], "answer": "freight forwarder" }
+    ],
+    "tf": [
+      ["Incoterms define who pays for what.", true],
+      ["Under FOB, the seller pays for the main shipping freight.", false],
+      ["Risk transfer under CIF happens at the destination port.", false],
+      ["The buyer is responsible for import customs clearance.", true],
+      ["Demurrage is a good thing for traders.", false]
+    ],
+    "cards": [
+      ["Incoterms", "правила Инкотермс"], ["FOB", "ФОБ (свободно на борту)"], ["CIF", "СИФ (стоимость, страхование, фрахт)"],
+      ["risk transfer", "переход рисков"], ["freight forwarder", "экспедитор"], ["customs clearance", "таможенная очистка"],
+      ["demurrage", "демередж (штраф за простой)"], ["port of loading", "порт погрузки"]
+    ]
+  }
+}
