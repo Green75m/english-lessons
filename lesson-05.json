@@ -1,0 +1,69 @@
+{
+  "title": "Lesson 5: Pricing, TC/RC & Penalties",
+  "vocab": [
+    ["TC/RC", "/tiː siː / ɑː siː/", "плата за переработку и рафинирование (Treatment/Refining Charges)"],
+    ["smelter", "/ˈsmeltə/", "плавильный завод"],
+    ["payable ratio", "/ˈpeɪəbl ˈreɪʃiəʊ/", "коэффициент оплаты (процент металла, который оплачивается)"],
+    ["penalty", "/ˈpenəlti/", "штраф (за превышение примесей)"],
+    ["arsenic", "/ˈɑːsənɪk/", "мышьяк (вредная примесь)"],
+    ["quotation", "/kwəʊˈteɪʃn/", "котировка (цена на бирже)"],
+    ["spot price", "/spɒt praɪs/", "спотовая цена (цена на текущий момент)"],
+    ["LME (London Metal Exchange)", "/el em iː/", "Лондонская биржа металлов"],
+    ["by-product", "/ˈbaɪ prɒdʌkt/", "побочный продукт (например, золото в медном концентрате)"],
+    ["deduction", "/dɪˈdʌkʃn/", "вычет, удержание"],
+    ["to fluctuate", "/ˈflʌktʃueɪt/", "колебаться (о ценах)"],
+    ["benchmark", "/ˈbentʃmɑːk/", "эталон, ориентир"]
+  ],
+  "phrases": [
+    ["«The price is based on the LME quotation.»", "«Цена основана на котировке Лондонской биржи металлов»."],
+    ["«High arsenic content triggers a penalty.»", "«Высокое содержание мышьяка влечет за собой штраф»."],
+    ["«TC/RC are currently negative.»", "«Плата за переработку (TC/RC) в настоящее время отрицательная»."],
+    ["«We evaluate the net smelter return (NSR).»", "«Мы оцениваем чистый доход плавильного завода»."]
+  ],
+  "dialogue": [
+    ["Smelter", "We received your assay for the copper concentrate. The copper grade is 24%, but the arsenic is very high."],
+    ["You", "I understand. How will this affect the pricing and the payable ratio?"],
+    ["Smelter", "Because of the high arsenic, we must apply a heavy penalty per tonne. Also, the payable ratio for copper will be 95%."],
+    ["You", "That penalty is quite steep. Can we negotiate the TC/RC? The spot price is fluctuating."],
+    ["Smelter", "The market benchmark for TC is currently very low. We can offer a better TC if you can guarantee a cleaner cargo next month."],
+    ["You", "Understood. Let me check with the mine. But we will need the by-product (gold and silver) credits included in the final calculation."]
+  ],
+  "reading": "<p>Pricing metal concentrates is a complex process that goes far beyond the simple <b>spot price</b>. The final price is calculated using a formula that involves the <b>LME (London Metal Exchange)</b> <b>quotation</b>, the <b>payable ratio</b>, <b>TC/RC</b>, and various <b>penalties</b>.</p><p>The <b>payable ratio</b> is the percentage of the metal content that the <b>smelter</b> actually pays for. For copper, it is usually around 95% to 96.5%. The remaining percentage is the smelter's fee.</p><p>Then we have <b>TC/RC</b> (Treatment and Refining Charges). This is the fee the smelter charges to process the ore. In a tight market, these charges can even become negative, meaning the seller pays a premium to secure a processing slot.</p><p>Impurities are a major factor. If the concentrate contains too much <b>arsenic</b>, mercury, or lead, the smelter will apply financial <b>deductions</b> known as <b>penalties</b>. Sometimes, the levels are so high that the smelter refuses the cargo entirely.</p><p>However, miners can benefit from <b>by-products</b>. Gold and silver found in copper concentrate are paid as credits, which can offset the penalties. Because metal prices <b>fluctuate</b> daily, traders must always use the current market <b>benchmark</b> to calculate the final net smelter return (NSR) before finalizing the deal.</p>",
+  "translation": "<p>Ценообразование металлических концентратов — это сложный процесс, который выходит далеко за рамки простой <b>спотовой цены</b>. Итоговая цена рассчитывается по формуле, которая включает <b>котировку</b> <b>LME (Лондонской биржи металлов)</b>, <b>коэффициент оплаты</b>, <b>TC/RC</b> и различные <b>штрафы</b>.</p><p><b>Коэффициент оплаты</b> — это процент содержания металла, за который <b>плавильный завод</b> фактически платит. Для меди он обычно составляет около 95–96,5%. Оставшийся процент — это комиссия завода.</p><p>Затем идут <b>TC/RC</b> (плата за переработку и рафинирование). Это комиссия, которую завод взимает за переработку руды. На дефицитном рынке эта плата может даже стать отрицательной, что означает, что продавец платит надбавку, чтобы обеспечить себе место для переработки.</p><p>Примеси — важный фактор. Если концентрат содержит слишком много <b>мышьяка</b>, ртути или свинца, завод применит финансовые <b>вычеты</b>, известные как <b>штрафы</b>. Иногда уровни настолько высоки, что завод полностью отказывается от груза.</p><p>Однако шахты могут извлечь выгоду из <b>побочных продуктов</b>. Золото и серебро, найденные в медном концентрате, оплачиваются как кредиты, что может компенсировать штрафы. Поскольку цены на металлы <b>колеблются</b> ежедневно, трейдеры должны всегда использовать текущий рыночный <b>эталон</b> для расчета итогового чистого дохода завода перед заключением сделки.</p>",
+  "exercises": {
+    "A": { "note": "TC/RC · smelter · payable ratio · penalty · quotation · spot price · LME · by-product", "items": [
+      ["The fee for processing ore is ___.", "TC/RC"],
+      ["The factory that melts the ore is the ___.", "smelter"],
+      ["The percentage of metal the smelter pays for is the ___.", "payable ratio"],
+      ["A fine for too many impurities is a ___.", "penalty"],
+      ["The price of metal right now is the ___.", "spot price"],
+      ["The main exchange for metals is the ___.", "LME"],
+      ["Gold found in copper ore is a ___.", "by-product"],
+      ["The current price on the exchange is the ___.", "quotation"]
+    ]},
+    "B": { "items": [
+      ["Цена основана на котировке LME.", "The price is based on the LME quotation."],
+      ["Высокое содержание мышьяка влечет за собой штраф.", "High arsenic content triggers a penalty."],
+      ["Мы должны оценить чистый доход плавильного завода.", "We must evaluate the net smelter return."],
+      ["Цены на металлы колеблются ежедневно.", "Metal prices fluctuate daily."]
+    ]},
+    "C": [
+      { "q": "What does TC/RC stand for?", "options": ["Treatment and Refining Charges", "Total Cost and Revenue", "Transport and Cargo"], "answer": "Treatment and Refining Charges" },
+      { "q": "Which impurity triggers heavy penalties?", "options": ["arsenic", "gold", "silver"], "answer": "arsenic" },
+      { "q": "What can offset penalties?", "options": ["by-products like gold", "a higher payable ratio", "a lower spot price"], "answer": "by-products like gold" },
+      { "q": "Where is the main metal price set?", "options": ["LME", "customs", "the mine"], "answer": "LME" }
+    ],
+    "tf": [
+      ["A payable ratio is usually 100%.", false],
+      ["TC/RC can sometimes be negative.", true],
+      ["Arsenic is a good thing in concentrate.", false],
+      ["By-products can add value to the deal.", true],
+      ["The spot price changes every day.", true]
+    ],
+    "cards": [
+      ["TC/RC", "плата за переработку"], ["smelter", "плавильный завод"], ["payable ratio", "коэффициент оплаты"],
+      ["penalty", "штраф"], ["arsenic", "мышьяк"], ["LME", "Лондонская биржа металлов"],
+      ["by-product", "побочный продукт"], ["spot price", "спотовая цена"]
+    ]
+  }
+}
