@@ -1,0 +1,69 @@
+{
+  "title": "Lesson 7: Trade Finance & Payment Security",
+  "vocab": [
+    ["trade finance", "/treɪd ˈfaɪnæns/", "торговое финансирование (финансирование сделок)"],
+    ["Letter of Credit (L/C)", "/ˈletər əv ˈkredɪt/", "аккредитив (банковская гарантия платежа)"],
+    ["issuing bank", "/ˈɪʃuːɪŋ bæŋk/", "банк-эмитент (банк покупателя, открывающий аккредитив)"],
+    ["beneficiary", "/ˌbenɪˈfɪʃəri/", "бенефициар (получатель денег, продавец)"],
+    ["to default", "/tə dɪˈfɔːlt/", "допустить дефолт (не выполнить финансовые обязательства)"],
+    ["credit risk", "/ˈkredɪt rɪsk/", "кредитный риск (риск неоплаты)"],
+    ["collateral", "/kəˈlætərəl/", "залог (обеспечение по кредиту)"],
+    ["working capital", "/ˈwɜːkɪŋ ˈkæpɪtl/", "оборотный капитал"],
+    ["SWIFT", "/swɪft/", "СВИФТ (система международных банковских переводов)"],
+    ["letter of guarantee", "/ˈletər əv ˌɡærənˈtiː/", "гарантийное письмо (банковская гарантия)"],
+    ["sanctions clause", "/ˈsæŋkʃənz klɔːz/", "санкционная оговорка (условие в контракте)"],
+    ["counter-guarantee", "/ˈkaʊntə ˌɡærənˈtiː/", "контргарантия"]
+  ],
+  "phrases": [
+    ["«We require an irrevocable Letter of Credit.»", "«Нам требуется безотзывный аккредитив»."],
+    ["«The bank will issue the L/C within 5 days.»", "«Банк выпустит аккредитив в течение 5 дней»."],
+    ["«This clause protects us against credit risk.»", "«Эта оговорка защищает нас от кредитного риска»."],
+    ["«The buyer defaulted on the payment.»", "«Покупатель допустил дефолт по платежу»."]
+  ],
+  "dialogue": [
+    ["Finance Manager", "The buyer is a new company in Turkey. We don't know their credit history. How are we going to secure the payment?"],
+    ["You", "We should not accept a simple bank transfer. We must require a Letter of Credit."],
+    ["Finance Manager", "Agreed. Which bank will be the issuing bank?"],
+    ["You", "The buyer's local bank will issue the L/C, and our bank will act as the advising bank. We also need to include a sanctions clause."],
+    ["Finance Manager", "Good idea. The L/C will guarantee that we get paid as soon as we provide the shipping documents."],
+    ["You", "Exactly. It eliminates the credit risk of the buyer defaulting."]
+  ],
+  "reading": "<p>In international commodity trading, deals are often worth millions of dollars. Because sellers and buyers are located in different countries, <b>trade finance</b> is essential to reduce risk and ensure that payments are made safely.</p><p>The most important tool in trade finance is the <b>Letter of Credit (L/C)</b>. An L/C is a guarantee from a bank that the seller will receive payment. The buyer's bank (the <b>issuing bank</b>) promises to pay the seller (the <b>beneficiary</b>) once the seller provides specific documents, such as the bill of lading, within a certain timeframe.</p><p>This mechanism protects both parties. The seller is protected against <b>credit risk</b>—the risk that the buyer will <b>default</b> on the payment. The buyer is protected because the bank will only release the money if the correct shipping documents are provided.</p><p>Sometimes, banks require <b>collateral</b> or other forms of security before issuing a guarantee. Traders also use <b>working capital</b> loans to finance the purchase of goods before they are sold. In some cases, a <b>letter of guarantee</b> or a <b>counter-guarantee</b> is used instead of an L/C.</p><p>All international payments are processed via the <b>SWIFT</b> network, which allows banks to communicate securely. Finally, to comply with international law, all financial documents must include a <b>sanctions clause</b>.</p>",
+  "translation": "<p>В международной торговле сырьевыми товарами сделки часто стоят миллионы долларов. Поскольку продавцы и покупатели находятся в разных странах, <b>торговое финансирование</b> имеет важное значение для снижения рисков и обеспечения безопасных платежей.</p><p>Самый важный инструмент в торговом финансировании — это <b>Аккредитив (L/C)</b>. Аккредитив — это гарантия банка о том, что продавец получит оплату. Банк покупателя (<b>банк-эмитент</b>) обещает заплатить продавцу (<b>бенефициару</b>), как только продавец предоставит определенные документы, такие как коносамент, в определенный срок.</p><p>Этот механизм защищает обе стороны. Продавец защищен от <b>кредитного риска</b> — риска того, что покупатель допустит <b>дефолт</b> по платежу. Покупатель защищен, потому что банк переведет деньги только при наличии правильных отгрузочных документов.</p><p>Иногда банки требуют <b>залог</b> или другие формы обеспечения перед выдачей гарантии. Трейдеры также используют кредиты на пополнение <b>оборотного капитала</b>, чтобы финансировать закупку товаров до их продажи. В некоторых случаях вместо аккредитива используется <b>гарантийное письмо</b> или <b>контргарантия</b>.</p><p>Все международные платежи обрабатываются через сеть <b>SWIFT</b>, которая позволяет банкам безопасно обмениваться информацией. Наконец, для соблюдения международного законодательства все финансовые документы должны содержать <b>санкционную оговорку</b>.</p>",
+  "exercises": {
+    "A": { "note": "trade finance · L/C · issuing bank · beneficiary · default · credit risk · collateral · SWIFT", "items": [
+      ["The system of financing international deals is ___.", "trade finance"],
+      ["A bank guarantee of payment is a ___.", "L/C"],
+      ["The buyer's bank is the ___.", "issuing bank"],
+      ["The seller receiving the money is the ___.", "beneficiary"],
+      ["If the buyer doesn't pay, they will ___.", "default"],
+      ["The risk of not getting paid is ___.", "credit risk"],
+      ["Security provided for a loan is ___.", "collateral"],
+      ["The global bank messaging system is ___.", "SWIFT"]
+    ]},
+    "B": { "items": [
+      ["Нам требуется безотзывный аккредитив.", "We require an irrevocable Letter of Credit."],
+      ["Банк выпустит аккредитив в течение 5 дней.", "The bank will issue the L/C within 5 days."],
+      ["Эта оговорка защищает нас от кредитного риска.", "This clause protects us against credit risk."],
+      ["Покупатель допустил дефолт по платежу.", "The buyer defaulted on the payment."]
+    ]},
+    "C": [
+      { "q": "What is the main purpose of a Letter of Credit?", "options": ["to guarantee payment", "to ship the goods", "to pay customs"], "answer": "to guarantee payment" },
+      { "q": "Who issues the L/C?", "options": ["the buyer's bank", "the seller's bank", "the shipping company"], "answer": "the buyer's bank" },
+      { "q": "What is credit risk?", "options": ["the risk the buyer won't pay", "the risk the ship will sink", "the risk of high taxes"], "answer": "the risk the buyer won't pay" },
+      { "q": "What network is used for bank payments?", "options": ["SWIFT", "LME", "KYC"], "answer": "SWIFT" }
+    ],
+    "tf": [
+      ["An L/C protects the seller from credit risk.", true],
+      ["Collateral is a type of penalty.", false],
+      ["The beneficiary is the buyer.", false],
+      ["A sanctions clause is required in financial documents.", true],
+      ["Working capital is used to finance daily operations.", true]
+    ],
+    "cards": [
+      ["trade finance", "торговое финансирование"], ["L/C", "аккредитив"], ["issuing bank", "банк-эмитент"],
+      ["beneficiary", "бенефициар"], ["default", "дефолт"], ["credit risk", "кредитный риск"],
+      ["collateral", "залог"], ["SWIFT", "СВИФТ"]
+    ]
+  }
+}
