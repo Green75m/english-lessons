@@ -1,0 +1,66 @@
+{
+  "title": "Lesson 3: Shipping & Logistics — Concentrates",
+  "vocab": [
+    ["bulk carrier", "/bʌlk ˈkæriə/", "балкир (судно для перевозки навалочных грузов)"],
+    ["liquefaction", "/ˌlɪkwɪˈfækʃən/", "разжижение (переход груза в жидкое состояние при вибрации)"],
+    ["TML (Transportable Moisture Limit)", "/tiː em el/", "предел транспортной влажности"],
+    ["hold", "/həʊld/", "трюм судна"],
+    ["cargo", "/ˈkɑːɡəʊ/", "груз"],
+    ["heavy metal", "/ˈhevi ˈmetl/", "тяжелый металл (в контексте примесей)"],
+    ["bill of lading", "/bɪl əv ˈleɪdɪŋ/", "коносамент (документ на груз)"],
+    ["freight", "/freɪt/", "фрахт (стоимость перевозки)"],
+    ["to capsize", "/kæpˈsaɪz/", "опрокинуться (о судне)"],
+    ["vessel", "/ˈvesl/", "судно"],
+    ["compliance", "/kəmˈplaɪəns/", "соблюдение норм и правил"]
+  ],
+  "phrases": [
+    ["«Concentrates are Group A cargoes.»", "«Концентраты относятся к грузам группы А». (Склонны к разжижению)."],
+    ["«The actual moisture must be below the TML.»", "«Фактическая влажность должна быть ниже предела транспортной влажности»."],
+    ["«We ensure strict compliance with the IMSBC Code.»", "«Мы обеспечиваем строгое соблюдение Кодекса ММОГ (IMSBC)»."]
+  ],
+  "dialogue": [
+    ["Logistics Manager", "We need to ship 10,000 tonnes of lead concentrate to Shanghai. Have you booked the vessel?"],
+    ["You", "Yes, we chartered a bulk carrier. But there is a heavy rain in the port."],
+    ["Logistics Manager", "That's a serious risk. Liquefaction can capsize the ship. Are we testing the moisture?"],
+    ["You", "Absolutely. We are waiting for the lab certificate. The actual moisture must be strictly below the TML."],
+    ["Logistics Manager", "Good. Do not load the cargo until we have the document. We must ensure full compliance."]
+  ],
+  "reading": "<p>Shipping metal concentrates is a high-risk operation. Unlike general cargo, concentrates are classified as <b>Group A cargoes</b> under the IMSBC Code. This means they are prone to <b>liquefaction</b>.</p><p>During a voyage, the vibration of the <b>vessel</b> causes the moisture inside the <b>cargo</b> to move. If the <b>freight</b> is too wet, the surface can turn into a fluid mud. When the ship rolls, this liquid shifts to one side, which can cause the vessel to <b>capsize</b>.</p><p>To prevent this, the shipper must provide a certificate. The actual moisture content (MC) must always be below the <b>TML (Transportable Moisture Limit)</b>. If it rains during loading, the cargo must be re-tested.</p><p>Logistics companies must ensure strict <b>compliance</b>. Even the presence of <b>heavy metals</b> or impurities can affect how a smelter accepts the cargo. Every shipment requires a proper <b>bill of lading</b>, which confirms the condition of the goods and the <b>hold</b> they are stored in.</p>",
+  "translation": "<p>Перевозка металлических концентратов — это операция с высоким риском. В отличие от генеральных грузов, концентраты классифицируются как <b>грузы группы А</b> по Кодексу IMSBC. Это означает, что они склонны к <b>разжижению</b>.</p><p>Во время рейса вибрация <b>судна</b> заставляет влагу внутри <b>груза</b> двигаться. Если влажность слишком высокая, поверхность может превратиться в жидкую грязь. Когда судно качает, эта жидкость смещается на один борт, что может привести к <b>опрокидыванию</b>.</p><p>Чтобы предотвратить это, грузоотправитель должен предоставить сертификат. Фактическая влажность всегда должна быть ниже <b>TML (Предела транспортной влажности)</b>. Если во время погрузки идет дождь, груз должен быть повторно проверен.</p><p>Логистические компании должны обеспечивать строгое <b>соблюдение норм</b>. Даже наличие <b>тяжелых металлов</b> или примесей может повлиять на то, как завод примет груз. Каждая отгрузка требует надлежащего <b>коносамента</b>, который подтверждает состояние товара и <b>трюм</b>, в котором он хранится.</p>",
+  "exercises": {
+    "A": { "note": "bulk carrier · liquefaction · TML · hold · cargo · vessel · capsize · compliance", "items": [
+      ["Concentrates can turn into liquid mud. This is called ___.", "liquefaction"],
+      ["The moisture must be below the ___ to be safe.", "TML"],
+      ["A ship used for loose cargo is a ___.", "bulk carrier"],
+      ["If the cargo shifts, the ___ can turn over.", "vessel"],
+      ["We store the goods in the ship's ___.", "hold"],
+      ["The ship is carrying 10,000 tonnes of ___.", "cargo"],
+      ["If the ship turns upside down, it will ___.", "capsize"],
+      ["Following safety rules means strict ___.", "compliance"]
+    ]},
+    "B": { "items": [
+      ["Концентраты склонны к разжижению.", "Concentrates are prone to liquefaction."],
+      ["Фактическая влажность должна быть ниже TML.", "The actual moisture must be below the TML."],
+      ["Мы должны обеспечить строгое соблюдение норм.", "We must ensure strict compliance."],
+      ["Вибрация судна заставляет влагу двигаться.", "The vibration of the vessel causes moisture to move."]
+    ]},
+    "C": [
+      { "q": "What is the main danger of shipping concentrates?", "options": ["liquefaction", "heavy rain", "high freight"], "answer": "liquefaction" },
+      { "q": "What does TML stand for?", "options": ["Transportable Moisture Limit", "Total Metal Load", "Transport Management Logistics"], "answer": "Transportable Moisture Limit" },
+      { "q": "Where is the cargo stored on a ship?", "options": ["hold", "vessel", "bill of lading"], "answer": "hold" },
+      { "q": "What must be below the TML?", "options": ["moisture content", "heavy metals", "freight"], "answer": "moisture content" }
+    ],
+    "tf": [
+      ["Concentrates are safe to ship in heavy rain.", false],
+      ["Liquefaction can capsize a vessel.", true],
+      ["A bill of lading is a transport document.", true],
+      ["You don't need to re-test the cargo if it rains.", false],
+      ["Compliance with IMSBC Code is mandatory.", true]
+    ],
+    "cards": [
+      ["liquefaction", "разжижение"], ["TML", "предел влажности"], ["cargo", "груз"],
+      ["hold", "трюм"], ["vessel", "судно"], ["to capsize", "опрокинуться"],
+      ["bill of lading", "коносамент"], ["compliance", "соблюдение норм"]
+    ]
+  }
+}
