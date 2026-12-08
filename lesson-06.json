@@ -1,0 +1,69 @@
+{
+  "title": "Lesson 6: Compliance, Sanctions & KYC",
+  "vocab": [
+    ["compliance", "/kəmˈplaɪəns/", "соблюдение нормативных требований (комплаенс)"],
+    ["sanctions", "/ˈsæŋkʃənz/", "санкции (запреты на торговлю)"],
+    ["KYC (Know Your Customer)", "/keɪ waɪ siː/", "«знай своего клиента» (процедура проверки)"],
+    ["beneficial owner", "/ˌbenɪˈfɪʃl ˈəʊnə/", "конечный бенефициар (реальный владелец)"],
+    ["red flag", "/red flæg/", "тревожный сигнал (признак проблемы)"],
+    ["due diligence", "/djuː ˈdɪlɪdʒəns/", "комплексная проверка (юридическая и финансовая)"],
+    ["sanctions screening", "/ˈsæŋkʃənz ˈskriːnɪŋ/", "проверка на санкции"],
+    ["restricted party", "/rɪˈstrɪktɪd ˈpɑːti/", "лицо/компания под ограничениями"],
+    ["customs", "/ˈkʌstəmz/", "таможня"],
+    ["laundering", "/ˈlɔːndərɪŋ/", "отмывание (денег)"],
+    ["blacklist", "/ˈblæklɪst/", "черный список"],
+    ["to flag", "/tuː flæg/", "помечать (как подозрительное)"]
+  ],
+  "phrases": [
+    ["«We run strict sanctions screening.»", "«Мы проводим строгую проверку на санкции»."],
+    ["«Who is the ultimate beneficial owner?»", "«Кто является конечным бенефициаром?»"],
+    ["«This transaction raises a red flag.»", "«Эта транзакция вызывает тревогу (тревожный сигнал)»."],
+    ["«We must refuse to deal with restricted parties.»", "«Мы должны отказаться от сделок с лицами под ограничениями»."]
+  ],
+  "dialogue": [
+    ["Compliance Officer", "We have a new buyer for the zinc concentrate. They are registered in Dubai. I need you to run KYC."],
+    ["You", "Understood. I have their corporate documents. Let me check the beneficial owner."],
+    ["Compliance Officer", "Great. Did you check if their director is on any sanctions lists?"],
+    ["You", "Yes, I ran the sanctions screening. But there is a red flag. Their shipping company is owned by a restricted party."],
+    ["Compliance Officer", "Then we cannot proceed with this deal. We must comply with international regulations. Flag the transaction."],
+    ["You", "Agreed. I will inform the buyer that we cannot cooperate due to compliance issues."]
+  ],
+  "reading": "<p><b>Compliance</b> is a critical part of commodity trading. In the metals industry, traders must ensure that they do not violate international laws, such as <b>sanctions</b>. Sanctions are restrictions imposed by governments or the UN, preventing trade with certain countries, companies, or individuals (known as <b>restricted parties</b>).</p><p>Before doing business, a trader must perform <b>KYC (Know Your Customer)</b> checks. This means identifying the <b>beneficial owner</b>—the real person who ultimately owns or controls the company. This prevents money <b>laundering</b> and fraud.</p><p>Every transaction requires <b>due diligence</b>. Traders use specialized databases to run <b>sanctions screening</b>. If a name matches a <b>blacklist</b>, the system will <b>flag</b> the transaction. Sometimes, even an unusual shipping route or a sudden change in ownership can raise a <b>red flag</b>.</p><p>Compliance teams also check <b>customs</b> documents and the origin of the goods. If a deal seems suspicious, it must be stopped immediately, regardless of the potential profit. A strong compliance culture protects the company from massive fines and reputational damage.</p>",
+  "translation": "<p><b>Комплаенс</b> (соблюдение норм) — критически важная часть торговли сырьевыми товарами. В металлургической промышленности трейдеры должны гарантировать, что они не нарушают международные законы, такие как <b>санкции</b>. Санкции — это ограничения, введенные правительствами или ООН, запрещающие торговлю с определенными странами, компаниями или лицами (известными как <b>лица под ограничениями</b>).</p><p>Перед началом работы трейдер должен провести проверки <b>KYC («знай своего клиента»)</b>. Это означает установление <b>конечного бенефициара</b> — реального человека, который в конечном итоге владеет компанией или контролирует ее. Это предотвращает <b>отмывание</b> денег и мошенничество.</p><p>Каждая транзакция требует <b>комплексной проверки</b>. Трейдеры используют специализированные базы данных для <b>проверки на санкции</b>. Если имя совпадает с <b>черным списком</b>, система <b>помечает</b> транзакцию. Иногда даже необычный маршрут доставки или внезапная смена владельца могут вызвать <b>тревожный сигнал</b>.</p><p>Команды по комплаенсу также проверяют <b>таможенные</b> документы и происхождение товаров. Если сделка кажется подозрительной, она должна быть немедленно остановлена, независимо от потенциальной прибыли. Сильная культура комплаенса защищает компанию от огромных штрафов и репутационного ущерба.</p>",
+  "exercises": {
+    "A": { "note": "compliance · sanctions · KYC · beneficial owner · red flag · due diligence · screening · restricted party", "items": [
+      ["Following international laws is called ___.", "compliance"],
+      ["Government bans on trade are ___.", "sanctions"],
+      ["Checking a client's identity is called ___.", "KYC"],
+      ["The real owner of a company is the ___.", "beneficial owner"],
+      ["A signal of a problem is a ___.", "red flag"],
+      ["Checking a company against lists is ___.", "sanctions screening"],
+      ["We must do ___ before any deal.", "due diligence"],
+      ["A company under sanctions is a ___.", "restricted party"]
+    ]},
+    "B": { "items": [
+      ["Мы должны провести проверку KYC перед сделкой.", "We must run KYC before the deal."],
+      ["Кто является конечным бенефициаром?", "Who is the beneficial owner?"],
+      ["Это вызывает тревожный сигнал.", "This raises a red flag."],
+      ["Мы не можем сотрудничать из-за санкций.", "We cannot cooperate due to sanctions."]
+    ]},
+    "C": [
+      { "q": "What does KYC stand for?", "options": ["Know Your Customer", "Keep Your Cash", "Know Your Contract"], "answer": "Know Your Customer" },
+      { "q": "What is the main goal of compliance?", "options": ["to follow laws and rules", "to maximize profit", "to reduce shipping costs"], "answer": "to follow laws and rules" },
+      { "q": "What is a restricted party?", "options": ["a company under sanctions", "a VIP client", "a shipping company"], "answer": "a company under sanctions" },
+      { "q": "A suspicious deal causes a…", "options": ["red flag", "green light", "customs fee"], "answer": "red flag" }
+    ],
+    "tf": [
+      ["Compliance is optional in trading.", false],
+      ["Sanctions apply only to individuals, not companies.", false],
+      ["The beneficial owner is the real person behind a company.", true],
+      ["If a client is on a blacklist, we can still trade with them.", false],
+      ["Due diligence helps prevent money laundering.", true]
+    ],
+    "cards": [
+      ["compliance", "комплаенс"], ["sanctions", "санкции"], ["KYC", "знай своего клиента"],
+      ["beneficial owner", "конечный бенефициар"], ["red flag", "тревожный сигнал"], ["due diligence", "комплексная проверка"],
+      ["sanctions screening", "проверка на санкции"], ["restricted party", "лицо под ограничениями"]
+    ]
+  }
+}
