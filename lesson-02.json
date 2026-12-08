@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 2: The Platform — Tenders, Bids & Contracts",
+  "vocab": [
+    ["tender", "/ˈtendə/", "тендер — официальный запрос предложений на поставку товара"],
+    ["bid", "/bɪd/", "заявка, предложение цены (на тендере)"],
+    ["offer", "/ˈɒfə/", "оферта — формальное предложение заключить сделку"],
+    ["to award a contract", "/əˈwɔːd ə ˈkɒntrækt/", "присудить контракт — официально выбрать победителя тендера"],
+    ["terms and conditions", "/tɜːmz ənd kənˈdɪʃənz/", "условия договора — правила и обязательства сторон"],
+    ["to negotiate", "/nɪˈɡəʊʃieɪt/", "вести переговоры"],
+    ["deadline", "/ˈdedlaɪn/", "крайний срок"],
+    ["binding", "/ˈbaɪndɪŋ/", "обязывающий, имеющий юридическую силу"],
+    ["to submit", "/səbˈmɪt/", "подавать (документы, заявку)"],
+    ["acceptance", "/əkˈseptəns/", "акцепт — согласие принять оферту"],
+    ["bidder", "/ˈbɪdə/", "участник тендера"],
+    ["irrevocable", "/ɪˈrevəkəbl/", "безотзывный (о документах, обязательствах)"]
+  ],
+  "phrases": [
+    ["«The tender closes on Friday»", "«Тендер закрывается в пятницу». <i>Close</i> /kləʊz/ здесь = приём заявок прекращается."],
+    ["«We need a binding offer»", "«Нам нужно обязывающее предложение». <i>Binding</i> /ˈbaɪndɪŋ/ = после принятия которого стороны обязаны выполнить условия."],
+    ["«The contract was awarded to the lowest bidder»", "«Контракт был присуждён участнику с самой низкой ценой». <i>Bidder</i> /ˈbɪdə/ = участник тендера."],
+    ["«The offer remains valid for 14 days»", "«Оферта действительна в течение 14 дней». <i>Valid</i> /ˈvælɪd/ = имеющий силу."],
+    ["«An irrevocable letter of credit cannot be cancelled»", "«Безотзывный аккредитив не может быть отменён». <i>Irrevocable</i> /ɪˈrevəkəbl/ = без возможности отмены."]
+  ],
+  "dialogue": [
+    ["Buyer", "We've received your bid for the copper concentrate tender. Can you confirm the terms?"],
+    ["You", "Yes. Our offer is binding for 14 days. Delivery is CIF Shanghai, and we require an irrevocable letter of credit."],
+    ["Buyer", "The deadline for acceptance is Friday. Can you negotiate on the delivery date?"],
+    ["You", "We can deliver in 30 days instead of 45, but the price would increase slightly."],
+    ["Buyer", "Understood. We'll review all bids and award the contract by Monday."]
+  ],
+  "reading": "<p>A <b>tender</b> is a formal process in which a buyer invites suppliers to <b>submit</b> offers for a specific product. In commodity trading, tenders are common: a smelter may announce a tender for 20,000 tonnes of copper concentrate, specifying the quality, delivery terms, and <b>deadline</b> for <b>bids</b>. Suppliers — miners or traders — then prepare their <b>offers</b> and <b>submit</b> them before the deadline.</p><p>Each <b>bid</b> must be <b>binding</b>: once the buyer accepts it, the supplier is legally obliged to deliver the goods on the stated <b>terms and conditions</b>. This is why bidders must be careful. A binding offer cannot be withdrawn without penalties. In some cases, the buyer may request an <b>irrevocable</b> letter of credit — a bank guarantee that cannot be cancelled — to secure the payment.</p><p>The buyer then evaluates all bids. Price is important, but it is not the only factor. The buyer also considers delivery time, quality guarantees, the supplier's reputation, and the <b>acceptance</b> of the buyer's terms. After evaluation, the buyer <b>awards the contract</b> to the winning <b>bidder</b>. The other bidders are informed that their offers were not accepted.</p><p><b>Negotiation</b> may happen before or after the tender. Sometimes the buyer negotiates with several bidders to improve the terms. In other cases, the tender is final: the buyer simply chooses the best offer. For the supplier, winning a tender is not the end of the process — it is the beginning of a contract that must be fulfilled on time, at the agreed quality, and within the agreed <b>deadline</b>.</p><p>Digital platforms have made tenders more <b>transparent</b>. Bidders can see the terms clearly, submit offers online, and receive feedback faster. The platform does not eliminate <b>negotiation</b>, but it makes the process more efficient and less dependent on personal connections.</p><p>However, tenders have their critics. Some argue that the lowest-price bid often wins, even when quality or reliability is more important. Others say that tenders favor large suppliers who can afford to prepare complex bids, while smaller miners are excluded. A well-designed tender process balances price with quality, delivery reliability, and compliance. This is why many companies now use a \"best value\" approach rather than simply awarding to the lowest bidder.</p>",
+  "translation": "<p><b>Тендер</b> — это формальный процесс, в котором покупатель приглашает поставщиков <b>подать</b> предложения на конкретный товар. В торговле сырьевыми товарами тендеры распространены: плавильный завод может объявить тендер на 20 000 тонн медного концентрата, указав качество, условия поставки и <b>крайний срок</b> для <b>заявок</b>. Поставщики — шахты или трейдеры — затем готовят свои <b>оферты</b> и <b>подают</b> их до крайнего срока.</p><p>Каждая <b>заявка</b> должна быть <b>обязывающей</b>: как только покупатель её принимает, поставщик юридически обязан поставить товар на указанных <b>условиях</b>. Именно поэтому участники тендера должны быть осторожны. Обязывающая оферта не может быть отозвана без штрафов. В некоторых случаях покупатель может запросить <b>безотзывный</b> аккредитив — банковскую гарантию, которую нельзя отменить, — для обеспечения платежа.</p><p>Затем покупатель оценивает все заявки. Цена важна, но это не единственный фактор. Покупатель также учитывает срок поставки, гарантии качества, репутацию поставщика и <b>акцепт</b> условий покупателя. После оценки покупатель <b>присуждает контракт</b> победившему <b>участнику</b>. Остальные участники информируются о том, что их предложения не приняты.</p><p><b>Переговоры</b> могут происходить до или после тендера. Иногда покупатель ведёт переговоры с несколькими участниками, чтобы улучшить условия. В других случаях тендер является окончательным: покупатель просто выбирает лучшее предложение. Для поставщика победа в тендере — не конец процесса, а начало контракта, который должен быть выполнен вовремя, с согласованным качеством и в согласованный <b>срок</b>.</p><p>Цифровые платформы сделали тендеры более <b>прозрачными</b>. Участники могут чётко видеть условия, подавать предложения онлайн и быстрее получать обратную связь. Платформа не устраняет <b>переговоры</b>, но делает процесс более эффективным и менее зависимым от личных связей.</p><p>Однако у тендеров есть критики. Некоторые утверждают, что часто побеждает заявка с самой низкой ценой, даже когда качество или надёжность важнее. Другие говорят, что тендеры благоприятствуют крупным поставщикам, которые могут позволить себе подготовить сложные заявки, а мелкие шахты остаются за бортом. Хорошо продуманный тендерный процесс балансирует цену с качеством, надёжностью поставки и комплаенсом. Именно поэтому многие компании теперь используют подход «лучшей ценности», а не просто присуждают контракт самому дешёвому участнику.</p>",
+  "exercises": {
+    "A": { "note": "tender · bid · binding · deadline · irrevocable · negotiate · submit · award", "items": [
+      ["The smelter announced a ___ for 20,000 tonnes of copper concentrate.", "tender"],
+      ["All suppliers must ___ their offers before the deadline.", "submit"],
+      ["Each ___ must be binding.", "bid"],
+      ["A ___ offer cannot be withdrawn without penalties.", "binding"],
+      ["The buyer may request an ___ letter of credit.", "irrevocable"],
+      ["We need to ___ the terms before signing.", "negotiate"],
+      ["The contract was ___ to the best bidder.", "awarded"],
+      ["The ___ for bids is Friday at 5 p.m.", "deadline"]
+    ]},
+    "B": { "items": [
+      ["Мы подали заявку на тендер по медному концентрату.", "We submitted a bid for the copper concentrate tender."],
+      ["Контракт был присуждён нашему конкуренту.", "The contract was awarded to our competitor."],
+      ["Оферта действительна в течение 14 дней.", "The offer is valid for 14 days."],
+      ["Покупатель запросил безотзывный аккредитив.", "The buyer requested an irrevocable letter of credit."],
+      ["Переговоры продолжались до самого крайнего срока.", "The negotiations continued until the deadline."]
+    ]},
+    "C": [
+      { "q": "A formal request for offers is a …", "options": ["tender", "bid", "margin"], "answer": "tender" },
+      { "q": "An offer that legally obliges the supplier is …", "options": ["binding", "irrevocable", "transparent"], "answer": "binding" },
+      { "q": "The final date to submit a bid is the …", "options": ["deadline", "tender", "acceptance"], "answer": "deadline" },
+      { "q": "A bank guarantee that cannot be cancelled is an … letter of credit.", "options": ["irrevocable", "binding", "efficient"], "answer": "irrevocable" },
+      { "q": "To discuss terms in order to reach an agreement means to …", "options": ["negotiate", "submit", "award"], "answer": "negotiate" }
+    ],
+    "tf": [
+      ["A bid does not need to be binding.", false],
+      ["An irrevocable letter of credit cannot be cancelled.", true],
+      ["Price is the only factor in a tender.", false],
+      ["Negotiation can happen before or after a tender.", true],
+      ["Digital platforms make tenders more transparent.", true]
+    ],
+    "cards": [
+      ["tender", "тендер"], ["bid", "заявка"], ["binding", "обязывающий"],
+      ["deadline", "крайний срок"], ["irrevocable", "безотзывный"], ["to submit", "подавать"],
+      ["to award a contract", "присудить контракт"], ["to negotiate", "вести переговоры"]
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Lesson 1: Who We Are — Digital Trading in Metals",
+  "vocab": [
+    ["commodity trader", "/kəˈmɒdəti ˈtreɪdə/", "трейдер сырьевыми товарами — компания или человек, покупающий и продающий сырьё"],
+    ["physical trading", "/ˈfɪzɪkəl ˈtreɪdɪŋ/", "физическая торговля — сделки с реальной поставкой товара"],
+    ["value chain", "/ˈvæljuː tʃeɪn/", "цепочка создания стоимости — все этапы от добычи руды до продажи металла"],
+    ["disintermediation", "/ˌdɪsɪntəˌmiːdiˈeɪʃən/", "устранение посредников — прямой выход производителя на покупателя"],
+    ["platform", "/ˈplætfɔːm/", "платформа — цифровая система, где встречаются продавцы и покупатели"],
+    ["counterparty", "/ˈkaʊntəˌpɑːti/", "контрагент — другая сторона в сделке"],
+    ["margin", "/ˈmɑːdʒɪn/", "маржа — разница между ценой покупки и продажи"],
+    ["transparency", "/trænsˈpærənsi/", "прозрачность — открытость информации о ценах и условиях"],
+    ["inefficiency", "/ˌɪnɪˈfɪʃənsi/", "неэффективность — потери из-за лишних звеньев или плохой логистики"],
+    ["to streamline", "/ˈstriːmlaɪn/", "оптимизировать, упрощать — делать процесс быстрее и проще"],
+    ["middleman", "/ˈmɪdlmæn/", "посредник — звено между производителем и покупателем"],
+    ["to connect", "/kəˈnekt/", "соединять, связывать (напрямую)"]
+  ],
+  "phrases": [
+    ["«We connect miners and smelters directly»", "«Мы напрямую соединяем горнодобывающие компании и плавильные заводы». <i>Connect</i> /kəˈnekt/ здесь означает не физическое соединение, а установление прямых деловых отношений."],
+    ["«We take the middleman out of the equation»", "«Мы убираем посредника из схемы». Оборот <i>take … out of the equation</i> /ˈiːkweɪʒən/ = исключить что-то из расчёта."],
+    ["«Our platform digitizes the entire value chain»", "«Наша платформа оцифровывает всю цепочку создания стоимости». <i>Digitize</i> /ˈdɪdʒɪtaɪz/ = перевести в цифровой формат."],
+    ["«The margin is no longer hidden in layers of transactions»", "«Маржа больше не скрыта в слоях транзакций». <i>Hidden</i> /ˈhɪdn/ = скрытый."]
+  ],
+  "dialogue": [
+    ["Anna (HR)", "Welcome to Open Mineral! Before we start, can you tell me in your own words what you think we do?"],
+    ["You", "From what I understand, you're a commodity trader, but with a digital platform. You connect miners directly with smelters, so you take the middleman out of the equation. That improves transparency and reduces inefficiency in the value chain."],
+    ["Anna (HR)", "Exactly. And what's our margin based on?"],
+    ["You", "On the difference between what the miner receives and what the smelter pays — minus logistics and financing costs. The platform helps streamline the whole process."],
+    ["Anna (HR)", "Perfect. You've clearly done your homework."]
+  ],
+  "reading": "<p>In the traditional metals trade, a copper concentrate may change hands three or four times before it reaches a smelter. A miner in Peru sells to a local trader. The local trader sells to an international trading house. The trading house sells to a broker, who finally sells to the Chinese smelter. Each step adds a <b>margin</b> — but not necessarily value. The miner receives less. The smelter pays more. And the final consumer of copper — the factory making cables or electric vehicles — pays the price.</p><p>This is the classic problem of <b>inefficiency</b> in the <b>value chain</b>. Each <b>middleman</b> claims to add value: financing, logistics, risk management. But in practice, much of the margin disappears into layers of transactions that are difficult to track. <b>Transparency</b> is low: the miner often does not know the final price the smelter paid, and the smelter does not know the true cost of the ore at the mine.</p><p>Digital <b>platforms</b> aim to solve this problem through <b>disintermediation</b>. Instead of three or four intermediaries, the platform <b>connects</b> the miner directly with the smelter. The platform provides the services that the middlemen used to provide — financing, logistics, quality assessment — but at a lower cost and with full transparency. The <b>margin</b> is no longer hidden in layers of transactions; it is visible to both <b>counterparties</b>.</p><p>The result is a <b>streamlined</b> process: fewer steps, lower costs, and better prices for both ends of the chain. The miner sells at a higher price. The smelter buys at a lower price. The difference — the margin that used to go to intermediaries — is shared between them. This is the promise of digital <b>commodity trading</b>: not to eliminate the trader, but to make the trader's role transparent and efficient.</p><p>However, disintermediation is not without challenges. Middlemen often provided valuable services: they financed the miner while the cargo was in transit, they insured the shipment, they managed the paperwork. A platform must replace these services, not just the margin. This is why successful digital platforms do not simply \"remove\" the middleman — they <b>streamline</b> the functions the middleman performed, using technology to reduce cost and increase speed.</p>",
+  "translation": "<p>В традиционной торговле металлами медный концентрат может сменить владельца три или четыре раза, прежде чем достигнет плавильного завода. Шахта в Перу продаёт местному трейдеру. Местный трейдер продаёт международному торговому дому. Торговый дом продаёт брокеру, который наконец продаёт китайскому заводу. Каждый шаг добавляет <b>маржу</b> — но не обязательно ценность. Шахта получает меньше. Завод платит больше. И конечный потребитель меди — завод, производящий кабели или электромобили, — платит цену.</p><p>Это классическая проблема <b>неэффективности</b> в <b>цепочке создания стоимости</b>. Каждый <b>посредник</b> утверждает, что добавляет ценность: финансирование, логистику, управление рисками. Но на практике значительная часть маржи исчезает в слоях транзакций, которые трудно отследить. <b>Прозрачность</b> низкая: шахта часто не знает конечную цену, которую заплатил завод, а завод не знает истинную стоимость руды на шахте.</p><p>Цифровые <b>платформы</b> стремятся решить эту проблему через <b>устранение посредников</b>. Вместо трёх-четырёх посредников платформа <b>соединяет</b> шахту напрямую с заводом. Платформа предоставляет услуги, которые раньше предоставляли посредники — финансирование, логистику, оценку качества — но по более низкой цене и с полной прозрачностью. <b>Маржа</b> больше не скрыта в слоях транзакций; она видна обоим <b>контрагентам</b>.</p><p>Результат — <b>оптимизированный</b> процесс: меньше шагов, ниже затраты, лучше цены для обоих концов цепочки. Шахта продаёт по более высокой цене. Завод покупает по более низкой цене. Разница — маржа, которая раньше уходила посредникам, — делится между ними. Это обещание цифровой <b>торговли сырьевыми товарами</b>: не устранить трейдера, а сделать его роль прозрачной и эффективной.</p><p>Однако устранение посредников не лишено проблем. Посредники часто предоставляли ценные услуги: они финансировали шахту, пока груз был в пути, страховали отгрузку, управляли документами. Платформа должна заменить эти услуги, а не только маржу. Именно поэтому успешные цифровые платформы не просто «убирают» посредника — они <b>оптимизируют</b> функции, которые выполнял посредник, используя технологии для снижения затрат и повышения скорости.</p>",
+  "exercises": {
+    "A": { "note": "margin · transparency · inefficiency · streamline · middleman · counterparty · platform · value chain", "items": [
+      ["Each step in the chain adds a ___ but not necessarily value.", "margin"],
+      ["The main problem is ___ in the value chain.", "inefficiency"],
+      ["Digital platforms aim to increase ___.", "transparency"],
+      ["The platform connects the miner directly with the smelter — this is ___.", "disintermediation"],
+      ["A ___ is an intermediary between producer and buyer.", "middleman"],
+      ["We need to ___ the process to reduce costs.", "streamline"],
+      ["The ___ provides financing, logistics, and quality assessment.", "platform"],
+      ["Both ___ can see the margin now.", "counterparties"]
+    ]},
+    "B": { "items": [
+      ["Наша платформа соединяет производителей напрямую с покупателями.", "Our platform connects producers directly with buyers."],
+      ["Мы убираем посредника из схемы и повышаем прозрачность.", "We take the middleman out of the equation and increase transparency."],
+      ["Маржа зависит от разницы между ценой покупки и продажи.", "The margin depends on the difference between the buying and selling price."],
+      ["Цифровые платформы оптимизируют всю цепочку создания стоимости.", "Digital platforms streamline the entire value chain."],
+      ["Посредники часто предоставляли финансирование и страхование.", "Middlemen often provided financing and insurance."]
+    ]},
+    "C": [
+      { "q": "The difference between buying and selling price is the …", "options": ["margin", "middleman", "platform"], "answer": "margin" },
+      { "q": "Removing intermediaries from a process is called …", "options": ["disintermediation", "inefficiency", "transparency"], "answer": "disintermediation" },
+      { "q": "The other party in a transaction is the …", "options": ["counterparty", "middleman", "smelter"], "answer": "counterparty" },
+      { "q": "A digital system where sellers and buyers meet is a …", "options": ["platform", "value chain", "margin"], "answer": "platform" },
+      { "q": "To make a process simpler and faster means to …", "options": ["streamline", "connect", "hide"], "answer": "streamline" }
+    ],
+    "tf": [
+      ["Each middleman always adds real value.", false],
+      ["Transparency is low in the traditional value chain.", true],
+      ["Digital platforms aim to remove the middleman.", true],
+      ["Disintermediation has no challenges.", false],
+      ["Middlemen often provided financing and insurance.", true]
+    ],
+    "cards": [
+      ["margin", "маржа"], ["transparency", "прозрачность"], ["middleman", "посредник"],
+      ["counterparty", "контрагент"], ["platform", "платформа"], ["disintermediation", "устранение посредников"],
+      ["value chain", "цепочка стоимости"], ["to streamline", "оптимизировать"]
+    ]
+  }
+}
