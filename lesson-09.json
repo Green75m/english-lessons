@@ -1,0 +1,70 @@
+{
+  "title": "Lesson 9: Payable Ratios, Penalties & By-product Credits",
+  "vocab": [
+    ["payable ratio", "/ˈpeɪəbl ˈreɪʃiəʊ/", "коэффициент оплаты — процент металла, за который платит завод"],
+    ["penalty", "/ˈpenəlti/", "штраф — финансовая санкция за превышение примесей"],
+    ["by-product credit", "/ˈbaɪ prɒdʌkt ˈkredɪt/", "кредит за побочный продукт — оплата попутных металлов"],
+    ["impurity", "/ɪmˈpjʊərəti/", "примесь — нежелательный элемент в концентрате"],
+    ["arsenic", "/ˈɑːsənɪk/", "мышьяк — токсичная примесь в концентрате"],
+    ["mercury", "/ˈmɜːkjəri/", "ртуть — токсичная примесь в концентрате"],
+    ["deduction", "/dɪˈdʌkʃən/", "вычет — сумма, вычитаемая из стоимости"],
+    ["net smelter return (NSR)", "/net ˈsmeltə rɪˈtɜːn/", "чистый доход завода — итоговая стоимость после вычетов и кредитов"],
+    ["to offset", "/tə ˌɒfˈset/", "компенсировать — уравновешивать, перекрывать"],
+    ["content", "/ˈkɒntent/", "содержание — количество элемента в концентрате"],
+    ["to calculate", "/tə ˈkælkjuleɪt/", "рассчитывать — вычислять"],
+    ["gross value", "/ɡrəʊs ˈvæljuː/", "валовая стоимость — стоимость до вычетов"]
+  ],
+  "phrases": [
+    ["«High arsenic content triggers a penalty»", "«Высокое содержание мышьяка влечёт за собой штраф». <i>Trigger</i> /ˈtrɪɡə/ = вызывать."],
+    ["«The gold credit can offset the penalty»", "«Кредит за золото может компенсировать штраф». <i>Offset</i> = компенсировать."],
+    ["«The payable ratio is usually 96.5% for copper»", "«Коэффициент оплаты обычно составляет 96,5% для меди». <i>Payable ratio</i> = доля оплаты."],
+    ["«We calculate the net smelter return before signing»", "«Мы рассчитываем чистый доход завода перед подписанием». <i>Calculate</i> = рассчитывать."]
+  ],
+  "dialogue": [
+    ["Buyer", "The assay shows 24% copper, but the arsenic content is 0.5%. That's above the limit."],
+    ["You", "I understand. What penalty will you apply?"],
+    ["Buyer", "There is a penalty of $3 per tonne for each 0.1% above the limit. Also, the payable ratio for copper will be reduced to 95%."],
+    ["You", "That's a significant deduction. But the concentrate contains 5 grams of gold per tonne. The gold credit should offset part of the penalty."],
+    ["Buyer", "Yes, we will include the by-product credits. Let's calculate the net smelter return together."]
+  ],
+  "reading": "<p>When a smelter buys metal concentrate, the price is not based on the full metal content. Instead, the smelter pays a <b>payable ratio</b> — the percentage of the metal it actually pays for. For copper, this is usually 95% to 96.5%. The remaining percentage is the smelter's fee for processing.</p><p>The payable ratio is only the beginning. The smelter also applies <b>penalties</b> for <b>impurities</b> such as <b>arsenic</b>, <b>mercury</b>, and lead. If the content of these elements exceeds certain limits, the smelter imposes a financial penalty. For example, a penalty of $3 per tonne for each 0.1% of arsenic above the limit. These penalties are <b>deductions</b> from the gross value of the concentrate.</p><p>However, there is also good news for the seller. Many concentrates contain valuable <b>by-products</b> — gold, silver, and other metals. The smelter pays a <b>by-product credit</b> for these metals. This credit can <b>offset</b> the penalties. In some cases, the credit is so large that it makes a low-grade concentrate profitable.</p><p>To calculate the final price, traders use a formula called the <b>net smelter return (NSR)</b>. The NSR is the <b>gross value</b> of the payable metals, minus the TC/RC, minus the penalties, plus the by-product credits. The result is the actual amount the smelter will pay for the concentrate. Understanding the NSR is essential for both buyers and sellers.</p><p>For a commodity trader, the key lesson is this: never look at the headline grade alone. A concentrate with 24% copper and high arsenic may be less valuable than one with 20% copper and no impurities. Always <b>calculate</b> the NSR, including all penalties and credits, before agreeing to a price. This is what separates a professional trader from an amateur.</p>",
+  "translation": "<p>Когда плавильный завод покупает металлический концентрат, цена не основана на полном содержании металла. Вместо этого завод платит <b>коэффициент оплаты</b> — процент металла, за который он фактически платит. Для меди это обычно 95–96,5%. Оставшийся процент — комиссия завода за переработку.</p><p>Коэффициент оплаты — это только начало. Завод также применяет <b>штрафы</b> за <b>примеси</b>, такие как <b>мышьяк</b>, <b>ртуть</b> и свинец. Если содержание этих элементов превышает определённые пределы, завод налагает финансовый штраф. Например, штраф в размере 3 долларов за тонну за каждые 0,1% мышьяка сверх нормы. Эти штрафы являются <b>вычетами</b> из валовой стоимости концентрата.</p><p>Однако есть и хорошие новости для продавца. Многие концентраты содержат ценные <b>побочные продукты</b> — золото, серебро и другие металлы. Завод платит <b>кредит за побочный продукт</b> за эти металлы. Этот кредит может <b>компенсировать</b> штрафы. В некоторых случаях кредит настолько велик, что делает низкосортный концентрат прибыльным.</p><p>Для расчёта итоговой цены трейдеры используют формулу под названием <b>чистый доход плавильного завода (NSR)</b>. NSR — это <b>валовая стоимость</b> оплачиваемых металлов минус TC/RC, минус штрафы, плюс кредиты за побочные продукты. Результат — фактическая сумма, которую завод заплатит за концентрат. Понимание NSR необходимо как покупателям, так и продавцам.</p><p>Для трейдера сырьевыми товарами главный урок таков: никогда не смотрите только на заявленное содержание. Концентрат с 24% меди и высоким мышьяком может быть менее ценным, чем концентрат с 20% меди и без примесей. Всегда <b>рассчитывайте</b> NSR, включая все штрафы и кредиты, перед согласованием цены. Это то, что отличает профессионального трейдера от любителя.</p>",
+  "exercises": {
+    "A": {
+      "note": "payable ratio · penalty · by-product credit · impurity · arsenic · deduction · net smelter return · offset",
+      "items": [
+        ["The ___ is the percentage of metal the smelter pays for.", "payable ratio"],
+        ["High arsenic content triggers a ___.", "penalty"],
+        ["The gold ___ can reduce the final cost.", "by-product credit"],
+        ["Arsenic is an ___.", "impurity"],
+        ["___ is a toxic element that triggers penalties.", "arsenic"],
+        ["TC/RC is a ___ from the gross value.", "deduction"],
+        ["The final price is called the ___.", "net smelter return"],
+        ["The gold credit can ___ part of the penalty.", "offset"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Высокое содержание мышьяка влечёт за собой штраф.", "High arsenic content triggers a penalty."],
+        ["Кредит за золото может компенсировать штраф.", "The gold credit can offset the penalty."],
+        ["Коэффициент оплаты обычно составляет 96,5% для меди.", "The payable ratio is usually 96.5% for copper."],
+        ["Мы рассчитываем чистый доход завода перед подписанием.", "We calculate the net smelter return before signing."],
+        ["Штрафы являются вычетами из валовой стоимости.", "Penalties are deductions from the gross value."]
+      ]
+    },
+    "C": [
+      { "q": "What is the payable ratio?", "options": ["the percentage of metal the smelter pays for", "the fee for refining", "the penalty for impurities"], "answer": "the percentage of metal the smelter pays for" },
+      { "q": "Which element is a toxic impurity?", "options": ["arsenic", "gold", "silver"], "answer": "arsenic" },
+      { "q": "What can offset penalties?", "options": ["by-product credits", "higher TC", "lower grade"], "answer": "by-product credits" },
+      { "q": "What is the net smelter return?", "options": ["the final amount the smelter pays", "the penalty for arsenic", "the LME price"], "answer": "the final amount the smelter pays" },
+      { "q": "Why should traders calculate NSR?", "options": ["to see the true value of the concentrate", "to avoid taxes", "to increase the LME price"], "answer": "to see the true value of the concentrate" }
+    ],
+    "tf": [
+      ["The payable ratio for copper is usually 100%.", false],
+      ["High arsenic content can trigger a penalty.", true],
+      ["By-product credits can offset penalties.", true],
+      ["The net smelter return includes TC/RC, penalties, and credits.", true],
+      ["A higher copper grade always means a higher final price.", false]
+    ]
+  }
+}
