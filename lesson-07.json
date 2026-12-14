@@ -31,23 +31,28 @@
   "reading": "<p>How is the price of a metal concentrate determined? It is not a simple number. Unlike refined metal, which trades on an exchange at a <b>spot price</b>, concentrate is a complex product with variable quality. The price is calculated using a <b>formula</b> that takes into account the <b>quotation</b> on the <b>LME (London Metal Exchange)</b>, the <b>payable ratio</b>, and various <b>deductions</b>.</p><p>The starting point is the exchange price. The LME sets the global <b>benchmark</b> for copper, zinc, lead, and nickel. However, metal prices <b>fluctuate</b> daily. To manage this risk, contracts often use an average price over a period — for example, the average LME price for the month of shipment. This is called the <b>quotation</b> period.</p><p>Next is the <b>payable ratio</b>. This is the percentage of the metal content that the smelter actually pays for. For copper, it is usually around 95% to 96.5%. The remaining percentage is the smelter's fee for processing. The payable ratio is multiplied by the metal content and the LME price to calculate the gross value.</p><p>Then come the <b>deductions</b>. These include <b>TC/RC</b> (Treatment and Refining Charges), which are the fees the smelter charges to process the ore. There may also be <b>penalties</b> for impurities and <b>credits</b> for by-products such as gold and silver. The final price is the gross value minus deductions plus credits.</p><p>Finally, the parties must <b>settle</b> the price. This means agreeing on the final amount after all adjustments. The formula may look simple, but each element — the quotation period, the payable ratio, the TC/RC, the penalties — is a point of <b>negotiation</b>. A difference of 0.5% in the payable ratio can mean hundreds of thousands of dollars on a large shipment. This is why traders must <b>evaluate</b> every component carefully before signing a contract.</p>",
   "translation": "<p>Как определяется цена металлического концентрата? Это не простое число. В отличие от рафинированного металла, который торгуется на бирже по <b>спотовой цене</b>, концентрат — это сложный продукт с переменным качеством. Цена рассчитывается по <b>формуле</b>, которая учитывает <b>котировку</b> на <b>LME (Лондонской бирже металлов)</b>, <b>коэффициент оплаты</b> и различные <b>вычеты</b>.</p><p>Отправная точка — биржевая цена. LME устанавливает глобальный <b>эталон</b> для меди, цинка, свинца и никеля. Однако цены на металлы <b>колеблются</b> ежедневно. Чтобы управлять этим риском, контракты часто используют среднюю цену за период — например, среднюю цену LME за месяц отгрузки. Это называется периодом <b>котировки</b>.</p><p>Далее идёт <b>коэффициент оплаты</b>. Это процент содержания металла, за который завод фактически платит. Для меди он обычно составляет около 95–96,5%. Оставшийся процент — комиссия завода за переработку. Коэффициент оплаты умножается на содержание металла и цену LME для расчёта валовой стоимости.</p><p>Затем идут <b>вычеты</b>. Они включают <b>TC/RC</b> (плату за переработку и рафинирование), которую завод взимает за переработку руды. Также могут быть <b>штрафы</b> за примеси и <b>кредиты</b> за побочные продукты, такие как золото и серебро. Итоговая цена — это валовая стоимость минус вычеты плюс кредиты.</p><p>Наконец, стороны должны <b>заключить сделку</b> по цене. Это означает согласование окончательной суммы после всех корректировок. Формула может выглядеть просто, но каждый элемент — период котировки, коэффициент оплаты, TC/RC, штрафы — является предметом <b>переговоров</b>. Разница в 0,5% в коэффициенте оплаты может означать сотни тысяч долларов на крупной партии. Именно поэтому трейдеры должны <b>оценивать</b> каждый компонент тщательно перед подписанием контракта.</p>",
   "exercises": {
-    "A": { "note": "quotation · spot price · payable ratio · deduction · benchmark · fluctuate · formula · settle", "items": [
-      ["The price is based on the LME ___.", "quotation"],
-      ["The ___ changes every day.", "spot price"],
-      ["The ___ is usually around 96.5%.", "payable ratio"],
-      ["TC/RC is a ___ from the gross value.", "deduction"],
-      ["The LME sets the global ___.", "benchmark"],
-      ["Metal prices ___ daily.", "fluctuate"],
-      ["We use a ___ to calculate the final price.", "formula"],
-      ["The parties must ___ the price after all adjustments.", "settle"]
-    ]},
-    "B": { "items": [
-      ["Цена основана на котировке LME.", "The price is based on the LME quotation."],
-      ["Коэффициент оплаты обычно составляет около 96,5%.", "The payable ratio is usually around 96.5%."],
-      ["Спотовая цена колеблется ежедневно.", "The spot price fluctuates daily."],
-      ["Мы используем формулу для расчёта конечной цены.", "We use a formula to calculate the final price."],
-      ["LME устанавливает глобальный эталон для цветных металлов.", "The LME sets the global benchmark for base metals."]
-    ]},
+    "A": {
+      "note": "quotation · spot price · payable ratio · deduction · benchmark · fluctuate · formula · settle",
+      "items": [
+        ["The price is based on the LME ___.", "quotation"],
+        ["The ___ changes every day.", "spot price"],
+        ["The ___ is usually around 96.5%.", "payable ratio"],
+        ["TC/RC is a ___ from the gross value.", "deduction"],
+        ["The LME sets the global ___.", "benchmark"],
+        ["Metal prices ___ daily.", "fluctuate"],
+        ["We use a ___ to calculate the final price.", "formula"],
+        ["The parties must ___ the price after all adjustments.", "settle"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Цена основана на котировке LME.", "The price is based on the LME quotation."],
+        ["Коэффициент оплаты обычно составляет около 96,5%.", "The payable ratio is usually around 96.5%."],
+        ["Спотовая цена колеблется ежедневно.", "The spot price fluctuates daily."],
+        ["Мы используем формулу для расчёта конечной цены.", "We use a formula to calculate the final price."],
+        ["LME устанавливает глобальный эталон для цветных металлов.", "The LME sets the global benchmark for base metals."]
+      ]
+    },
     "C": [
       { "q": "What is the starting point for the price calculation?", "options": ["LME quotation", "payable ratio", "penalty"], "answer": "LME quotation" },
       { "q": "What is the payable ratio for copper usually?", "options": ["95–96.5%", "50%", "100%"], "answer": "95–96.5%" },
@@ -61,11 +66,6 @@
       ["The payable ratio is usually 100%.", false],
       ["Metal prices fluctuate daily.", true],
       ["By-product credits can increase the final price.", true]
-    ],
-    "cards": [
-      ["quotation", "котировка"], ["spot price", "спотовая цена"], ["payable ratio", "коэффициент оплаты"],
-      ["deduction", "вычет"], ["benchmark", "эталон"], ["to fluctuate", "колебаться"],
-      ["formula", "формула"], ["to settle", "заключить сделку"]
     ]
   }
 }

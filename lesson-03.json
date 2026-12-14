@@ -1,79 +1,70 @@
 {
-  "title": "Lesson 3: Shipping & Logistics — The Liquefaction Risk",
+  "title": "Lesson 3: Base Metals & Concentrates",
   "vocab": [
-    ["bulk carrier", "/bʌlk ˈkæriə/", "балкир (судно для перевозки навалочных грузов)"],
-    ["liquefaction", "/ˌlɪkwɪˈfækʃən/", "разжижение (переход груза в жидкое состояние при вибрации)"],
-    ["TML (Transportable Moisture Limit)", "/tiː em el/", "предел транспортной влажности"],
-    ["hold", "/həʊld/", "трюм судна"],
-    ["cargo", "/ˈkɑːɡəʊ/", "груз"],
-    ["heavy metal", "/ˈhevi ˈmetl/", "тяжелый металл (в контексте примесей)"],
-    ["bill of lading", "/bɪl əv ˈleɪdɪŋ/", "коносамент (документ на груз)"],
-    ["freight", "/freɪt/", "фрахт (стоимость перевозки)"],
-    ["to capsize", "/kæpˈsaɪz/", "опрокинуться (о судне)"],
-    ["vessel", "/ˈvesl/", "судно"],
-    ["compliance", "/kəmˈplaɪəns/", "соблюдение норм и правил"],
-    ["stowage", "/ˈstəʊɪdʒ/", "укладка груза"],
-    ["surcharge", "/ˈsɜːtʃɑːdʒ/", "надбавка к тарифу (за риск)"],
-    ["seaworthiness", "/ˈsiːwɜːðinəs/", "мореходность (состояние судна)"]
+    ["base metal", "/beɪs ˈmetl/", "основной (неблагородный) металл — медь, цинк, свинец, никель"],
+    ["ore", "/ɔː/", "руда — природная порода, содержащая металл"],
+    ["concentrate", "/ˈkɒnsəntreɪt/", "концентрат — обогащённая руда, полученная после флотации"],
+    ["grade", "/ɡreɪd/", "содержание металла (в руде или концентрате), выраженное в процентах"],
+    ["smelter", "/ˈsmeltə/", "плавильный завод — предприятие, перерабатывающее концентрат в металл"],
+    ["refinery", "/rɪˈfaɪnəri/", "рафинировочный завод — предприятие, очищающее металл до высокой чистоты"],
+    ["impurity", "/ɪmˈpjʊərəti/", "примесь — нежелательный элемент в руде или концентрате"],
+    ["recovery rate", "/rɪˈkʌvəri reɪt/", "степень извлечения — доля металла, извлечённая при переработке"],
+    ["concentrator", "/ˈkɒnsəntreɪtə/", "обогатительная фабрика — предприятие, производящее концентрат из руды"],
+    ["to smelt", "/tə smelt/", "плавить, выплавлять — перерабатывать концентрат в металл"],
+    ["alloy", "/ˈælɔɪ/", "сплав — смесь двух или более металлов"],
+    ["orebody", "/ˈɔːbɒdi/", "рудное тело — геологическая зона, содержащая руду"]
   ],
   "phrases": [
-    ["«Concentrates are Group A cargoes.»", "«Концентраты относятся к грузам группы А». (Склонны к разжижению)."],
-    ["«The actual moisture must be below the TML.»", "«Фактическая влажность должна быть ниже предела транспортной влажности»."],
-    ["«We ensure strict compliance with the IMSBC Code.»", "«Мы обеспечиваем строгое соблюдение Кодекса ММОГ (IMSBC)»."],
-    ["«Poor stowage can lead to disastrous consequences.»", "«Плохая укладка груза может привести к катастрофическим последствиям»."],
-    ["«The carrier must guarantee the seaworthiness of the vessel.»", "«Перевозчик должен гарантировать мореходность судна»."]
+    ["«The grade of the ore determines its value»", "«Содержание металла в руде определяет её стоимость». <i>Grade</i> /ɡreɪd/ = процент металла в руде или концентрате."],
+    ["«Copper is the backbone of electrification»", "«Медь — основа электрификации». <i>Backbone</i> /ˈbækbəʊn/ = основа, опора."],
+    ["«High impurities reduce the smelter's recovery rate»", "«Высокое содержание примесей снижает степень извлечения на заводе». <i>Recovery rate</i> = доля извлечённого металла."],
+    ["«Zinc is mainly used for galvanizing steel»", "«Цинк в основном используется для оцинковки стали». <i>Galvanizing</i> /ˈɡælvənaɪzɪŋ/ = нанесение цинкового покрытия."]
   ],
   "dialogue": [
-    ["Logistics Manager", "We need to ship 10,000 tonnes of lead concentrate to Shanghai. Have you booked the vessel?"],
-    ["You", "Yes, we chartered a bulk carrier. But there is heavy rain in the port right now. The cargo might be wet."],
-    ["Logistics Manager", "That's a serious risk. Liquefaction can capsize the ship. Are we testing the moisture content?"],
-    ["You", "Absolutely. We are waiting for the lab certificate. The actual moisture must be strictly below the TML."],
-    ["Logistics Manager", "Good. Do not load the cargo until we have the document. Also, ensure proper stowage in the hold."],
-    ["You", "Understood. We will also check the seaworthiness of the vessel before loading."],
-    ["Logistics Manager", "Perfect. And make sure the bill of lading reflects the exact condition of the goods."]
+    ["Buyer", "We received your assay for the copper concentrate. The copper grade is 24%, but the arsenic level is high."],
+    ["You", "I understand. How will the arsenic affect the smelter's recovery rate and the penalties?"],
+    ["Buyer", "High arsenic reduces the recovery rate and triggers a penalty. We may also need to blend it with cleaner concentrate."],
+    ["You", "Can we discuss the blending options? The mine can produce a cleaner batch next month."],
+    ["Buyer", "Yes, let's negotiate. But for this shipment, the penalty will apply."]
   ],
-  "reading": "<p>Shipping metal concentrates is a highly complex and risky operation. Unlike general cargo, concentrates are classified as <b>Group A cargoes</b> under the International Maritime Solid Bulk Cargoes (IMSBC) Code. This means they are fundamentally prone to <b>liquefaction</b>.</p><p>During a voyage, the constant vibration and rolling of the <b>vessel</b> cause the moisture inside the <b>cargo</b> to migrate upwards. If the <b>freight</b> is too wet, the surface can transform into a fluid mud. When the ship rolls, this heavy liquid shifts violently to one side. This sudden shift in weight can easily cause the vessel to <b>capsize</b>.</p><p>To prevent this catastrophic scenario, the shipper must provide a comprehensive certificate. The actual moisture content (MC) must always be significantly below the <b>TML (Transportable Moisture Limit)</b>. If it rains heavily during loading operations, the cargo must be stopped and completely re-tested.</p><p>Logistics companies must ensure strict <b>compliance</b> with safety regulations. Proper <b>stowage</b> in the ship's <b>hold</b> is also critical to distribute weight evenly. The presence of <b>heavy metals</b> or other impurities can affect how a smelter accepts the cargo, and sometimes transport companies apply a <b>surcharge</b> for high-risk materials. Every shipment requires a proper <b>bill of lading</b>, which confirms the condition of the goods, while the shipowner must guarantee the <b>seaworthiness</b> of their vessel.</p>",
-  "translation": "<p>Перевозка металлических концентратов — это крайне сложная и рискованная операция. В отличие от генеральных грузов, концентраты классифицируются как <b>грузы группы А</b> по Кодексу IMSBC. Это означает, что они принципиально склонны к <b>разжижению</b>.</p><p>Во время рейса постоянная вибрация и качка <b>судна</b> заставляют влагу внутри <b>груза</b> подниматься наверх. Если <b>фрахт</b> (груз) слишком влажный, поверхность может превратиться в жидкую грязь. Когда судно качает, эта тяжелая жидкость резко смещается на один борт. Этот внезапный сдвиг веса может легко привести к <b>опрокидыванию</b> судна.</p><p>Чтобы предотвратить этот катастрофический сценарий, грузоотправитель должен предоставить полный сертификат. Фактическая влажность всегда должна быть значительно ниже <b>TML (Предела транспортной влажности)</b>. Если во время погрузки идет сильный дождь, работы должны быть остановлены, а груз — полностью перепроверен.</p><p>Логистические компании должны обеспечивать строгое <b>соблюдение норм</b> безопасности. Правильная <b>укладка</b> в <b>трюме</b> судна также критична для равномерного распределения веса. Наличие <b>тяжелых металлов</b> или других примесей может повлиять на то, как завод примет груз, и иногда транспортные компании применяют <b>надбавку</b> за материалы с высоким риском. Каждая отгрузка требует надлежащего <b>коносамента</b>, который подтверждает состояние товара, а судовладелец должен гарантировать <b>мореходность</b> своего судна.</p>",
+  "reading": "<p><b>Base metals</b> are the foundation of industrial production. The most important are copper, zinc, lead, and nickel. Unlike precious metals, base metals are not valued primarily for their rarity, but for their physical properties: conductivity, strength, and resistance to corrosion. Copper, for example, is the <b>backbone</b> of electrification — it is used in wiring, motors, and electric vehicles.</p><p>Base metals are extracted from <b>ore</b>, a natural rock containing metal. The <b>grade</b> of the ore — the percentage of metal it contains — determines its value. A high-grade ore with 1–2% copper is considered rich. Most mines process ore at a <b>concentrator</b>, where crushing and flotation produce a <b>concentrate</b> with 20–30% metal content. The concentrate is then sold to a <b>smelter</b>, which <b>smelts</b> it to produce refined metal.</p><p>However, concentrates are never pure. They contain <b>impurities</b> such as arsenic, mercury, and lead. These impurities affect the <b>recovery rate</b> — the percentage of metal that the smelter can extract. High levels of impurities reduce the recovery rate and trigger penalties. This is why traders must carefully evaluate the chemical composition of each concentrate before buying or selling.</p><p>The final stage is refining. A <b>refinery</b> purifies the metal to a high level of purity — 99.99% for copper cathodes. Some metals are then combined into <b>alloys</b>, such as brass (copper and zinc) or stainless steel (iron, chromium, and nickel). The entire chain — from <b>orebody</b> to refined metal — is complex, and each stage adds value and risk.</p><p>For a commodity trader, understanding base metals means understanding the entire value chain. A trader must know the grade of the ore, the quality of the concentrate, the smelter's requirements, and the final market price. This knowledge is the foundation of every successful trade.</p>",
+  "translation": "<p><b>Основные металлы</b> — это фундамент промышленного производства. Наиболее важные из них — медь, цинк, свинец и никель. В отличие от драгоценных металлов, основные металлы ценятся не за их редкость, а за их физические свойства: электропроводность, прочность и устойчивость к коррозии. Медь, например, является <b>основой</b> электрификации — она используется в проводке, двигателях и электромобилях.</p><p>Основные металлы извлекаются из <b>руды</b> — природной породы, содержащей металл. <b>Содержание</b> металла в руде — процент металла, который она содержит, — определяет её стоимость. Рудa с содержанием 1–2% меди считается богатой. Большинство шахт перерабатывают руду на <b>обогатительной фабрике</b>, где дробление и флотация производят <b>концентрат</b> с содержанием металла 20–30%. Затем концентрат продаётся <b>плавильному заводу</b>, который <b>плавит</b> его для получения рафинированного металла.</p><p>Однако концентраты никогда не бывают чистыми. Они содержат <b>примеси</b>, такие как мышьяк, ртуть и свинец. Эти примеси влияют на <b>степень извлечения</b> — процент металла, который завод может извлечь. Высокое содержание примесей снижает степень извлечения и влечёт за собой штрафы. Именно поэтому трейдеры должны тщательно оценивать химический состав каждого концентрата перед покупкой или продажей.</p><p>Заключительный этап — рафинирование. <b>Рафинировочный завод</b> очищает металл до высокой степени чистоты — 99,99% для медных катодов. Некоторые металлы затем соединяются в <b>сплавы</b>, такие как латунь (медь и цинк) или нержавеющая сталь (железо, хром и никель). Вся цепочка — от <b>рудного тела</b> до рафинированного металла — сложна, и каждый этап добавляет ценность и риск.</p><p>Для трейдера сырьевыми товарами понимание основных металлов означает понимание всей цепочки создания стоимости. Трейдер должен знать содержание металла в руде, качество концентрата, требования плавильного завода и конечную рыночную цену. Эти знания — основа каждой успешной сделки.</p>",
   "exercises": {
-    "A": { "note": "bulk carrier · liquefaction · TML · hold · cargo · vessel · capsize · compliance · stowage · seaworthiness", "items": [
-      ["Concentrates can turn into liquid mud. This is called ___.", "liquefaction"],
-      ["The moisture must be below the ___ to be safe.", "TML"],
-      ["A ship used for loose cargo is a ___.", "bulk carrier"],
-      ["If the cargo shifts, the ___ can turn over.", "vessel"],
-      ["We store the goods in the ship's ___.", "hold"],
-      ["The ship is carrying 10,000 tonnes of ___.", "cargo"],
-      ["If the ship turns upside down, it will ___.", "capsize"],
-      ["Following safety rules means strict ___.", "compliance"],
-      ["Proper ___ ensures the weight is distributed evenly.", "stowage"],
-      ["The shipowner must guarantee the ___ of the vessel.", "seaworthiness"]
-    ]},
-    "B": { "items": [
-      ["Концентраты склонны к разжижению.", "Concentrates are prone to liquefaction."],
-      ["Фактическая влажность должна быть ниже TML.", "The actual moisture must be below the TML."],
-      ["Мы должны обеспечить строгое соблюдение норм.", "We must ensure strict compliance."],
-      ["Плохая укладка груза может привести к катастрофе.", "Poor stowage can lead to disaster."],
-      ["Судовладелец должен гарантировать мореходность.", "The shipowner must guarantee seaworthiness."]
-    ]},
+    "A": {
+      "note": "base metal · ore · concentrate · grade · smelter · impurity · recovery rate · refinery",
+      "items": [
+        ["Copper, zinc, lead, and nickel are examples of ___.", "base metals"],
+        ["Metal is extracted from ___.", "ore"],
+        ["The ___ of the ore determines its value.", "grade"],
+        ["A ___ processes the concentrate to produce refined metal.", "smelter"],
+        ["High levels of ___ reduce the recovery rate.", "impurities"],
+        ["The percentage of metal extracted is the ___.", "recovery rate"],
+        ["An ___ is a mixture of two or more metals.", "alloy"],
+        ["A ___ purifies the metal to a high level of purity.", "refinery"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Содержание металла в руде определяет её стоимость.", "The grade of the ore determines its value."],
+        ["Медь — основа электрификации.", "Copper is the backbone of electrification."],
+        ["Высокое содержание примесей снижает степень извлечения.", "High impurities reduce the recovery rate."],
+        ["Цинк используется для защиты стали от коррозии.", "Zinc is used to protect steel from corrosion."],
+        ["Плавильный завод перерабатывает концентрат в рафинированный металл.", "The smelter processes the concentrate into refined metal."]
+      ]
+    },
     "C": [
-      { "q": "What is the main danger of shipping concentrates?", "options": ["liquefaction", "heavy rain", "high freight"], "answer": "liquefaction" },
-      { "q": "What does TML stand for?", "options": ["Transportable Moisture Limit", "Total Metal Load", "Transport Management Logistics"], "answer": "Transportable Moisture Limit" },
-      { "q": "Where is the cargo stored on a ship?", "options": ["hold", "vessel", "bill of lading"], "answer": "hold" },
-      { "q": "What must be below the TML?", "options": ["moisture content", "heavy metals", "freight"], "answer": "moisture content" },
-      { "q": "What document confirms the condition of the goods?", "options": ["bill of lading", "surcharge", "stowage"], "answer": "bill of lading" }
+      { "q": "Which metal is the backbone of electrification?", "options": ["copper", "zinc", "lead"], "answer": "copper" },
+      { "q": "What determines the value of ore?", "options": ["grade", "color", "weight"], "answer": "grade" },
+      { "q": "What reduces the recovery rate?", "options": ["impurities", "alloys", "concentrators"], "answer": "impurities" },
+      { "q": "Where is concentrate processed into metal?", "options": ["smelter", "refinery", "concentrator"], "answer": "smelter" },
+      { "q": "What is an alloy?", "options": ["a mixture of metals", "a type of ore", "a refining process"], "answer": "a mixture of metals" }
     ],
     "tf": [
-      ["Concentrates are safe to ship in heavy rain.", false],
-      ["Liquefaction can capsize a vessel.", true],
-      ["A bill of lading is a transport document.", true],
-      ["You don't need to re-test the cargo if it rains.", false],
-      ["Compliance with IMSBC Code is mandatory.", true],
-      ["Stowage is the process of loading and distributing cargo.", true]
-    ],
-    "cards": [
-      ["liquefaction", "разжижение"], ["TML", "предел влажности"], ["cargo", "груз"],
-      ["hold", "трюм"], ["vessel", "судно"], ["to capsize", "опрокинуться"],
-      ["bill of lading", "коносамент"], ["compliance", "соблюдение норм"],
-      ["stowage", "укладка груза"], ["seaworthiness", "мореходность"]
+      ["Base metals are valued primarily for their rarity.", false],
+      ["A concentrator produces concentrate from ore.", true],
+      ["Impurities can trigger penalties.", true],
+      ["A refinery purifies metal to a high level of purity.", true],
+      ["Alloys are never used in industry.", false]
     ]
   }
 }

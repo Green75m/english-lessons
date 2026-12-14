@@ -1,69 +1,70 @@
 {
-  "title": "Lesson 6: Compliance, Sanctions & KYC",
+  "title": "Lesson 6: AI & Data in Commodity Trading",
   "vocab": [
-    ["compliance", "/kəmˈplaɪəns/", "соблюдение нормативных требований (комплаенс)"],
-    ["sanctions", "/ˈsæŋkʃənz/", "санкции (запреты на торговлю)"],
-    ["KYC (Know Your Customer)", "/keɪ waɪ siː/", "«знай своего клиента» (процедура проверки)"],
-    ["beneficial owner", "/ˌbenɪˈfɪʃl ˈəʊnə/", "конечный бенефициар (реальный владелец)"],
-    ["red flag", "/red flæg/", "тревожный сигнал (признак проблемы)"],
-    ["due diligence", "/djuː ˈdɪlɪdʒəns/", "комплексная проверка (юридическая и финансовая)"],
-    ["sanctions screening", "/ˈsæŋkʃənz ˈskriːnɪŋ/", "проверка на санкции"],
-    ["restricted party", "/rɪˈstrɪktɪd ˈpɑːti/", "лицо/компания под ограничениями"],
-    ["customs", "/ˈkʌstəmz/", "таможня"],
-    ["laundering", "/ˈlɔːndərɪŋ/", "отмывание (денег)"],
-    ["blacklist", "/ˈblæklɪst/", "черный список"],
-    ["to flag", "/tuː flæg/", "помечать (как подозрительное)"]
+    ["algorithm", "/ˈælɡərɪðəm/", "алгоритм — набор правил для решения задачи"],
+    ["machine learning", "/məˈʃiːn ˈlɜːnɪŋ/", "машинное обучение — метод, при котором система учится на данных"],
+    ["predictive model", "/prɪˈdɪktɪv ˈmɒdl/", "прогнозная модель — модель, предсказывающая будущие значения"],
+    ["data-driven", "/ˈdeɪtə ˈdrɪvn/", "основанный на данных — принимающий решения на основе анализа данных"],
+    ["to optimize", "/ˈɒptɪmaɪz/", "оптимизировать — улучшать, находить лучшее решение"],
+    ["forecast", "/ˈfɔːkɑːst/", "прогноз — предсказание будущих значений"],
+    ["pattern", "/ˈpætn/", "закономерность, шаблон — повторяющаяся структура в данных"],
+    ["real-time", "/ˈrɪəl taɪm/", "в реальном времени — без задержки, мгновенно"],
+    ["to automate", "/ˈɔːtəmeɪt/", "автоматизировать — выполнять задачу без участия человека"],
+    ["insight", "/ˈɪnsaɪt/", "аналитическое понимание, инсайт — ценный вывод из данных"],
+    ["net smelter return (NSR)", "/net ˈsmeltə rɪˈtɜːn/", "чистый доход плавильного завода — стоимость, которую завод реально получит"],
+    ["blending", "/ˈblendɪŋ/", "смешивание — соединение разных концентратов для оптимизации качества"]
   ],
   "phrases": [
-    ["«We run strict sanctions screening.»", "«Мы проводим строгую проверку на санкции»."],
-    ["«Who is the ultimate beneficial owner?»", "«Кто является конечным бенефициаром?»"],
-    ["«This transaction raises a red flag.»", "«Эта транзакция вызывает тревогу (тревожный сигнал)»."],
-    ["«We must refuse to deal with restricted parties.»", "«Мы должны отказаться от сделок с лицами под ограничениями»."]
+    ["«Our algorithm evaluates ore profitability»", "«Наш алгоритм оценивает рентабельность руды». <i>Evaluate</i> /ɪˈvæljueɪt/ = оценивать."],
+    ["«The model is trained on historical data»", "«Модель обучена на исторических данных». <i>Train a model</i> /treɪn ə ˈmɒdl/ = обучить модель."],
+    ["«We use AI to generate insights, not just numbers»", "«Мы используем ИИ для получения аналитических выводов, а не просто цифр». <i>Insight</i> = ценный вывод."],
+    ["«Net smelter return is what the smelter actually receives after deductions»", "«Чистый доход плавильного завода — это то, что завод реально получает после вычетов». <i>Deductions</i> = вычеты."]
   ],
   "dialogue": [
-    ["Compliance Officer", "We have a new buyer for the zinc concentrate. They are registered in Dubai. I need you to run KYC."],
-    ["You", "Understood. I have their corporate documents. Let me check the beneficial owner."],
-    ["Compliance Officer", "Great. Did you check if their director is on any sanctions lists?"],
-    ["You", "Yes, I ran the sanctions screening. But there is a red flag. Their shipping company is owned by a restricted party."],
-    ["Compliance Officer", "Then we cannot proceed with this deal. We must comply with international regulations. Flag the transaction."],
-    ["You", "Agreed. I will inform the buyer that we cannot cooperate due to compliance issues."]
+    ["Manager", "We have two concentrate offers. Sample A has 22% copper and high arsenic. Sample B has 20% copper and low arsenic. Which is more valuable?"],
+    ["You", "The algorithm can calculate the net smelter return for each. High arsenic triggers penalties, so Sample A may be less profitable despite the higher grade."],
+    ["Manager", "Can the predictive model forecast the smelter's profit for different blending options?"],
+    ["You", "Yes. The model uses historical data to optimize the blend. It can show us the best mix in real time."],
+    ["Manager", "Great. Let's run the analysis before we negotiate."]
   ],
-  "reading": "<p><b>Compliance</b> is a critical part of commodity trading. In the metals industry, traders must ensure that they do not violate international laws, such as <b>sanctions</b>. Sanctions are restrictions imposed by governments or the UN, preventing trade with certain countries, companies, or individuals (known as <b>restricted parties</b>).</p><p>Before doing business, a trader must perform <b>KYC (Know Your Customer)</b> checks. This means identifying the <b>beneficial owner</b>—the real person who ultimately owns or controls the company. This prevents money <b>laundering</b> and fraud.</p><p>Every transaction requires <b>due diligence</b>. Traders use specialized databases to run <b>sanctions screening</b>. If a name matches a <b>blacklist</b>, the system will <b>flag</b> the transaction. Sometimes, even an unusual shipping route or a sudden change in ownership can raise a <b>red flag</b>.</p><p>Compliance teams also check <b>customs</b> documents and the origin of the goods. If a deal seems suspicious, it must be stopped immediately, regardless of the potential profit. A strong compliance culture protects the company from massive fines and reputational damage.</p>",
-  "translation": "<p><b>Комплаенс</b> (соблюдение норм) — критически важная часть торговли сырьевыми товарами. В металлургической промышленности трейдеры должны гарантировать, что они не нарушают международные законы, такие как <b>санкции</b>. Санкции — это ограничения, введенные правительствами или ООН, запрещающие торговлю с определенными странами, компаниями или лицами (известными как <b>лица под ограничениями</b>).</p><p>Перед началом работы трейдер должен провести проверки <b>KYC («знай своего клиента»)</b>. Это означает установление <b>конечного бенефициара</b> — реального человека, который в конечном итоге владеет компанией или контролирует ее. Это предотвращает <b>отмывание</b> денег и мошенничество.</p><p>Каждая транзакция требует <b>комплексной проверки</b>. Трейдеры используют специализированные базы данных для <b>проверки на санкции</b>. Если имя совпадает с <b>черным списком</b>, система <b>помечает</b> транзакцию. Иногда даже необычный маршрут доставки или внезапная смена владельца могут вызвать <b>тревожный сигнал</b>.</p><p>Команды по комплаенсу также проверяют <b>таможенные</b> документы и происхождение товаров. Если сделка кажется подозрительной, она должна быть немедленно остановлена, независимо от потенциальной прибыли. Сильная культура комплаенса защищает компанию от огромных штрафов и репутационного ущерба.</p>",
+  "reading": "<p>For decades, commodity trading was a business of experience and relationships. A good trader knew the market, knew the smelters, and knew how to read a contract. But the complexity of modern supply chains has grown beyond what any individual can manage. A single copper concentrate may contain ten different elements, each with its own price, penalties, and recovery rate. The <b>algorithm</b> does not replace the trader — it gives the trader a tool to see what the human eye cannot.</p><p><b>Machine learning</b> models are trained on historical data: thousands of transactions, assay results, smelter performance records, and market prices. The model learns <b>patterns</b>: which types of concentrate are most profitable for which smelter, how arsenic content affects the <b>net smelter return</b>, how shipping delays change the final price. These <b>insights</b> are generated in <b>real-time</b>, so the trader can make decisions faster and with more confidence.</p><p>The most important application is <b>blending optimization</b>. A smelter may receive concentrate from five different mines. Each concentrate has a different chemical composition. The <b>predictive model</b> calculates the optimal mix: how much of each concentrate should be blended to maximize the smelter's profit while staying within the limits for arsenic, mercury, and other penalized elements. This is a complex mathematical problem that would take a human days to solve — the algorithm solves it in seconds.</p><p>AI also helps with logistics. The system can <b>forecast</b> delays, <b>optimize</b> shipping routes, and <b>automate</b> routine decisions such as when to book a vessel or when to request a moisture test. But the final decision always belongs to the trader. The <b>data-driven</b> approach does not eliminate judgment — it improves it. As one industry expert put it: \"The algorithm gives you the map. You still have to drive the car.\"</p><p>However, AI in commodity trading has limitations. Models are only as good as the data they are trained on. If historical data is biased or incomplete, the <b>forecast</b> may be wrong. Markets can change suddenly — a new sanction, a mine closure, a shipping disruption — and the model may not react fast enough. This is why human judgment remains essential. The best results come from a combination of <b>data-driven</b> analysis and experienced human oversight.</p>",
+  "translation": "<p>На протяжении десятилетий торговля сырьевыми товарами была бизнесом опыта и связей. Хороший трейдер знал рынок, знал плавильные заводы и умел читать контракт. Но сложность современных цепочек поставок выросла за пределы того, что может управлять один человек. Один медный концентрат может содержать десять различных элементов, каждый со своей ценой, штрафами и степенью извлечения. <b>Алгоритм</b> не заменяет трейдера — он даёт трейдеру инструмент, чтобы увидеть то, что человеческий глаз не видит.</p><p>Модели <b>машинного обучения</b> обучаются на исторических данных: тысячи транзакций, результаты анализов, записи о работе плавильных заводов и рыночные цены. Модель изучает <b>закономерности</b>: какие типы концентрата наиболее прибыльны для какого завода, как содержание мышьяка влияет на <b>чистый доход плавильного завода</b>, как задержки доставки меняют конечную цену. Эти <b>аналитические выводы</b> генерируются в <b>реальном времени</b>, поэтому трейдер может принимать решения быстрее и с большей уверенностью.</p><p>Наиболее важное применение — <b>оптимизация смешивания</b>. Плавильный завод может получать концентрат с пяти разных шахт. Каждый концентрат имеет различный химический состав. <b>Прогнозная модель</b> рассчитывает оптимальную смесь: сколько каждого концентрата нужно смешать, чтобы максимизировать прибыль завода, оставаясь в пределах норм по мышьяку, ртути и другим штрафуемым элементам. Это сложная математическая задача, которую человек решал бы днями — алгоритм решает её за секунды.</p><p>ИИ также помогает с логистикой. Система может <b>прогнозировать</b> задержки, <b>оптимизировать</b> маршруты доставки и <b>автоматизировать</b> рутинные решения, такие как когда забронировать судно или когда запросить тест на влажность. Но окончательное решение всегда принадлежит трейдеру. <b>Подход, основанный на данных</b>, не устраняет суждение — он его улучшает. Как сказал один отраслевой эксперт: «Алгоритм даёт тебе карту. Но машину всё равно ведёшь ты».</p><p>Однако у ИИ в торговле сырьевыми товарами есть ограничения. Модели хороши настолько, насколько хороши данные, на которых они обучены. Если исторические данные предвзяты или неполны, <b>прогноз</b> может быть ошибочным. Рынки могут меняться внезапно — новые санкции, закрытие шахты, перебой в доставке — и модель может не успеть отреагировать. Именно поэтому человеческое суждение остаётся необходимым. Лучшие результаты достигаются сочетанием <b>анализа на основе данных</b> и опытного человеческого надзора.</p>",
   "exercises": {
-    "A": { "note": "compliance · sanctions · KYC · beneficial owner · red flag · due diligence · screening · restricted party", "items": [
-      ["Following international laws is called ___.", "compliance"],
-      ["Government bans on trade are ___.", "sanctions"],
-      ["Checking a client's identity is called ___.", "KYC"],
-      ["The real owner of a company is the ___.", "beneficial owner"],
-      ["A signal of a problem is a ___.", "red flag"],
-      ["Checking a company against lists is ___.", "sanctions screening"],
-      ["We must do ___ before any deal.", "due diligence"],
-      ["A company under sanctions is a ___.", "restricted party"]
-    ]},
-    "B": { "items": [
-      ["Мы должны провести проверку KYC перед сделкой.", "We must run KYC before the deal."],
-      ["Кто является конечным бенефициаром?", "Who is the beneficial owner?"],
-      ["Это вызывает тревожный сигнал.", "This raises a red flag."],
-      ["Мы не можем сотрудничать из-за санкций.", "We cannot cooperate due to sanctions."]
-    ]},
+    "A": {
+      "note": "algorithm · machine learning · predictive model · real-time · optimize · forecast · insight · blending",
+      "items": [
+        ["The ___ evaluates ore profitability.", "algorithm"],
+        ["___ models are trained on historical data.", "machine learning"],
+        ["The model learns ___ in the data.", "patterns"],
+        ["Insights are generated in ___.", "real-time"],
+        ["The ___ calculates the optimal mix.", "predictive model"],
+        ["We use AI to ___ shipping routes.", "optimize"],
+        ["The system can ___ delays.", "forecast"],
+        ["___ optimization maximizes smelter profit.", "blending"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Наш алгоритм оценивает рентабельность руды в реальном времени.", "Our algorithm evaluates ore profitability in real-time."],
+        ["Прогнозная модель обучена на исторических данных о сделках.", "The predictive model is trained on historical transaction data."],
+        ["Оптимизация смешивания максимизирует прибыль плавильного завода.", "Blending optimization maximizes the smelter's profit."],
+        ["ИИ не заменяет трейдера — он улучшает его решения.", "AI does not replace the trader — it improves his decisions."],
+        ["Если данные неполны, прогноз может быть ошибочным.", "If the data is incomplete, the forecast may be wrong."]
+      ]
+    },
     "C": [
-      { "q": "What does KYC stand for?", "options": ["Know Your Customer", "Keep Your Cash", "Know Your Contract"], "answer": "Know Your Customer" },
-      { "q": "What is the main goal of compliance?", "options": ["to follow laws and rules", "to maximize profit", "to reduce shipping costs"], "answer": "to follow laws and rules" },
-      { "q": "What is a restricted party?", "options": ["a company under sanctions", "a VIP client", "a shipping company"], "answer": "a company under sanctions" },
-      { "q": "A suspicious deal causes a…", "options": ["red flag", "green light", "customs fee"], "answer": "red flag" }
+      { "q": "A set of rules for solving a problem is an …", "options": ["algorithm", "insight", "forecast"], "answer": "algorithm" },
+      { "q": "A method where a system learns from data is …", "options": ["machine learning", "blending", "compliance"], "answer": "machine learning" },
+      { "q": "A prediction about the future is a …", "options": ["forecast", "pattern", "platform"], "answer": "forecast" },
+      { "q": "The value the smelter actually receives is the …", "options": ["net smelter return", "margin", "bid"], "answer": "net smelter return" },
+      { "q": "Mixing different concentrates is called …", "options": ["blending", "onboarding", "screening"], "answer": "blending" }
     ],
     "tf": [
-      ["Compliance is optional in trading.", false],
-      ["Sanctions apply only to individuals, not companies.", false],
-      ["The beneficial owner is the real person behind a company.", true],
-      ["If a client is on a blacklist, we can still trade with them.", false],
-      ["Due diligence helps prevent money laundering.", true]
-    ],
-    "cards": [
-      ["compliance", "комплаенс"], ["sanctions", "санкции"], ["KYC", "знай своего клиента"],
-      ["beneficial owner", "конечный бенефициар"], ["red flag", "тревожный сигнал"], ["due diligence", "комплексная проверка"],
-      ["sanctions screening", "проверка на санкции"], ["restricted party", "лицо под ограничениями"]
+      ["AI replaces the trader completely.", false],
+      ["Machine learning models are trained on historical data.", true],
+      ["Blending optimization can maximize smelter profit.", true],
+      ["AI forecasts are always correct.", false],
+      ["Human judgment remains essential in commodity trading.", true]
     ]
   }
 }
