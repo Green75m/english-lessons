@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 13: Credit Risk, Collateral & Working Capital",
+  "vocab": [
+    ["credit risk", "/ˈkredɪt rɪsk/", "кредитный риск — риск неоплаты со стороны контрагента"],
+    ["collateral", "/kəˈlætərəl/", "залог — имущество или активы, обеспечивающие кредит"],
+    ["working capital", "/ˈwɜːkɪŋ ˈkæpɪtl/", "оборотный капитал — средства для финансирования текущей деятельности"],
+    ["exposure", "/ɪkˈspəʊʒə/", "подверженность риску — сумма, которую можно потерять"],
+    ["credit limit", "/ˈkredɪt ˈlɪmɪt/", "кредитный лимит — максимальная сумма кредита контрагенту"],
+    ["to secure", "/tə sɪˈkjʊə/", "обеспечить — гарантировать возврат средств"],
+    ["cash flow", "/kæʃ fləʊ/", "денежный поток — движение денег в компании"],
+    ["to finance", "/tə ˈfaɪnæns/", "финансировать — предоставлять средства"],
+    ["receivable", "/rɪˈsiːvəbl/", "дебиторская задолженность — деньги, которые должны компании"],
+    ["default risk", "/dɪˈfɔːlt rɪsk/", "риск дефолта — вероятность неисполнения обязательств"],
+    ["to mitigate", "/tə ˈmɪtɪɡeɪt/", "смягчить — снизить риск или негативное влияние"],
+    ["guarantee", "/ˌɡærənˈtiː/", "гарантия — обязательство выполнить условия при неисполнении"]
+  ],
+  "phrases": [
+    ["«We need to mitigate credit risk»", "«Нам нужно смягчить кредитный риск». <i>Mitigate</i> /ˈmɪtɪɡeɪt/ = снижать риск."],
+    ["«The bank requires collateral for the loan»", "«Банк требует залог для кредита». <i>Collateral</i> = залог."],
+    ["«Working capital is essential for trading»", "«Оборотный капитал необходим для трейдинга». <i>Essential</i> = необходимый."],
+    ["«Our exposure to this counterparty is too high»", "«Наша подверженность риску с этим контрагентом слишком высока». <i>Exposure</i> = подверженность риску."]
+  ],
+  "dialogue": [
+    ["Risk Manager", "We are considering a deal with a new buyer in Egypt. What is our credit exposure?"],
+    ["You", "The total value is $2 million. If we don't secure payment, our exposure is the full amount."],
+    ["Risk Manager", "What collateral can we require?"],
+    ["You", "We can ask for a bank guarantee or a letter of credit. Alternatively, we can set a credit limit and require prepayment for any amount above it."],
+    ["Risk Manager", "Good. Let's also check their cash flow and receivables to assess default risk."],
+    ["You", "Agreed. We should mitigate the risk before we sign the contract."]
+  ],
+  "reading": "<p>In commodity trading, <b>credit risk</b> is the risk that a counterparty will not pay for the goods. Because deals are often large and cross-border, credit risk is one of the most important risks a trader faces. To manage it, traders use a variety of tools: <b>collateral</b>, <b>guarantees</b>, <b>credit limits</b>, and careful analysis of the counterparty's financial health.</p><p><b>Collateral</b> is an asset that the borrower pledges to the lender. If the borrower defaults, the lender can seize the collateral. In commodity trading, collateral may be cash, bank guarantees, or even the goods themselves. A <b>guarantee</b> — such as a bank guarantee or a parent company guarantee — is a promise to pay if the buyer fails to do so. These instruments <b>secure</b> the payment and reduce the lender's <b>exposure</b>.</p><p><b>Working capital</b> is the money a company needs for its day-to-day operations. In trading, working capital is used to <b>finance</b> the purchase of goods before they are sold. A trader may buy a cargo of copper concentrate and hold it for 30 days before selling it to a smelter. During this time, the trader needs working capital to pay the miner. Without sufficient working capital, a trading company cannot grow.</p><p><b>Cash flow</b> is the movement of money in and out of a company. A profitable company can still fail if its cash flow is poor — for example, if it has large <b>receivables</b> that are not being collected. Traders must monitor their cash flow carefully, especially when dealing with buyers who may be slow to pay.</p><p>To <b>mitigate</b> credit risk, traders use several strategies: setting <b>credit limits</b> for each counterparty, requiring prepayment or letters of credit, diversifying their customer base, and monitoring <b>default risk</b> through financial analysis. A trader who ignores credit risk may lose millions of dollars. A trader who manages it well can grow the business safely.</p>",
+  "translation": "<p>В торговле сырьевыми товарами <b>кредитный риск</b> — это риск того, что контрагент не заплатит за товар. Поскольку сделки часто крупные и международные, кредитный риск является одним из самых важных рисков для трейдера. Чтобы управлять им, трейдеры используют различные инструменты: <b>залог</b>, <b>гарантии</b>, <b>кредитные лимиты</b> и тщательный анализ финансового состояния контрагента.</p><p><b>Залог</b> — это актив, который заёмщик передаёт кредитору в обеспечение. Если заёмщик не выполняет обязательства, кредитор может забрать залог. В торговле сырьевыми товарами залогом могут быть деньги, банковские гарантии или даже сам товар. <b>Гарантия</b> — например, банковская гарантия или гарантия материнской компании — это обещание заплатить, если покупатель не сделает этого. Эти инструменты <b>обеспечивают</b> платёж и снижают <b>подверженность риску</b> кредитора.</p><p><b>Оборотный капитал</b> — это деньги, необходимые компании для повседневной деятельности. В трейдинге оборотный капитал используется для <b>финансирования</b> закупки товаров до их продажи. Трейдер может купить партию медного концентрата и держать её 30 дней, прежде чем продать заводу. В это время трейдеру нужен оборотный капитал, чтобы заплатить шахте. Без достаточного оборотного капитала торговая компания не может расти.</p><p><b>Денежный поток</b> — это движение денег в компанию и из неё. Прибыльная компания может обанкротиться, если у неё плохой денежный поток — например, если у неё большая <b>дебиторская задолженность</b>, которая не собирается. Трейдеры должны тщательно отслеживать свой денежный поток, особенно при работе с покупателями, которые могут задерживать оплату.</p><p>Чтобы <b>смягчить</b> кредитный риск, трейдеры используют несколько стратегий: установление <b>кредитных лимитов</b> для каждого контрагента, требование предоплаты или аккредитивов, диверсификация клиентской базы и мониторинг <b>риска дефолта</b> через финансовый анализ. Трейдер, который игнорирует кредитный риск, может потерять миллионы долларов. Трейдер, который управляет им хорошо, может безопасно развивать бизнес.</p>",
+  "exercises": {
+    "A": {
+      "note": "credit risk · collateral · working capital · exposure · credit limit · cash flow · receivable · default risk",
+      "items": [
+        ["The risk that a counterparty will not pay is ___.", "credit risk"],
+        ["An asset pledged to secure a loan is ___.", "collateral"],
+        ["Money needed for day-to-day operations is ___.", "working capital"],
+        ["The amount at risk is our ___.", "exposure"],
+        ["The maximum credit to a counterparty is the ___.", "credit limit"],
+        ["The movement of money in and out of a company is ___.", "cash flow"],
+        ["Money owed to the company is its ___.", "receivable"],
+        ["The probability of non-payment is ___.", "default risk"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно смягчить кредитный риск.", "We need to mitigate credit risk."],
+        ["Банк требует залог для кредита.", "The bank requires collateral for the loan."],
+        ["Оборотный капитал необходим для трейдинга.", "Working capital is essential for trading."],
+        ["Наша подверженность риску с этим контрагентом слишком высока.", "Our exposure to this counterparty is too high."],
+        ["Трейдеры должны отслеживать свой денежный поток.", "Traders must monitor their cash flow."]
+      ]
+    },
+    "C": [
+      { "q": "What is credit risk?", "options": ["the risk that a counterparty won't pay", "the risk of shipwreck", "the risk of price increase"], "answer": "the risk that a counterparty won't pay" },
+      { "q": "What is collateral?", "options": ["an asset pledged to secure a loan", "a type of penalty", "a shipping document"], "answer": "an asset pledged to secure a loan" },
+      { "q": "Why is working capital essential for traders?", "options": ["to finance purchases before sales", "to pay penalties", "to buy insurance"], "answer": "to finance purchases before sales" },
+      { "q": "What can happen to a profitable company with poor cash flow?", "options": ["it can fail", "it will grow faster", "it will pay less tax"], "answer": "it can fail" },
+      { "q": "What is a credit limit?", "options": ["the maximum credit to a counterparty", "the minimum payment", "the interest rate"], "answer": "the maximum credit to a counterparty" }
+    ],
+    "tf": [
+      ["Credit risk is only relevant for small deals.", false],
+      ["Collateral can be cash or bank guarantees.", true],
+      ["Working capital is used to finance daily operations.", true],
+      ["Cash flow is not important if the company is profitable.", false],
+      ["Credit limits help mitigate credit risk.", true]
+    ]
+  }
+}

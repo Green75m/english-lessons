@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 16: Bulk Shipping Basics — Vessels & Cargoes",
+  "vocab": [
+    ["bulk carrier", "/bʌlk ˈkæriə/", "балкир — судно для перевозки навалочных грузов"],
+    ["vessel", "/ˈvesl/", "судно — плавучее транспортное средство"],
+    ["cargo", "/ˈkɑːɡəʊ/", "груз — товар, перевозимый на судне"],
+    ["hold", "/həʊld/", "трюм — отсек на судне для груза"],
+    ["deadweight (DWT)", "/ˈdedweɪt/", "дедвейт — полная грузоподъёмность судна"],
+    ["draft", "/drɑːft/", "осадка — глубина погружения судна в воду"],
+    ["stowage", "/ˈstəʊɪdʒ/", "укладка груза — размещение груза в трюме"],
+    ["port of loading", "/pɔːt əv ˈləʊdɪŋ/", "порт погрузки — место загрузки судна"],
+    ["port of discharge", "/pɔːt əv dɪsˈtʃɑːdʒ/", "порт выгрузки — место выгрузки судна"],
+    ["laytime", "/ˈleɪtaɪm/", "сталийное время — время, отведённое на погрузку/выгрузку"],
+    ["demurrage", "/dɪˈmʌrɪdʒ/", "демередж — штраф за простой судна сверх сталийного времени"],
+    ["bill of lading", "/bɪl əv ˈleɪdɪŋ/", "коносамент — документ на груз, подтверждающий отгрузку"]
+  ],
+  "phrases": [
+    ["«The vessel has a deadweight of 50,000 tonnes»", "«Судно имеет дедвейт 50 000 тонн». <i>Deadweight</i> = полная грузоподъёмность."],
+    ["«The cargo is stored in the ship's hold»", "«Груз хранится в трюме судна». <i>Hold</i> = трюм."],
+    ["«We must complete loading within the laytime»", "«Мы должны завершить погрузку в пределах сталийного времени». <i>Laytime</i> = сталийное время."],
+    ["«Demurrage applies if the ship waits too long»", "«Демередж применяется, если судно ждёт слишком долго». <i>Demurrage</i> = штраф за простой."]
+  ],
+  "dialogue": [
+    ["Charterer", "We need a vessel to carry 30,000 tonnes of zinc concentrate from Peru to China. What type of ship should we book?"],
+    ["You", "A Handysize or Supramax bulk carrier would be suitable. The deadweight should be around 35,000–50,000 tonnes."],
+    ["Charterer", "What about the draft? The port of loading has a draft limit of 10 meters."],
+    ["You", "We need to check the vessel's draft at full load. If the draft exceeds 10 meters, we may need to load less cargo or use a smaller vessel."],
+    ["Charterer", "And what about laytime? The port is busy, and demurrage is expensive."],
+    ["You", "We should negotiate a laytime of 5 days. If the loading takes longer, demurrage will apply. We need to ensure proper stowage to speed up the process."]
+  ],
+  "reading": "<p>Bulk shipping is the backbone of commodity trading. Without ships, metals cannot move from mines to smelters. A <b>bulk carrier</b> is a <b>vessel</b> designed to carry loose <b>cargo</b> — such as iron ore, coal, grain, or metal concentrate — in large <b>holds</b>. Unlike container ships, bulk carriers do not carry packaged goods; they carry raw materials in bulk.</p><p>The size of a bulk carrier is measured in <b>deadweight (DWT)</b> — the total weight the ship can carry, including cargo, fuel, and ballast. Common sizes include Handysize (10,000–35,000 DWT), Supramax (50,000–60,000 DWT), Panamax (60,000–80,000 DWT), and Capesize (100,000+ DWT). The choice of vessel depends on the volume of cargo, the <b>draft</b> of the ports, and the cost of <b>freight</b>.</p><p><b>Stowage</b> is the art of placing cargo in the <b>hold</b> to ensure safety and stability. Metal concentrates are heavy and dense. If the cargo is not distributed evenly, the ship may list or even capsize. Proper <b>stowage</b> is essential, especially when carrying multiple types of cargo. The <b>port of loading</b> and <b>port of discharge</b> must also be considered: some ports have draft limits, crane capacity limits, and strict regulations.</p><p><b>Laytime</b> is the time allowed for loading and unloading. If the ship is delayed beyond the laytime, the charterer must pay <b>demurrage</b> — a penalty for the extra time. Demurrage can be very expensive, so traders and charterers must plan carefully. Finally, the <b>bill of lading</b> is the key document that confirms the cargo has been shipped on board. It is required for payment, customs clearance, and insurance.</p><p>For a commodity trader, understanding bulk shipping is essential. The trader must know which vessel to book, how to stow the cargo, how to manage laytime, and how to avoid demurrage. A trader who ignores these details may face delays, penalties, and even accidents. A trader who masters them can move cargo efficiently and profitably.</p>",
+  "translation": "<p>Навалочные перевозки — это основа торговли сырьевыми товарами. Без судов металлы не могут перемещаться от шахт к плавильным заводам. <b>Балкир</b> — это <b>судно</b>, предназначенное для перевозки насыпного <b>груза</b> — такого как железная руда, уголь, зерно или металлический концентрат — в больших <b>трюмах</b>. В отличие от контейнеровозов, балкиры не перевозят упакованные товары; они перевозят сырьё навалом.</p><p>Размер балкира измеряется в <b>дедвейте (DWT)</b> — полном весе, который судно может перевезти, включая груз, топливо и балласт. Распространённые размеры включают Handysize (10 000–35 000 DWT), Supramax (50 000–60 000 DWT), Panamax (60 000–80 000 DWT) и Capesize (100 000+ DWT). Выбор судна зависит от объёма груза, <b>осадки</b> портов и стоимости <b>фрахта</b>.</p><p><b>Укладка груза</b> — это искусство размещения груза в <b>трюме</b> для обеспечения безопасности и остойчивости. Металлические концентраты тяжёлые и плотные. Если груз распределён неравномерно, судно может получить крен или даже опрокинуться. Правильная <b>укладка</b> необходима, особенно при перевозке нескольких типов груза. <b>Порт погрузки</b> и <b>порт выгрузки</b> также должны учитываться: некоторые порты имеют ограничения по осадке, грузоподъёмности кранов и строгие правила.</p><p><b>Сталийное время</b> — это время, отведённое на погрузку и выгрузку. Если судно задерживается сверх сталийного времени, фрахтователь должен платить <b>демередж</b> — штраф за дополнительное время. Демередж может быть очень дорогим, поэтому трейдеры и фрахтователи должны тщательно планировать. Наконец, <b>коносамент</b> — это ключевой документ, подтверждающий, что груз погружен на борт. Он необходим для оплаты, таможенной очистки и страхования.</p><p>Для трейдера сырьевыми товарами понимание навалочных перевозок необходимо. Трейдер должен знать, какое судно заказать, как уложить груз, как управлять сталийным временем и как избежать демереджа. Трейдер, который игнорирует эти детали, может столкнуться с задержками, штрафами и даже авариями. Трейдер, который владеет ими, может перевозить грузы эффективно и прибыльно.</p>",
+  "exercises": {
+    "A": {
+      "note": "bulk carrier · vessel · cargo · hold · deadweight · draft · stowage · laytime",
+      "items": [
+        ["A ___ is a ship for loose cargo.", "bulk carrier"],
+        ["The ___ carries the cargo across the ocean.", "vessel"],
+        ["The ___ is stored in the hold.", "cargo"],
+        ["The ___ is the compartment for cargo.", "hold"],
+        ["The ___ is the total weight the ship can carry.", "deadweight"],
+        ["The ___ is the depth of the ship in the water.", "draft"],
+        ["The ___ is the placement of cargo in the hold.", "stowage"],
+        ["The ___ is the time allowed for loading and unloading.", "laytime"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Судно имеет дедвейт 50 000 тонн.", "The vessel has a deadweight of 50,000 tonnes."],
+        ["Груз хранится в трюме судна.", "The cargo is stored in the ship's hold."],
+        ["Мы должны завершить погрузку в пределах сталийного времени.", "We must complete loading within the laytime."],
+        ["Демередж применяется, если судно ждёт слишком долго.", "Demurrage applies if the ship waits too long."],
+        ["Правильная укладка груза обеспечивает безопасность.", "Proper stowage ensures safety."]
+      ]
+    },
+    "C": [
+      { "q": "What is a bulk carrier?", "options": ["a ship for loose cargo", "a container ship", "a fishing boat"], "answer": "a ship for loose cargo" },
+      { "q": "What is deadweight?", "options": ["the total weight the ship can carry", "the depth of the ship", "the time for loading"], "answer": "the total weight the ship can carry" },
+      { "q": "What is stowage?", "options": ["the placement of cargo in the hold", "the speed of the ship", "the cost of freight"], "answer": "the placement of cargo in the hold" },
+      { "q": "What is laytime?", "options": ["the time allowed for loading and unloading", "the duration of the voyage", "the penalty for delay"], "answer": "the time allowed for loading and unloading" },
+      { "q": "What is demurrage?", "options": ["a penalty for delay beyond laytime", "a type of cargo", "a shipping document"], "answer": "a penalty for delay beyond laytime" }
+    ],
+    "tf": [
+      ["Bulk carriers carry packaged goods.", false],
+      ["Deadweight is measured in tonnes.", true],
+      ["Stowage is important for ship stability.", true],
+      ["Laytime is the time allowed for loading and unloading.", true],
+      ["Demurrage is a bonus for fast loading.", false]
+    ]
+  }
+}

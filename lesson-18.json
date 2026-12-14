@@ -1,0 +1,70 @@
+{
+  "title": "Lesson 18: TML & Moisture Certificates",
+  "vocab": [
+    ["TML (Transportable Moisture Limit)", "/tiː em el/", "предел транспортной влажности — максимальная влажность для безопасной перевозки"],
+    ["moisture content (MC)", "/ˈmɔɪstʃə ˈkɒntent/", "фактическая влажность — реальное содержание влаги в партии на момент погрузки"],
+    ["certificate", "/səˈtɪfɪkət/", "сертификат — документ, подтверждающий соответствие"],
+    ["laboratory", "/ləˈbɒrətri/", "лаборатория — место проведения анализов и тестов"],
+    ["to test", "/tə test/", "проверять — проводить испытание"],
+    ["validity", "/vəˈlɪdəti/", "срок действия — период, в течение которого документ действителен"],
+    ["samples", "/ˈsɑːmplz/", "образцы — пробы груза для анализа"],
+    ["to exceed", "/tə ɪkˈsiːd/", "превышать — быть больше допустимого"],
+    ["surveyor", "/səˈveɪə/", "сюрвейер — независимый эксперт по проверке груза"],
+    ["can test", "/kæn test/", "полевой тест — простой тест на влажность в банке"],
+    ["to re-test", "/tə riː test/", "перепроверить — провести тест повторно"],
+    ["shipper's declaration", "/ˈʃɪpəz ˌdekləˈreɪʃən/", "декларация грузоотправителя — документ с характеристиками груза"]
+  ],
+  "phrases": [
+    ["«The TML certificate is valid for 6 months»", "«Сертификат TML действителен в течение 6 месяцев». <i>Valid for</i> = действителен в течение."],
+    ["«The moisture content certificate must be issued within 7 days»", "«Сертификат влажности должен быть выдан в течение 7 дней». <i>Within</i> = в течение."],
+    ["«The actual moisture must not exceed the TML»", "«Фактическая влажность не должна превышать TML». <i>Exceed</i> = превышать."],
+    ["«We hired an independent surveyor to test the cargo»", "«Мы наняли независимого сюрвейера для проверки груза». <i>Surveyor</i> = эксперт."]
+  ],
+  "dialogue": [
+    ["Master", "I have received the TML certificate and the moisture certificate. But I notice the moisture certificate is dated 10 days ago. That's too old."],
+    ["Shipper", "I apologize. There was a delay in the port. We will re-test the cargo and issue a new certificate."],
+    ["Master", "Thank you. Also, I need the shipper's declaration with the IMSBC classification of the cargo."],
+    ["Shipper", "We have it. The cargo is Group A, and the TML is 9.5%. We will also arrange an independent surveyor to be present during loading."],
+    ["Master", "Good. If it rains during loading, we will stop and require a new moisture test. The safety of the vessel is my priority."]
+  ],
+  "reading": "<p>Before loading a Group A cargo, the shipper must provide two key documents: the <b>TML certificate</b> and the <b>moisture content (MC) certificate</b>. These documents are required by the IMSBC Code and are essential for the safety of the vessel. Without them, the master must refuse to load the cargo.</p><p>The <b>TML certificate</b> is issued by a recognized <b>laboratory</b> after testing representative <b>samples</b> of the cargo. It confirms the maximum moisture level at which the cargo can be safely transported. The TML certificate is typically valid for up to 6 months, because the properties of the ore can change over time. The <b>validity</b> of the certificate is important — if it is expired, a new test is required.</p><p>The <b>moisture content certificate</b> is different. It confirms the actual moisture content of the specific cargo being loaded. This certificate must be issued no more than 7 days before loading. If it rains during loading, the moisture content may increase, and the cargo must be <b>re-tested</b>. The shipper must also provide a <b>shipper's declaration</b> with the IMSBC classification of the cargo.</p><p>In addition to the certificates, an independent <b>surveyor</b> may be hired to verify the cargo. The surveyor can perform a <b>can test</b> — a simple field test where a sample of the cargo is placed in a can and shaken. If the surface becomes wet or liquid, the cargo may be unsafe. The can test is not a substitute for laboratory testing, but it is a useful preliminary check.</p><p>For a commodity trader, managing certificates is part of the job. A trader must ensure that the certificates are valid, that the samples are representative, and that the moisture content does not <b>exceed</b> the TML. A trader who ignores these requirements may face delays, rejection of the cargo, or even a serious accident. In commodity trading, documentation is not just paperwork — it is a safety requirement.</p>",
+  "translation": "<p>Перед погрузкой груза группы А грузоотправитель должен предоставить два ключевых документа: <b>сертификат TML</b> и <b>сертификат фактической влажности (MC)</b>. Эти документы требуются Кодексом ММОГ и необходимы для безопасности судна. Без них капитан должен отказаться от погрузки груза.</p><p><b>Сертификат TML</b> выдаётся признанной <b>лабораторией</b> после тестирования репрезентативных <b>образцов</b> груза. Он подтверждает максимальный уровень влажности, при котором груз можно безопасно перевозить. Сертификат TML обычно действителен до 6 месяцев, поскольку свойства руды могут меняться со временем. <b>Срок действия</b> сертификата важен — если он истёк, требуется новый тест.</p><p><b>Сертификат фактической влажности</b> — это другое. Он подтверждает фактическое содержание влаги в конкретной партии груза, которая загружается. Этот сертификат должен быть выдан не позднее чем за 7 дней до погрузки. Если во время погрузки идёт дождь, содержание влаги может увеличиться, и груз должен быть <b>перепроверен</b>. Грузоотправитель также должен предоставить <b>декларацию грузоотправителя</b> с классификацией груза по Кодексу ММОГ.</p><p>Помимо сертификатов, может быть нанят независимый <b>сюрвейер</b> для проверки груза. Сюрвейер может выполнить <b>полевой тест</b> — простой тест, при котором образец груза помещается в банку и встряхивается. Если поверхность становится влажной или жидкой, груз может быть небезопасным. Полевой тест не заменяет лабораторное тестирование, но является полезной предварительной проверкой.</p><p>Для трейдера сырьевыми товарами управление сертификатами — часть работы. Трейдер должен гарантировать, что сертификаты действительны, что образцы репрезентативны, а содержание влаги не <b>превышает</b> TML. Трейдер, который игнорирует эти требования, может столкнуться с задержками, отклонением груза или даже серьёзной аварией. В торговле сырьевыми товарами документация — это не просто бумажная работа, это требование безопасности.</p>",
+  "exercises": {
+    "A": {
+      "note": "TML · moisture content · certificate · laboratory · validity · samples · exceed · surveyor",
+      "items": [
+        ["The ___ is the maximum safe moisture level.", "TML"],
+        ["The ___ is the actual moisture in the cargo.", "moisture content"],
+        ["The ___ confirms the test results.", "certificate"],
+        ["The TML is determined by a ___.", "laboratory"],
+        ["The ___ of the certificate is typically 6 months.", "validity"],
+        ["Representative ___ are taken from the cargo.", "samples"],
+        ["The moisture must not ___ the TML.", "exceed"],
+        ["An independent ___ can verify the cargo.", "surveyor"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Сертификат TML действителен в течение 6 месяцев.", "The TML certificate is valid for 6 months."],
+        ["Сертификат влажности должен быть выдан в течение 7 дней.", "The moisture content certificate must be issued within 7 days."],
+        ["Фактическая влажность не должна превышать TML.", "The actual moisture must not exceed the TML."],
+        ["Мы наняли независимого сюрвейера для проверки груза.", "We hired an independent surveyor to test the cargo."],
+        ["Груз должен быть перепроверен после дождя.", "The cargo must be re-tested after rain."]
+      ]
+    },
+    "C": [
+      { "q": "What is the TML certificate?", "options": ["a document confirming the maximum safe moisture level", "a document confirming the actual moisture", "a shipping document"], "answer": "a document confirming the maximum safe moisture level" },
+      { "q": "How long is the TML certificate usually valid?", "options": ["6 months", "7 days", "1 year"], "answer": "6 months" },
+      { "q": "How long before loading must the moisture certificate be issued?", "options": ["7 days", "1 month", "6 months"], "answer": "7 days" },
+      { "q": "What is a can test?", "options": ["a simple field test for moisture", "a laboratory analysis", "a type of shipping document"], "answer": "a simple field test for moisture" },
+      { "q": "What happens if the moisture content exceeds the TML?", "options": ["the cargo must be re-tested or rejected", "the ship can sail faster", "the cargo becomes lighter"], "answer": "the cargo must be re-tested or rejected" }
+    ],
+    "tf": [
+      ["The TML certificate is valid for 6 months.", true],
+      ["The moisture certificate can be issued a month before loading.", false],
+      ["The actual moisture must not exceed the TML.", true],
+      ["An independent surveyor can verify the cargo.", true],
+      ["A can test replaces the laboratory test.", false]
+    ]
+  }
+}

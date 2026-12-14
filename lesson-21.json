@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 21: Storage & Warehousing of Concentrates",
+  "vocab": [
+    ["warehouse", "/ˈweəhaʊs/", "склад — помещение для хранения товаров"],
+    ["storage", "/ˈstɔːrɪdʒ/", "хранение — процесс размещения товаров на складе"],
+    ["stockpile", "/ˈstɒkpaɪl/", "штабель — складированный запас сыпучего груза"],
+    ["moisture protection", "/ˈmɔɪstʃə prəˈtekʃən/", "защита от влаги — меры по предотвращению намокания груза"],
+    ["covered storage", "/ˈkʌvəd ˈstɔːrɪdʒ/", "крытое хранение — хранение под крышей"],
+    ["open storage", "/ˈəʊpən ˈstɔːrɪdʒ/", "открытое хранение — хранение на открытой площадке"],
+    ["inventory", "/ˈɪnvəntri/", "инвентаризация — подсчёт и учёт товаров на складе"],
+    ["blending", "/ˈblendɪŋ/", "смешивание — соединение разных партий концентрата"],
+    ["quality control", "/ˈkwɒləti kənˈtrəʊl/", "контроль качества — проверка соответствия стандартам"],
+    ["segregation", "/ˌseɡrɪˈɡeɪʃən/", "разделение — хранение разных грузов отдельно"],
+    ["to deteriorate", "/tə dɪˈtɪəriəreɪt/", "ухудшаться — портиться со временем"],
+    ["loss", "/lɒs/", "потеря — утрата части груза"]
+  ],
+  "phrases": [
+    ["«The concentrate must be stored in covered storage»", "«Концентрат должен храниться в крытом складе». <i>Covered storage</i> = крытое хранение."],
+    ["«Open storage exposes the cargo to rain»", "«Открытое хранение подвергает груз воздействию дождя». <i>Expose to</i> = подвергать воздействию."],
+    ["«Blending can improve the quality of the cargo»", "«Смешивание может улучшить качество груза». <i>Improve</i> = улучшить."],
+    ["«We need to prevent loss during storage»", "«Нам нужно предотвратить потери при хранении». <i>Prevent</i> = предотвратить."]
+  ],
+  "dialogue": [
+    ["Warehouse Manager", "We have 15,000 tonnes of zinc concentrate arriving next week. Where should we store it?"],
+    ["You", "The concentrate has high moisture content. It must be stored in covered storage to protect it from rain."],
+    ["Warehouse Manager", "What about the different grades? We have two shipments with different zinc content."],
+    ["You", "They must be kept in separate stockpiles. Segregation is important to avoid blending by accident. We also need to monitor the moisture content regularly."],
+    ["Warehouse Manager", "Good. We will conduct an inventory check every week and test the quality."],
+    ["You", "Perfect. Proper storage prevents deterioration and loss. That protects our margin."]
+  ],
+  "reading": "<p>Storage is a critical part of commodity trading. Metal concentrates are often stored for weeks or months between the mine and the smelter. If the storage is poor, the cargo can <b>deteriorate</b> — moisture can increase, impurities can mix, and the quality can fall. This is why traders must ensure proper <b>warehousing</b> and <b>storage</b> conditions.</p><p>There are two main types of storage: <b>covered storage</b> and <b>open storage</b>. Covered storage protects the cargo from rain and snow. It is essential for Group A cargoes, which are prone to liquefaction. Open storage is cheaper but exposes the cargo to the weather. If the cargo gets wet, its moisture content may <b>exceed</b> the TML, and the cargo may be unsafe to ship.</p><p><b>Segregation</b> is another important requirement. Different grades of concentrate must be kept separate. If two grades are mixed accidentally, the quality of both may be affected. <b>Blending</b> should be a deliberate decision, not an accident. Traders often blend different concentrates to achieve a specific chemical composition, but this must be done under controlled conditions.</p><p><b>Quality control</b> is essential during storage. The trader must regularly test the moisture content, the metal content, and the level of impurities. <b>Inventory</b> checks must be conducted to confirm that the quantity of stored material matches the records. If there is a <b>loss</b> — for example, due to wind or spillage — the trader must investigate and prevent further loss.</p><p>For a commodity trader, storage is not just a logistical detail — it is a financial risk. Poor storage can lead to rejection of the cargo, penalties, or even a serious accident. A trader who manages storage carefully protects the value of the cargo and ensures that it arrives at the smelter in good condition.</p>",
+  "translation": "<p>Хранение — это критически важная часть торговли сырьевыми товарами. Металлические концентраты часто хранятся неделями или месяцами между шахтой и плавильным заводом. Если хранение плохое, груз может <b>ухудшиться</b> — влажность может увеличиться, примеси могут смешаться, а качество может упасть. Именно поэтому трейдеры должны обеспечивать надлежащие условия <b>складирования</b> и <b>хранения</b>.</p><p>Есть два основных типа хранения: <b>крытое хранение</b> и <b>открытое хранение</b>. Крытое хранение защищает груз от дождя и снега. Оно необходимо для грузов группы А, которые склонны к разжижению. Открытое хранение дешевле, но подвергает груз воздействию погоды. Если груз намокнет, содержание влаги может <b>превысить</b> TML, и груз может стать небезопасным для перевозки.</p><p><b>Разделение</b> — ещё одно важное требование. Разные сорта концентрата должны храниться отдельно. Если два сорта смешаются случайно, качество обоих может пострадать. <b>Смешивание</b> должно быть осознанным решением, а не случайностью. Трейдеры часто смешивают разные концентраты для достижения определённого химического состава, но это должно делаться в контролируемых условиях.</p><p><b>Контроль качества</b> необходим во время хранения. Трейдер должен регулярно проверять содержание влаги, содержание металла и уровень примесей. <b>Инвентаризация</b> должна проводиться для подтверждения того, что количество хранимого материала соответствует записям. Если есть <b>потеря</b> — например, из-за ветра или просыпания — трейдер должен расследовать и предотвратить дальнейшие потери.</p><p>Для трейдера сырьевыми товарами хранение — это не просто логистическая деталь, это финансовый риск. Плохое хранение может привести к отклонению груза, штрафам или даже серьёзной аварии. Трейдер, который тщательно управляет хранением, защищает стоимость груза и гарантирует, что он прибудет на завод в хорошем состоянии.</p>",
+  "exercises": {
+    "A": {
+      "note": "warehouse · storage · stockpile · moisture protection · covered storage · inventory · blending · quality control",
+      "items": [
+        ["The ___ is the building for storing goods.", "warehouse"],
+        ["The ___ is the process of keeping goods.", "storage"],
+        ["The cargo is kept in a ___.", "stockpile"],
+        ["___ protects the cargo from rain.", "moisture protection"],
+        ["___ is essential for Group A cargoes.", "covered storage"],
+        ["The ___ check confirms the quantity of stored material.", "inventory"],
+        ["___ is the deliberate mixing of different concentrates.", "blending"],
+        ["___ ensures the cargo meets the required standards.", "quality control"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Концентрат должен храниться в крытом складе.", "The concentrate must be stored in covered storage."],
+        ["Открытое хранение подвергает груз воздействию дождя.", "Open storage exposes the cargo to rain."],
+        ["Смешивание может улучшить качество груза.", "Blending can improve the quality of the cargo."],
+        ["Нам нужно предотвратить потери при хранении.", "We need to prevent loss during storage."],
+        ["Разные сорта концентрата должны храниться отдельно.", "Different grades of concentrate must be kept separate."]
+      ]
+    },
+    "C": [
+      { "q": "Why is covered storage essential for Group A cargoes?", "options": ["to protect from rain and moisture", "to save money", "to speed up loading"], "answer": "to protect from rain and moisture" },
+      { "q": "What is segregation?", "options": ["keeping different grades separate", "mixing different grades", "testing the cargo"], "answer": "keeping different grades separate" },
+      { "q": "What is blending?", "options": ["the deliberate mixing of concentrates", "the accidental mixing of cargo", "the testing of moisture"], "answer": "the deliberate mixing of concentrates" },
+      { "q": "What is an inventory check?", "options": ["a count of stored material", "a test for moisture", "a shipping document"], "answer": "a count of stored material" },
+      { "q": "What can poor storage cause?", "options": ["deterioration and loss", "faster loading", "higher quality"], "answer": "deterioration and loss" }
+    ],
+    "tf": [
+      ["Covered storage protects cargo from rain.", true],
+      ["Open storage is always better for Group A cargoes.", false],
+      ["Segregation means keeping different grades separate.", true],
+      ["Blending should be accidental.", false],
+      ["Inventory checks confirm the quantity of stored material.", true]
+    ]
+  }
+}

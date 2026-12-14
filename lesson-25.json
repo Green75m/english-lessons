@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 25: KYC, Due Diligence & Sanctions Screening",
+  "vocab": [
+    ["KYC (Know Your Customer)", "/ˌkeɪ waɪ ˈsiː/", "«знай своего клиента» — процедура проверки контрагента"],
+    ["due diligence", "/ˌdjuː ˈdɪlɪdʒəns/", "комплексная проверка — юридическая и финансовая проверка партнёра"],
+    ["sanctions screening", "/ˈsæŋkʃənz ˈskriːnɪŋ/", "проверка на санкции — проверка по санкционным спискам"],
+    ["beneficial owner", "/ˌbenɪˈfɪʃəl ˈəʊnə/", "конечный бенефициар — реальный владелец компании"],
+    ["red flag", "/ˌred ˈflæɡ/", "тревожный сигнал — признак возможной проблемы"],
+    ["restricted party", "/rɪˈstrɪktɪd ˈpɑːti/", "лицо под ограничениями — компания или лицо под санкциями"],
+    ["onboarding", "/ˈɒnbɔːdɪŋ/", "подключение — процесс принятия нового контрагента"],
+    ["compliance", "/kəmˈplaɪəns/", "комплаенс — соблюдение нормативных требований"],
+    ["document trail", "/ˈdɒkjʊmənt treɪl/", "документальный след — цепочка подтверждающих документов"],
+    ["source of funds", "/sɔːs əv fʌndz/", "источник средств — происхождение денег"],
+    ["to verify", "/tə ˈverɪfaɪ/", "проверять — подтверждать подлинность"],
+    ["to flag", "/tə flæɡ/", "пометить — отметить как подозрительное"]
+  ],
+  "phrases": [
+    ["«We run KYC checks before onboarding»", "«Мы проводим проверку KYC перед подключением». <i>Run a check</i> = провести проверку."],
+    ["«This transaction raises a red flag»", "«Эта сделка вызывает тревогу». <i>Red flag</i> = тревожный сигнал."],
+    ["«We must verify the beneficial owner»", "«Мы должны проверить конечного бенефициара». <i>Verify</i> = проверять."],
+    ["«The counterparty is on the sanctions list»", "«Контрагент находится в санкционном списке». <i>Sanctions list</i> = санкционный список."]
+  ],
+  "dialogue": [
+    ["Compliance Officer", "We have a new buyer for the zinc concentrate. They are registered in the UAE. I need you to run KYC and due diligence."],
+    ["You", "Understood. I have their corporate documents. Let me check the beneficial owner."],
+    ["Compliance Officer", "Great. Did you check if their director is on any sanctions lists?"],
+    ["You", "Yes, I ran the sanctions screening. But there is a red flag. Their shipping company is owned by a restricted party."],
+    ["Compliance Officer", "Then we cannot proceed with this deal. We must comply with international regulations. Flag the transaction."],
+    ["You", "Agreed. I will inform the buyer that we cannot cooperate due to compliance issues."]
+  ],
+  "reading": "<p><b>Compliance</b> is a critical part of commodity trading. In the metals industry, traders must ensure that they do not violate international laws, such as <b>sanctions</b>. Sanctions are restrictions imposed by governments or the UN, preventing trade with certain countries, companies, or individuals — known as <b>restricted parties</b>.</p><p>Before doing business, a trader must perform <b>KYC (Know Your Customer)</b> checks. This means identifying the <b>beneficial owner</b> — the real person who ultimately owns or controls the company. This prevents money laundering and fraud. The trader must also review the <b>document trail</b> — the company's registration, financial history, and ownership structure.</p><p>Every transaction requires <b>due diligence</b>. Traders use specialized databases to run <b>sanctions screening</b>. If a name matches a sanctions list, the system will <b>flag</b> the transaction. Sometimes, even an unusual shipping route or a sudden change in ownership can raise a <b>red flag</b>. The <b>source of funds</b> must also be verified.</p><p>The <b>onboarding</b> process is the formal procedure for accepting a new counterparty. It includes collecting documents, verifying the beneficial owner, and running sanctions screening. If any red flag is found, the compliance team must investigate before deciding whether to proceed. In some cases, the transaction must be rejected.</p><p>Good compliance is not just about avoiding fines. It is about building trust. <b>Counterparties</b> prefer to work with companies that take compliance seriously, because it reduces their own risk. In the long run, a strong compliance culture is a competitive advantage — not a burden. A trader who ignores compliance may lose their license, their reputation, and their business.</p>",
+  "translation": "<p><b>Комплаенс</b> — критически важная часть торговли сырьевыми товарами. В металлургической промышленности трейдеры должны гарантировать, что они не нарушают международные законы, такие как <b>санкции</b>. Санкции — это ограничения, введённые правительствами или ООН, запрещающие торговлю с определёнными странами, компаниями или лицами — известными как <b>лица под ограничениями</b>.</p><p>Перед началом работы трейдер должен провести проверки <b>KYC («знай своего клиента»)</b>. Это означает установление <b>конечного бенефициара</b> — реального человека, который в конечном итоге владеет компанией или контролирует её. Это предотвращает отмывание денег и мошенничество. Трейдер также должен изучить <b>документальный след</b> — регистрацию компании, финансовую историю и структуру собственности.</p><p>Каждая транзакция требует <b>комплексной проверки</b>. Трейдеры используют специализированные базы данных для <b>проверки на санкции</b>. Если имя совпадает с санкционным списком, система <b>помечает</b> транзакцию. Иногда даже необычный маршрут доставки или внезапная смена владельца могут вызвать <b>тревожный сигнал</b>. Также должен быть проверен <b>источник средств</b>.</p><p>Процесс <b>подключения</b> — это формальная процедура принятия нового контрагента. Он включает сбор документов, проверку конечного бенефициара и проверку на санкции. Если обнаружен какой-либо тревожный сигнал, команда по комплаенсу должна провести расследование, прежде чем решить, продолжать ли. В некоторых случаях сделка должна быть отклонена.</p><p>Хороший комплаенс — это не только избегание штрафов. Это построение доверия. <b>Контрагенты</b> предпочитают работать с компаниями, которые серьёзно относятся к комплаенсу, потому что это снижает их собственный риск. В долгосрочной перспективе сильная культура комплаенса — это конкурентное преимущество, а не бремя. Трейдер, который игнорирует комплаенс, может потерять лицензию, репутацию и бизнес.</p>",
+  "exercises": {
+    "A": {
+      "note": "KYC · due diligence · sanctions screening · beneficial owner · red flag · restricted party · onboarding · source of funds",
+      "items": [
+        ["The procedure for checking a counterparty is ___.", "KYC"],
+        ["The comprehensive check of a partner is ___.", "due diligence"],
+        ["Checking against sanctions lists is ___.", "sanctions screening"],
+        ["The real owner of a company is the ___.", "beneficial owner"],
+        ["A signal of a possible problem is a ___.", "red flag"],
+        ["A company under sanctions is a ___.", "restricted party"],
+        ["The process of accepting a new counterparty is ___.", "onboarding"],
+        ["The origin of money is the ___.", "source of funds"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Мы проводим проверку KYC перед подключением.", "We run KYC checks before onboarding."],
+        ["Эта сделка вызывает тревогу.", "This transaction raises a red flag."],
+        ["Мы должны проверить конечного бенефициара.", "We must verify the beneficial owner."],
+        ["Контрагент находится в санкционном списке.", "The counterparty is on the sanctions list."],
+        ["Мы не можем продолжать сделку из-за комплаенса.", "We cannot proceed with the deal due to compliance."]
+      ]
+    },
+    "C": [
+      { "q": "What does KYC stand for?", "options": ["Know Your Customer", "Keep Your Cash", "Know Your Contract"], "answer": "Know Your Customer" },
+      { "q": "What is the beneficial owner?", "options": ["the real person who controls the company", "the company's director", "the shipping agent"], "answer": "the real person who controls the company" },
+      { "q": "What is a red flag?", "options": ["a signal of a possible problem", "a positive sign", "a type of contract"], "answer": "a signal of a possible problem" },
+      { "q": "What is sanctions screening?", "options": ["checking against sanctions lists", "checking the quality of cargo", "checking the price"], "answer": "checking against sanctions lists" },
+      { "q": "What is the source of funds?", "options": ["the origin of the money", "the company's profit", "the cargo value"], "answer": "the origin of the money" }
+    ],
+    "tf": [
+      ["KYC means Know Your Customer.", true],
+      ["A red flag is a positive signal.", false],
+      ["The beneficial owner is the real person behind the company.", true],
+      ["Sanctions screening is part of compliance.", true],
+      ["Compliance is only about avoiding fines.", false]
+    ]
+  }
+}

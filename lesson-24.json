@@ -1,0 +1,72 @@
+{
+  "title": "Lesson 24: Review & Simulation — Logistics Risk Report",
+  "vocab": [
+    ["risk report", "/rɪsk rɪˈpɔːt/", "отчёт о рисках — документ с анализом возможных рисков"],
+    ["to assess", "/tə əˈses/", "оценивать — определять степень риска или качества"],
+    ["mitigation", "/ˌmɪtɪˈɡeɪʃən/", "смягчение — меры по снижению риска"],
+    ["contingency plan", "/kənˈtɪndʒənsi plæn/", "план на случай непредвиденных обстоятельств"],
+    ["delay", "/dɪˈleɪ/", "задержка — превышение сроков доставки"],
+    ["bottleneck", "/ˈbɒtlnek/", "узкое место — точка, где замедляется процесс"],
+    ["to escalate", "/tə ˈeskəleɪt/", "эскалировать — передать вопрос вышестоящему руководству"],
+    ["incident", "/ˈɪnsɪdənt/", "инцидент — происшествие, нарушающее нормальный ход"],
+    ["exposure", "/ɪkˈspəʊʒə/", "подверженность риску — сумма возможных потерь"],
+    ["compliance", "/kəmˈplaɪəns/", "комплаенс — соблюдение норм и правил"],
+    ["recommendation", "/ˌrekəmenˈdeɪʃən/", "рекомендация — предложение по улучшению"],
+    ["to prioritize", "/tə praɪˈɒrɪtaɪz/", "расставлять приоритеты — выбирать главное"]
+  ],
+  "phrases": [
+    ["«We need to assess the logistics risk»", "«Нам нужно оценить логистический риск». <i>Assess</i> = оценивать."],
+    ["«The contingency plan covers delays and accidents»", "«План на случай непредвиденных обстоятельств покрывает задержки и аварии». <i>Contingency plan</i> = план действий."],
+    ["«This is a bottleneck in the supply chain»", "«Это узкое место в цепочке поставок». <i>Bottleneck</i> = узкое место."],
+    ["«We need to escalate the issue to management»", "«Нам нужно эскалировать вопрос руководству». <i>Escalate</i> = передать выше."]
+  ],
+  "dialogue": [
+    ["Manager", "We are preparing a logistics risk report for the new copper concentrate shipment. What are the main risks?"],
+    ["You", "The main risks are liquefaction, port congestion, and possible customs delays. We also need to check the TML and moisture certificates."],
+    ["Manager", "What is the mitigation plan for liquefaction?"],
+    ["You", "We must ensure that the moisture content is below the TML and that the cargo is stored in covered storage. We also need a contingency plan in case of heavy rain during loading."],
+    ["Manager", "And what about the port congestion?"],
+    ["You", "We should monitor the berth availability and have a backup port. If the delay exceeds three days, we should escalate the issue to the shipowner and consider using a different terminal."],
+    ["Manager", "Good. Include these points in the risk report and prioritize the actions."]
+  ],
+  "reading": "<p>A <b>logistics risk report</b> is a document that identifies, assesses, and mitigates the risks associated with moving cargo from the mine to the smelter. In commodity trading, logistics risks can be catastrophic: a cargo can liquefy, a ship can be delayed, or a port can be closed. A good risk report helps the trader prepare for these problems before they happen.</p><p>The first step in the report is to <b>assess</b> the risks. The trader must identify all potential problems: weather, port congestion, customs delays, documentation errors, and equipment failures. Each risk must be evaluated in terms of its likelihood and its potential <b>exposure</b> — the amount of money that could be lost.</p><p>The second step is <b>mitigation</b>. For each risk, the trader must propose a solution. For example, the risk of liquefaction can be mitigated by testing the moisture content and using covered storage. The risk of port congestion can be mitigated by booking a backup berth or using a different terminal. A <b>contingency plan</b> should be prepared for the most serious risks.</p><p>It is also important to identify <b>bottlenecks</b> — the points in the supply chain where delays are most likely. For example, a port with limited crane capacity may become a bottleneck during peak season. The trader should <b>prioritize</b> the risks and focus resources on the most critical ones. If a risk cannot be mitigated, the trader may need to <b>escalate</b> the issue to senior management.</p><p>Finally, the report should include <b>recommendations</b> for future shipments. For example, using a different port, booking vessels earlier, or requiring additional documentation. A good risk report is not just a list of problems — it is a plan for action. In commodity trading, logistics risks are inevitable, but with proper preparation, they can be managed.</p>",
+  "translation": "<p><b>Отчёт о логистических рисках</b> — это документ, который выявляет, оценивает и смягчает риски, связанные с перемещением груза от шахты до плавильного завода. В торговле сырьевыми товарами логистические риски могут быть катастрофическими: груз может разжижиться, судно может задержаться, или порт может быть закрыт. Хороший отчёт о рисках помогает трейдеру подготовиться к этим проблемам до того, как они произойдут.</p><p>Первый шаг в отчёте — <b>оценить</b> риски. Трейдер должен выявить все потенциальные проблемы: погоду, заторы в порту, таможенные задержки, ошибки в документах и отказы оборудования. Каждый риск должен быть оценён с точки зрения его вероятности и потенциальной <b>подверженности риску</b> — суммы денег, которая может быть потеряна.</p><p>Второй шаг — <b>смягчение</b>. Для каждого риска трейдер должен предложить решение. Например, риск разжижения можно смягчить, проверив содержание влаги и используя крытое хранение. Риск затора в порту можно смягчить, забронировав резервный причал или используя другой терминал. Для наиболее серьёзных рисков должен быть подготовлен <b>план на случай непредвиденных обстоятельств</b>.</p><p>Также важно выявить <b>узкие места</b> — точки в цепочке поставок, где задержки наиболее вероятны. Например, порт с ограниченной грузоподъёмностью кранов может стать узким местом в пиковый сезон. Трейдер должен <b>расставить приоритеты</b> рисков и сосредоточить ресурсы на самых критичных. Если риск невозможно смягчить, трейдер может <b>эскалировать</b> вопрос высшему руководству.</p><p>Наконец, отчёт должен включать <b>рекомендации</b> для будущих отгрузок. Например, использование другого порта, бронирование судов заранее или требование дополнительных документов. Хороший отчёт о рисках — это не просто список проблем, это план действий. В торговле сырьевыми товарами логистические риски неизбежны, но при правильной подготовке ими можно управлять.</p>",
+  "exercises": {
+    "A": {
+      "note": "risk report · assess · mitigation · contingency plan · delay · bottleneck · escalate · prioritize",
+      "items": [
+        ["The ___ identifies and analyzes logistics risks.", "risk report"],
+        ["We need to ___ the likelihood and exposure of each risk.", "assess"],
+        ["The ___ plan covers unexpected events.", "contingency"],
+        ["A port with limited capacity may become a ___.", "bottleneck"],
+        ["We need to ___ the most critical risks.", "prioritize"],
+        ["If a risk cannot be mitigated, we must ___ it.", "escalate"],
+        ["The ___ for liquefaction includes moisture testing.", "mitigation"],
+        ["A long wait at the port may cause a ___.", "delay"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно оценить логистический риск.", "We need to assess the logistics risk."],
+        ["План на случай непредвиденных обстоятельств покрывает задержки и аварии.", "The contingency plan covers delays and accidents."],
+        ["Это узкое место в цепочке поставок.", "This is a bottleneck in the supply chain."],
+        ["Нам нужно эскалировать вопрос руководству.", "We need to escalate the issue to management."],
+        ["Мы должны расставить приоритеты рисков.", "We must prioritize the risks."]
+      ]
+    },
+    "C": [
+      { "q": "What is a logistics risk report?", "options": ["a document that identifies and mitigates risks", "a shipping contract", "a type of insurance"], "answer": "a document that identifies and mitigates risks" },
+      { "q": "What is mitigation?", "options": ["measures to reduce risk", "a penalty for delay", "a type of cargo"], "answer": "measures to reduce risk" },
+      { "q": "What is a bottleneck?", "options": ["a point where the process slows down", "a type of vessel", "a documentation error"], "answer": "a point where the process slows down" },
+      { "q": "What should a trader do if a risk cannot be mitigated?", "options": ["escalate it to management", "ignore it", "cancel the shipment"], "answer": "escalate it to management" },
+      { "q": "What is a contingency plan?", "options": ["a plan for unexpected events", "a shipping schedule", "a quality certificate"], "answer": "a plan for unexpected events" }
+    ],
+    "tf": [
+      ["A logistics risk report identifies risks and proposes solutions.", true],
+      ["Port congestion is not a logistics risk.", false],
+      ["A bottleneck can slow down the supply chain.", true],
+      ["A contingency plan is prepared for serious risks.", true],
+      ["Logistics risks can be completely eliminated.", false]
+    ]
+  }
+}

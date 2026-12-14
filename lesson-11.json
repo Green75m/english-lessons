@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 11: Sales Contracts — Terms & Conditions",
+  "vocab": [
+    ["sales contract", "/seɪlz ˈkɒntrækt/", "договор купли-продажи — юридическое соглашение между продавцом и покупателем"],
+    ["terms and conditions", "/tɜːmz ənd kənˈdɪʃənz/", "условия договора — правила и обязательства сторон"],
+    ["delivery terms", "/dɪˈlɪvəri tɜːmz/", "условия поставки — сроки, место и способ доставки"],
+    ["quality specification", "/ˈkwɒləti ˌspesɪfɪˈkeɪʃən/", "спецификация качества — требования к составу и примесям"],
+    ["force majeure", "/ˌfɔːs mæˈʒɜː/", "форс-мажор — обстоятельства непреодолимой силы"],
+    ["sanctions clause", "/ˈsæŋkʃənz klɔːz/", "санкционная оговорка — условие о соблюдении санкций"],
+    ["governing law", "/ˈɡʌvənɪŋ lɔː/", "применимое право — законодательство, регулирующее договор"],
+    ["arbitration", "/ˌɑːbɪˈtreɪʃən/", "арбитраж — разрешение споров вне суда"],
+    ["default", "/dɪˈfɔːlt/", "неисполнение обязательств — нарушение условий договора"],
+    ["liability", "/ˌlaɪəˈbɪləti/", "ответственность — обязанность возместить убытки"],
+    ["to breach", "/tə briːtʃ/", "нарушить — не выполнить условие договора"],
+    ["amendment", "/əˈmendmənt/", "поправка — изменение условий договора"]
+  ],
+  "phrases": [
+    ["«The contract includes a force majeure clause»", "«Договор включает оговорку о форс-мажоре». <i>Force majeure</i> /ˌfɔːs mæˈʒɜː/ = непреодолимая сила."],
+    ["«We must comply with the sanctions clause»", "«Мы должны соблюдать санкционную оговорку». <i>Comply with</i> = соблюдать."],
+    ["«Any dispute will be resolved by arbitration»", "«Любой спор будет разрешён арбитражем». <i>Dispute</i> /dɪˈspjuːt/ = спор."],
+    ["«A breach of contract may lead to liability»", "«Нарушение договора может привести к ответственности». <i>Breach</i> = нарушение."]
+  ],
+  "dialogue": [
+    ["Buyer", "We have reviewed your draft sales contract. The delivery terms look acceptable, but we need to discuss the quality specification."],
+    ["You", "The specification requires 24% copper and a maximum of 0.3% arsenic. Is that a problem?"],
+    ["Buyer", "Our smelter can handle 0.4% arsenic. Can we amend the specification to 0.4%?"],
+    ["You", "We can agree to 0.4%, but the price will be adjusted for the higher penalty. Also, we need to include a sanctions clause."],
+    ["Buyer", "Agreed. And for disputes, we propose arbitration in London under English law."],
+    ["You", "That's acceptable. Let's finalize the contract with these amendments."]
+  ],
+  "reading": "<p>A <b>sales contract</b> is the legal foundation of every commodity trade. It defines the rights and obligations of both parties: the seller and the buyer. Unlike a simple purchase order, a commodity sales contract is a complex document that covers <b>delivery terms</b>, <b>quality specifications</b>, payment conditions, and dispute resolution.</p><p>One of the most important sections is the <b>quality specification</b>. This defines the exact chemical composition of the concentrate: the minimum metal content, the maximum levels of impurities such as arsenic and mercury, and the moisture content. If the actual cargo does not meet the specification, the buyer may reject it or apply penalties. This is why traders must ensure that the quality specification matches the smelter's requirements.</p><p>Another critical clause is <b>force majeure</b>. This clause excuses a party from liability if it cannot fulfill the contract due to events beyond its control: natural disasters, wars, strikes, or government actions. In commodity trading, force majeure is often invoked during mine closures or shipping disruptions. However, the clause must be carefully worded — some buyers try to use force majeure as an excuse for non-payment, which is not acceptable.</p><p>Modern contracts also include a <b>sanctions clause</b>. This requires both parties to comply with international sanctions and to confirm that neither party is a restricted entity. If a party <b>breaches</b> the sanctions clause, the other party may terminate the contract and claim <b>liability</b> for damages. In today's geopolitical environment, the sanctions clause is not optional — it is essential.</p><p>Finally, the contract must specify the <b>governing law</b> and the dispute resolution mechanism. Most commodity contracts choose <b>arbitration</b> rather than court litigation, because arbitration is faster, more confidential, and enforceable across borders. Any <b>amendment</b> to the contract must be made in writing and signed by both parties. A well-drafted contract protects both sides and prevents costly <b>default</b> situations.</p>",
+  "translation": "<p><b>Договор купли-продажи</b> — это юридическая основа каждой сделки с сырьевыми товарами. Он определяет права и обязанности обеих сторон: продавца и покупателя. В отличие от простого заказа на покупку, договор купли-продажи сырьевых товаров — это сложный документ, который охватывает <b>условия поставки</b>, <b>спецификацию качества</b>, условия оплаты и разрешение споров.</p><p>Один из самых важных разделов — <b>спецификация качества</b>. Она определяет точный химический состав концентрата: минимальное содержание металла, максимальные уровни примесей, таких как мышьяк и ртуть, и содержание влаги. Если фактический груз не соответствует спецификации, покупатель может отклонить его или применить штрафы. Именно поэтому трейдеры должны гарантировать, что спецификация качества соответствует требованиям плавильного завода.</p><p>Ещё одна критическая оговорка — <b>форс-мажор</b>. Эта оговорка освобождает сторону от ответственности, если она не может выполнить договор из-за событий вне её контроля: стихийных бедствий, войн, забастовок или действий правительства. В торговле сырьевыми товарами форс-мажор часто применяется при закрытии шахт или перебоях в доставке. Однако оговорка должна быть тщательно сформулирована — некоторые покупатели пытаются использовать форс-мажор как оправдание для неоплаты, что неприемлемо.</p><p>Современные договоры также включают <b>санкционную оговорку</b>. Она требует от обеих сторон соблюдать международные санкции и подтверждать, что ни одна из сторон не является ограниченным субъектом. Если сторона <b>нарушает</b> санкционную оговорку, другая сторона может расторгнуть договор и потребовать <b>ответственности</b> за убытки. В сегодняшней геополитической обстановке санкционная оговорка не является опцией — она необходима.</p><p>Наконец, договор должен определять <b>применимое право</b> и механизм разрешения споров. Большинство сырьевых договоров выбирают <b>арбитраж</b>, а не судебное разбирательство, потому что арбитраж быстрее, конфиденциальнее и имеет силу через границы. Любая <b>поправка</b> к договору должна быть сделана в письменной форме и подписана обеими сторонами. Хорошо составленный договор защищает обе стороны и предотвращает дорогостоящие <b>неисполнения обязательств</b>.</p>",
+  "exercises": {
+    "A": {
+      "note": "sales contract · terms and conditions · delivery terms · quality specification · force majeure · sanctions clause · arbitration · liability",
+      "items": [
+        ["A ___ is the legal foundation of every commodity trade.", "sales contract"],
+        ["The ___ defines the rights and obligations of both parties.", "terms and conditions"],
+        ["The ___ specifies the chemical composition of the concentrate.", "quality specification"],
+        ["The ___ excuses a party from liability due to events beyond its control.", "force majeure"],
+        ["Both parties must comply with the ___.", "sanctions clause"],
+        ["Disputes are usually resolved by ___.", "arbitration"],
+        ["If a party breaches the contract, it may face ___.", "liability"],
+        ["The contract also specifies the ___ of the goods.", "delivery terms"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Договор включает оговорку о форс-мажоре.", "The contract includes a force majeure clause."],
+        ["Мы должны соблюдать санкционную оговорку.", "We must comply with the sanctions clause."],
+        ["Любой спор будет разрешён арбитражем.", "Any dispute will be resolved by arbitration."],
+        ["Нарушение договора может привести к ответственности.", "A breach of contract may lead to liability."],
+        ["Спецификация качества определяет химический состав.", "The quality specification defines the chemical composition."]
+      ]
+    },
+    "C": [
+      { "q": "What defines the exact chemical composition of the concentrate?", "options": ["quality specification", "delivery terms", "force majeure"], "answer": "quality specification" },
+      { "q": "What excuses a party from liability due to events beyond its control?", "options": ["force majeure", "arbitration", "sanctions clause"], "answer": "force majeure" },
+      { "q": "Why is a sanctions clause essential?", "options": ["because of the geopolitical environment", "because it is cheap", "because it speeds up delivery"], "answer": "because of the geopolitical environment" },
+      { "q": "Why do most contracts choose arbitration?", "options": ["it is faster and enforceable across borders", "it is required by law", "it is free"], "answer": "it is faster and enforceable across borders" },
+      { "q": "What is a breach of contract?", "options": ["a violation of the contract terms", "a type of penalty", "a delivery method"], "answer": "a violation of the contract terms" }
+    ],
+    "tf": [
+      ["A sales contract defines only the price.", false],
+      ["The quality specification can trigger penalties if not met.", true],
+      ["Force majeure excuses a party from liability.", true],
+      ["Sanctions clauses are optional.", false],
+      ["Arbitration is more confidential than court litigation.", true]
+    ]
+  }
+}

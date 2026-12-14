@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 14: Currency, Hedging & Price Risk",
+  "vocab": [
+    ["currency risk", "/ˈkʌrənsi rɪsk/", "валютный риск — риск потерь из-за изменения курса валют"],
+    ["exchange rate", "/ɪksˈtʃeɪndʒ reɪt/", "валютный курс — цена одной валюты в другой"],
+    ["to hedge", "/tə hedʒ/", "хеджировать — страховать риск изменения цены или курса"],
+    ["hedging", "/ˈhedʒɪŋ/", "хеджирование — страхование ценовых или валютных рисков"],
+    ["price risk", "/praɪs rɪsk/", "ценовой риск — риск потерь из-за изменения цены товара"],
+    ["forward contract", "/ˈfɔːwəd ˈkɒntrækt/", "форвардный контракт — соглашение купить или продать по фиксированной цене в будущем"],
+    ["futures contract", "/ˈfjuːtʃəz ˈkɒntrækt/", "фьючерсный контракт — биржевой стандартизированный контракт на будущую поставку"],
+    ["to lock in a price", "/tə lɒk ɪn ə praɪs/", "зафиксировать цену — установить цену заранее"],
+    ["volatility", "/ˌvɒləˈtɪləti/", "волатильность — степень колебаний цены"],
+    ["exposure", "/ɪkˈspəʊʒə/", "подверженность риску — сумма, находящаяся под риском"],
+    ["to fluctuate", "/ˈflʌktʃueɪt/", "колебаться — меняться вверх и вниз"],
+    ["spot market", "/spɒt ˈmɑːkɪt/", "спотовый рынок — рынок немедленных сделок"]
+  ],
+  "phrases": [
+    ["«We need to hedge against currency risk»", "«Нам нужно хеджировать валютный риск». <i>Hedge against</i> = страховать от."],
+    ["«The price is locked in for three months»", "«Цена зафиксирована на три месяца». <i>Lock in</i> = зафиксировать."],
+    ["«Currency volatility affects our margin»", "«Волатильность валюты влияет на нашу маржу». <i>Volatility</i> /ˌvɒləˈtɪləti/ = волатильность."],
+    ["«A forward contract protects us from price risk»", "«Форвардный контракт защищает нас от ценового риска». <i>Protect from</i> = защищать от."]
+  ],
+  "dialogue": [
+    ["Risk Manager", "We have a contract to sell copper concentrate in three months. The price is in US dollars, but our costs are in Peruvian soles. What is our currency risk?"],
+    ["You", "If the dollar weakens against the sol, our margin will decrease. We should hedge against currency risk."],
+    ["Risk Manager", "What hedging instruments can we use?"],
+    ["You", "We can use a forward contract to lock in the exchange rate. Also, we need to protect against price risk — the LME price may fluctuate."],
+    ["Risk Manager", "Can we use a futures contract for the price risk?"],
+    ["You", "Yes. A futures contract on the LME will lock in the price. Together, the forward and the futures contract will protect our margin."]
+  ],
+  "reading": "<p>In commodity trading, <b>price risk</b> and <b>currency risk</b> are two of the most important financial risks. <b>Price risk</b> is the risk that the price of the commodity will change before the trade is completed. Metal prices <b>fluctuate</b> daily on the <b>spot market</b> and on the LME. A trader who agrees to buy at one price and sell at another may lose money if the price moves in the wrong direction.</p><p><b>Currency risk</b> is the risk that the <b>exchange rate</b> between two currencies will change. In commodity trading, prices are usually quoted in US dollars, but costs may be in local currencies. If the dollar weakens, a trader's margin may decrease. This is why traders must monitor <b>currency volatility</b> and manage their <b>exposure</b>.</p><p>The main tool for managing price risk is <b>hedging</b>. A trader can use a <b>forward contract</b> or a <b>futures contract</b> to <b>lock in a price</b>. A forward contract is a private agreement between two parties to buy or sell at a fixed price on a future date. A futures contract is a standardized exchange-traded contract. Both instruments protect the trader from adverse price movements.</p><p>For currency risk, traders use similar instruments: currency forwards, currency futures, and options. A currency forward allows a trader to <b>lock in</b> an exchange rate for a future date. This protects the trader from currency fluctuations. In some cases, a trader may use a natural hedge — for example, matching costs and revenues in the same currency.</p><p>For a commodity trader, understanding price risk and currency risk is essential. A trader who does not <b>hedge</b> is exposed to the full <b>volatility</b> of the market. A trader who hedges can protect the company's margin and ensure stable profits. The goal of hedging is not to make money from price movements, but to protect the business from them.</p>",
+  "translation": "<p>В торговле сырьевыми товарами <b>ценовой риск</b> и <b>валютный риск</b> являются двумя наиболее важными финансовыми рисками. <b>Ценовой риск</b> — это риск того, что цена товара изменится до завершения сделки. Цены на металлы <b>колеблются</b> ежедневно на <b>спотовом рынке</b> и на LME. Трейдер, который соглашается купить по одной цене и продать по другой, может потерять деньги, если цена двинется в неверном направлении.</p><p><b>Валютный риск</b> — это риск того, что <b>валютный курс</b> между двумя валютами изменится. В торговле сырьевыми товарами цены обычно указываются в долларах США, но затраты могут быть в местных валютах. Если доллар ослабнет, маржа трейдера может уменьшиться. Именно поэтому трейдеры должны отслеживать <b>волатильность валюты</b> и управлять своей <b>подверженностью риску</b>.</p><p>Основной инструмент управления ценовым риском — <b>хеджирование</b>. Трейдер может использовать <b>форвардный контракт</b> или <b>фьючерсный контракт</b>, чтобы <b>зафиксировать цену</b>. Форвардный контракт — это частное соглашение между двумя сторонами купить или продать по фиксированной цене в будущем. Фьючерсный контракт — это стандартизированный биржевой контракт. Оба инструмента защищают трейдера от неблагоприятных движений цены.</p><p>Для валютного риска трейдеры используют аналогичные инструменты: валютные форварды, валютные фьючерсы и опционы. Валютный форвард позволяет трейдеру <b>зафиксировать</b> курс на будущую дату. Это защищает трейдера от колебаний валюты. В некоторых случаях трейдер может использовать естественный хедж — например, сопоставление затрат и выручки в одной валюте.</p><p>Для трейдера сырьевыми товарами понимание ценового и валютного риска необходимо. Трейдер, который не <b>хеджирует</b>, подвержен полной <b>волатильности</b> рынка. Трейдер, который хеджирует, может защитить маржу компании и обеспечить стабильную прибыль. Цель хеджирования — не заработать на движениях цены, а защитить бизнес от них.</p>",
+  "exercises": {
+    "A": {
+      "note": "currency risk · exchange rate · hedge · price risk · forward contract · futures contract · volatility · exposure",
+      "items": [
+        ["The risk of loss from currency changes is ___.", "currency risk"],
+        ["The price of one currency in another is the ___.", "exchange rate"],
+        ["To protect against price risk, traders ___ their positions.", "hedge"],
+        ["The risk that the commodity price will change is ___.", "price risk"],
+        ["A private agreement to buy at a fixed future price is a ___.", "forward contract"],
+        ["A standardized exchange-traded contract is a ___.", "futures contract"],
+        ["The degree of price fluctuations is ___.", "volatility"],
+        ["The amount at risk is our ___.", "exposure"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно хеджировать валютный риск.", "We need to hedge against currency risk."],
+        ["Цена зафиксирована на три месяца.", "The price is locked in for three months."],
+        ["Волатильность валюты влияет на нашу маржу.", "Currency volatility affects our margin."],
+        ["Форвардный контракт защищает нас от ценового риска.", "A forward contract protects us from price risk."],
+        ["Цены на металлы колеблются ежедневно.", "Metal prices fluctuate daily."]
+      ]
+    },
+    "C": [
+      { "q": "What is price risk?", "options": ["the risk that the commodity price will change", "the risk of shipwreck", "the risk of non-payment"], "answer": "the risk that the commodity price will change" },
+      { "q": "What is currency risk?", "options": ["the risk that the exchange rate will change", "the risk of a strike", "the risk of damage to cargo"], "answer": "the risk that the exchange rate will change" },
+      { "q": "What is a forward contract?", "options": ["a private agreement to buy or sell at a fixed future price", "a type of insurance", "a shipping document"], "answer": "a private agreement to buy or sell at a fixed future price" },
+      { "q": "What is the goal of hedging?", "options": ["to protect the business from price movements", "to make money from speculation", "to increase volatility"], "answer": "to protect the business from price movements" },
+      { "q": "What is volatility?", "options": ["the degree of price fluctuations", "the exchange rate", "the credit limit"], "answer": "the degree of price fluctuations" }
+    ],
+    "tf": [
+      ["Price risk is the risk that the commodity price will change.", true],
+      ["Currency risk only affects exporters, not importers.", false],
+      ["A futures contract is standardized and exchange-traded.", true],
+      ["Hedging is designed to make money from price movements.", false],
+      ["Currency forwards can protect against exchange rate fluctuations.", true]
+    ]
+  }
+}

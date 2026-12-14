@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 26: Sanctions & Trade Compliance",
+  "vocab": [
+    ["sanctions", "/ˈsæŋkʃənz/", "санкции — ограничения, введённые правительствами или ООН"],
+    ["trade compliance", "/treɪd kəmˈplaɪəns/", "торговый комплаенс — соблюдение правил международной торговли"],
+    ["restricted party", "/rɪˈstrɪktɪd ˈpɑːti/", "лицо под ограничениями — компания или лицо под санкциями"],
+    ["sanctions list", "/ˈsæŋkʃənz lɪst/", "санкционный список — перечень ограниченных лиц и компаний"],
+    ["to violate", "/tə ˈvaɪəleɪt/", "нарушать — не соблюдать закон или правило"],
+    ["penalty", "/ˈpenəlti/", "штраф — финансовая санкция за нарушение"],
+    ["licence", "/ˈlaɪsəns/", "лицензия — разрешение на определённую деятельность"],
+    ["embargo", "/ɪmˈbɑːɡəʊ/", "эмбарго — запрет на торговлю с определённой страной"],
+    ["dual-use goods", "/ˌdjuːəl ˈjuːs ɡʊdz/", "товары двойного назначения — товары, которые могут использоваться в военных целях"],
+    ["export control", "/ˈekspɔːt kənˈtrəʊl/", "экспортный контроль — регулирование экспорта товаров"],
+    ["to comply with", "/tə kəmˈplaɪ wɪð/", "соблюдать — выполнять требования"],
+    ["investigation", "/ɪnˌvestɪˈɡeɪʃən/", "расследование — проверка фактов нарушения"]
+  ],
+  "phrases": [
+    ["«We must comply with all sanctions regulations»", "«Мы должны соблюдать все санкционные правила». <i>Comply with</i> = соблюдать."],
+    ["«The company is on the sanctions list»", "«Компания находится в санкционном списке». <i>On the list</i> = в списке."],
+    ["«Violating sanctions can lead to heavy penalties»", "«Нарушение санкций может привести к тяжёлым штрафам». <i>Lead to</i> = привести к."],
+    ["«We need a licence to export these goods»", "«Нам нужна лицензия для экспорта этих товаров». <i>Licence</i> = лицензия."]
+  ],
+  "dialogue": [
+    ["Compliance Officer", "We have a shipment of copper concentrate to a buyer in a country under partial sanctions. Can we proceed?"],
+    ["You", "We need to check the exact sanctions regulations. Some transactions are allowed under a general licence, but others are prohibited."],
+    ["Compliance Officer", "What about the shipping company? Is it on the sanctions list?"],
+    ["You", "No, the shipping company is clean. But the buyer's bank is on the restricted party list. That is a red flag."],
+    ["Compliance Officer", "Then we cannot proceed. We must not violate sanctions. We need to find another buyer or another bank."],
+    ["You", "Agreed. I will document the investigation and inform management."]
+  ],
+  "reading": "<p><b>Sanctions</b> are restrictions imposed by governments, the UN, or regional bodies such as the EU. They prohibit trade with certain countries, companies, or individuals — known as <b>restricted parties</b>. In commodity trading, sanctions are a serious legal risk. A trader who <b>violates</b> sanctions can face heavy <b>penalties</b>, criminal charges, and reputational damage.</p><p><b>Trade compliance</b> is the process of ensuring that all transactions comply with sanctions and export control laws. Traders must check every counterparty against the <b>sanctions list</b>. They must also verify the cargo, the shipping route, and the banks involved. Some countries have an <b>embargo</b> — a complete ban on trade. Others have partial sanctions that allow certain transactions under a <b>licence</b>.</p><p><b>Export control</b> is another aspect of trade compliance. Some goods — such as <b>dual-use goods</b> — can be used for both civilian and military purposes. Their export is controlled and may require a licence. Metal concentrates are not usually dual-use goods, but the equipment used to process them can be. Traders must check the export regulations of the country of origin.</p><p>If a potential violation is detected, the trader must stop the transaction and conduct an <b>investigation</b>. The compliance team must document the findings and decide whether to proceed, request a licence, or reject the deal. The key principle is: if in doubt, do not proceed. It is better to lose a deal than to violate sanctions.</p><p>For a commodity trader, sanctions compliance is not optional. It is a legal requirement and a business necessity. A trader who <b>complies with</b> sanctions regulations protects the company from fines, preserves its reputation, and maintains access to international markets. In today's geopolitical environment, sanctions are constantly changing — traders must stay informed and update their compliance procedures regularly.</p>",
+  "translation": "<p><b>Санкции</b> — это ограничения, введённые правительствами, ООН или региональными органами, такими как ЕС. Они запрещают торговлю с определёнными странами, компаниями или лицами — известными как <b>лица под ограничениями</b>. В торговле сырьевыми товарами санкции являются серьёзным юридическим риском. Трейдер, который <b>нарушает</b> санкции, может столкнуться с тяжёлыми <b>штрафами</b>, уголовными обвинениями и репутационным ущербом.</p><p><b>Торговый комплаенс</b> — это процесс обеспечения того, чтобы все транзакции соответствовали санкционным законам и законам экспортного контроля. Трейдеры должны проверять каждого контрагента по <b>санкционному списку</b>. Они также должны проверять груз, маршрут доставки и банки, участвующие в сделке. Некоторые страны имеют <b>эмбарго</b> — полный запрет на торговлю. Другие имеют частичные санкции, которые разрешают определённые транзакции по <b>лицензии</b>.</p><p><b>Экспортный контроль</b> — ещё один аспект торгового комплаенса. Некоторые товары — такие как <b>товары двойного назначения</b> — могут использоваться как в гражданских, так и в военных целях. Их экспорт контролируется и может требовать лицензии. Металлические концентраты обычно не являются товарами двойного назначения, но оборудование для их переработки может быть таковым. Трейдеры должны проверять экспортные правила страны происхождения.</p><p>Если обнаружено потенциальное нарушение, трейдер должен остановить транзакцию и провести <b>расследование</b>. Команда по комплаенсу должна задокументировать выводы и решить, продолжать ли, запросить лицензию или отклонить сделку. Ключевой принцип: если есть сомнения, не продолжать. Лучше потерять сделку, чем нарушить санкции.</p><p>Для трейдера сырьевыми товарами санкционный комплаенс не является опцией. Это юридическое требование и деловая необходимость. Трейдер, который <b>соблюдает</b> санкционные правила, защищает компанию от штрафов, сохраняет репутацию и поддерживает доступ к международным рынкам. В сегодняшней геополитической обстановке санкции постоянно меняются — трейдеры должны оставаться информированными и регулярно обновлять свои процедуры комплаенса.</p>",
+  "exercises": {
+    "A": {
+      "note": "sanctions · trade compliance · restricted party · sanctions list · to violate · penalty · embargo · export control",
+      "items": [
+        ["___ are restrictions imposed by governments or the UN.", "sanctions"],
+        ["___ ensures compliance with trade laws.", "trade compliance"],
+        ["A company under sanctions is a ___.", "restricted party"],
+        ["The company is on the ___.", "sanctions list"],
+        ["A trader who breaks the law ___ sanctions.", "violates"],
+        ["Breaking the rules can lead to a ___.", "penalty"],
+        ["An ___ is a complete ban on trade.", "embargo"],
+        ["___ regulates the export of certain goods.", "export control"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Мы должны соблюдать все санкционные правила.", "We must comply with all sanctions regulations."],
+        ["Компания находится в санкционном списке.", "The company is on the sanctions list."],
+        ["Нарушение санкций может привести к тяжёлым штрафам.", "Violating sanctions can lead to heavy penalties."],
+        ["Нам нужна лицензия для экспорта этих товаров.", "We need a licence to export these goods."],
+        ["Если есть сомнения, не продолжать.", "If in doubt, do not proceed."]
+      ]
+    },
+    "C": [
+      { "q": "What are sanctions?", "options": ["restrictions imposed by governments or the UN", "fees for shipping", "taxes on imports"], "answer": "restrictions imposed by governments or the UN" },
+      { "q": "What is an embargo?", "options": ["a complete ban on trade", "a type of licence", "a shipping document"], "answer": "a complete ban on trade" },
+      { "q": "What is export control?", "options": ["regulation of exports", "a type of cargo", "a trade agreement"], "answer": "regulation of exports" },
+      { "q": "What should a trader do if a potential violation is detected?", "options": ["stop the transaction and investigate", "ignore it", "proceed quickly"], "answer": "stop the transaction and investigate" },
+      { "q": "What is a restricted party?", "options": ["a company or person under sanctions", "a bank", "a shipping company"], "answer": "a company or person under sanctions" }
+    ],
+    "tf": [
+      ["Sanctions are a serious legal risk for traders.", true],
+      ["An embargo is a partial ban on trade.", false],
+      ["Export control regulates the export of certain goods.", true],
+      ["If in doubt, proceed with the transaction.", false],
+      ["Compliance with sanctions is optional.", false]
+    ]
+  }
+}

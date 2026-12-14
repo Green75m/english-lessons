@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 17: IMSBC Group A — The Liquefaction Risk",
+  "vocab": [
+    ["liquefaction", "/ˌlɪkwɪˈfækʃən/", "разжижение — переход груза в жидкое состояние при вибрации"],
+    ["IMSBC Code", "/aɪ em es biː siː kəʊd/", "Кодекс ММОГ — Международный кодекс морской перевозки навалочных грузов"],
+    ["Group A cargo", "/ɡruːp eɪ ˈkɑːɡəʊ/", "груз группы А — груз, склонный к разжижению"],
+    ["TML (Transportable Moisture Limit)", "/tiː em el/", "предел транспортной влажности — максимальная влажность для безопасной перевозки"],
+    ["moisture content", "/ˈmɔɪstʃə ˈkɒntent/", "содержание влаги — фактическая влажность груза"],
+    ["to capsize", "/tə kæpˈsaɪz/", "опрокинуться — перевернуться (о судне)"],
+    ["to shift", "/tə ʃɪft/", "смещаться — перемещаться (о грузе)"],
+    ["free surface", "/friː ˈsɜːfɪs/", "свободная поверхность — поверхность жидкости в трюме"],
+    ["cargo hold", "/ˈkɑːɡəʊ həʊld/", "грузовой трюм — отсек для груза"],
+    ["to test", "/tə test/", "проверять — испытывать (влажность, предел)"],
+    ["certificate", "/səˈtɪfɪkət/", "сертификат — документ, подтверждающий соответствие"],
+    ["to reject", "/tə rɪˈdʒekt/", "отклонить — отказаться принять груз"]
+  ],
+  "phrases": [
+    ["«Concentrates are Group A cargoes»", "«Концентраты относятся к грузам группы А». <i>Group A</i> = склонные к разжижению."],
+    ["«The actual moisture must be below the TML»", "«Фактическая влажность должна быть ниже TML». <i>Below</i> = ниже."],
+    ["«Liquefaction can capsize a vessel»", "«Разжижение может опрокинуть судно». <i>Capsize</i> /kæpˈsaɪz/ = опрокинуться."],
+    ["«The cargo must be re-tested after rain»", "«Груз должен быть перепроверен после дождя». <i>Re-tested</i> = повторно проверен."]
+  ],
+  "dialogue": [
+    ["Master", "Before we load the copper concentrate, I need to see the TML certificate and the actual moisture certificate."],
+    ["Shipper", "Here they are. The TML is 9.5%, and the actual moisture content is 8.8%. It is below the limit."],
+    ["Master", "The certificates are dated three days ago. That's acceptable. But I must warn you: if it rains during loading, we will stop immediately."],
+    ["Shipper", "Understood. We have a plan to cover the cargo if it rains. But what happens if the moisture exceeds the TML?"],
+    ["Master", "If the moisture exceeds the TML, we cannot load the cargo. It's too dangerous. Liquefaction can capsize the ship. We would have to reject the cargo."],
+    ["Shipper", "We'll ensure the cargo stays dry. Safety is our priority too."]
+  ],
+  "reading": "<p>Metal concentrates are classified as <b>Group A cargoes</b> under the <b>IMSBC Code</b>. This means they are prone to <b>liquefaction</b> — a dangerous phenomenon in which the cargo turns into a fluid mud during the voyage. Liquefaction is one of the most serious risks in bulk shipping, and it has caused the loss of many vessels and lives.</p><p>Why does liquefaction happen? Metal concentrates contain water. Under normal conditions, the water is held in the pores between particles. But when the ship rolls and vibrates, the cargo compacts, and the water is squeezed to the surface. This creates a <b>free surface</b> of liquid mud. As the ship rolls, the liquid <b>shifts</b> to one side, creating a sudden list. If the list is too great, the ship may <b>capsize</b>.</p><p>To prevent liquefaction, the IMSBC Code requires that the actual <b>moisture content</b> of the cargo must be below the <b>TML (Transportable Moisture Limit)</b>. The TML is the maximum moisture level at which the cargo can be safely transported. The TML is determined by laboratory <b>tests</b> for each type of concentrate. The shipper must provide a <b>certificate</b> showing the TML and the actual moisture content.</p><p>The certificate for the actual moisture content must be issued no more than 7 days before loading. If it rains during loading, the cargo must be <b>re-tested</b>. If the moisture content exceeds the TML, the master must <b>reject</b> the cargo. The master has the authority and the responsibility to refuse loading if the cargo is unsafe.</p><p>For a commodity trader, understanding the liquefaction risk is essential. A trader who ships unsafe cargo may lose the vessel, the cargo, and their reputation. A trader who respects the IMSBC Code and ensures proper testing and certificates can ship safely. In commodity trading, safety is not optional — it is the foundation of the business.</p>",
+  "translation": "<p>Металлические концентраты классифицируются как <b>грузы группы А</b> по <b>Кодексу ММОГ (IMSBC)</b>. Это означает, что они склонны к <b>разжижению</b> — опасному явлению, при котором груз превращается в жидкую грязь во время рейса. Разжижение — один из самых серьёзных рисков в навалочных перевозках, и оно стало причиной гибели многих судов и людей.</p><p>Почему происходит разжижение? Металлические концентраты содержат воду. В нормальных условиях вода удерживается в порах между частицами. Но когда судно качает и вибрирует, груз уплотняется, и вода выдавливается на поверхность. Это создаёт <b>свободную поверхность</b> жидкой грязи. Когда судно качает, жидкость <b>смещается</b> на один борт, создавая внезапный крен. Если крен слишком велик, судно может <b>опрокинуться</b>.</p><p>Чтобы предотвратить разжижение, Кодекс ММОГ требует, чтобы фактическое <b>содержание влаги</b> в грузе было ниже <b>TML (предела транспортной влажности)</b>. TML — это максимальный уровень влажности, при котором груз можно безопасно перевозить. TML определяется лабораторными <b>тестами</b> для каждого типа концентрата. Грузоотправитель должен предоставить <b>сертификат</b> с указанием TML и фактического содержания влаги.</p><p>Сертификат на фактическое содержание влаги должен быть выдан не позднее чем за 7 дней до погрузки. Если во время погрузки идёт дождь, груз должен быть <b>повторно проверен</b>. Если содержание влаги превышает TML, капитан должен <b>отклонить</b> груз. Капитан имеет право и обязанность отказать в погрузке, если груз небезопасен.</p><p>Для трейдера сырьевыми товарами понимание риска разжижения необходимо. Трейдер, который отгружает небезопасный груз, может потерять судно, груз и репутацию. Трейдер, который соблюдает Кодекс ММОГ и обеспечивает надлежащее тестирование и сертификаты, может перевозить грузы безопасно. В торговле сырьевыми товарами безопасность — не опция, это основа бизнеса.</p>",
+  "exercises": {
+    "A": {
+      "note": "liquefaction · IMSBC Code · Group A cargo · TML · moisture content · capsize · free surface · reject",
+      "items": [
+        ["Concentrates can turn into liquid mud. This is called ___.", "liquefaction"],
+        ["The ___ regulates the safe transport of bulk cargoes.", "IMSBC Code"],
+        ["Concentrates are classified as ___ cargoes.", "Group A"],
+        ["The maximum safe moisture level is the ___.", "TML"],
+        ["The actual ___ must be below the TML.", "moisture content"],
+        ["Liquefaction can cause the ship to ___.", "capsize"],
+        ["Liquid mud creates a ___ in the hold.", "free surface"],
+        ["The master must ___ the cargo if it is unsafe.", "reject"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Концентраты относятся к грузам группы А.", "Concentrates are Group A cargoes."],
+        ["Фактическая влажность должна быть ниже TML.", "The actual moisture must be below the TML."],
+        ["Разжижение может опрокинуть судно.", "Liquefaction can capsize a vessel."],
+        ["Груз должен быть перепроверен после дождя.", "The cargo must be re-tested after rain."],
+        ["Капитан имеет право отклонить небезопасный груз.", "The master has the right to reject unsafe cargo."]
+      ]
+    },
+    "C": [
+      { "q": "What is liquefaction?", "options": ["the cargo turning into fluid mud", "the ship sinking", "the cargo freezing"], "answer": "the cargo turning into fluid mud" },
+      { "q": "What does TML stand for?", "options": ["Transportable Moisture Limit", "Total Metal Load", "Transport Management Logistics"], "answer": "Transportable Moisture Limit" },
+      { "q": "What happens if the moisture exceeds the TML?", "options": ["the master must reject the cargo", "the ship can sail faster", "the cargo becomes lighter"], "answer": "the master must reject the cargo" },
+      { "q": "What causes the free surface?", "options": ["water squeezed to the surface", "cargo drying", "ship loading"], "answer": "water squeezed to the surface" },
+      { "q": "Who has the authority to reject unsafe cargo?", "options": ["the master", "the shipper", "the trader"], "answer": "the master" }
+    ],
+    "tf": [
+      ["Metal concentrates are Group A cargoes.", true],
+      ["Liquefaction is not dangerous if the ship is large.", false],
+      ["The actual moisture must be below the TML.", true],
+      ["The master must accept the cargo even if it is unsafe.", false],
+      ["Re-testing is required if it rains during loading.", true]
+    ]
+  }
+}

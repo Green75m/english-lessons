@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 22: Freight Chartering & Vessel Nomination",
+  "vocab": [
+    ["chartering", "/ˈtʃɑːtərɪŋ/", "фрахтование — наём судна для перевозки груза"],
+    ["charter party", "/ˈtʃɑːtə ˈpɑːti/", "чартер — договор фрахтования судна"],
+    ["vessel nomination", "/ˈvesl ˌnɒmɪˈneɪʃən/", "номинация судна — выбор и предложение судна фрахтователем"],
+    ["freight rate", "/freɪt reɪt/", "фрахтовая ставка — цена перевозки груза"],
+    ["demurrage", "/dɪˈmʌrɪdʒ/", "демередж — штраф за простой судна сверх сталийного времени"],
+    ["despatch", "/dɪˈspætʃ/", "диспач — премия за досрочное завершение погрузки/выгрузки"],
+    ["laycan", "/ˈleɪkæn/", "лейкан — период, в который судно должно прибыть под погрузку"],
+    ["shipowner", "/ˈʃɪpˌəʊnə/", "судовладелец — владелец судна"],
+    ["charterer", "/ˈtʃɑːtərə/", "фрахтователь — сторона, нанимающая судно"],
+    ["to book a vessel", "/tə bʊk ə ˈvesl/", "забронировать судно — нанять судно для перевозки"],
+    ["cancelling date", "/ˈkænsəlɪŋ deɪt/", "дата аннулирования — крайний срок прибытия судна"],
+    ["fixture", "/ˈfɪkstʃə/", "фикстура — заключённая сделка по фрахтованию"]
+  ],
+  "phrases": [
+    ["«We need to book a vessel for the next shipment»", "«Нам нужно забронировать судно для следующей отгрузки». <i>Book a vessel</i> = нанять судно."],
+    ["«The charter party defines the freight rate and laytime»", "«Чартер определяет фрахтовую ставку и сталийное время». <i>Charter party</i> = договор фрахтования."],
+    ["«The vessel must arrive within the laycan»", "«Судно должно прибыть в пределах лейкана». <i>Laycan</i> = период прибытия."],
+    ["«Demurrage applies if loading exceeds laytime»", "«Демередж применяется, если погрузка превышает сталийное время». <i>Exceed</i> = превышать."]
+  ],
+  "dialogue": [
+    ["Charterer", "We need to ship 30,000 tonnes of copper concentrate from Peru to China. Can you find a vessel?"],
+    ["You", "Yes. I have a Handysize bulk carrier available. The vessel can be nominated for loading next week."],
+    ["Charterer", "What is the freight rate? And what is the laycan?"],
+    ["You", "The freight rate is $25 per tonne. The laycan is from the 10th to the 15th of next month. The cancelling date is the 15th."],
+    ["Charterer", "And what about demurrage and despatch?"],
+    ["You", "Demurrage is $12,000 per day, and despatch is half of that. The charter party will specify all the terms."]
+  ],
+  "reading": "<p><b>Chartering</b> is the process of hiring a vessel for the transport of goods. In commodity trading, traders and charterers need to find the right <b>shipowner</b> and agree on the terms of the <b>charter party</b> — the contract that governs the use of the vessel. The charter party is a detailed document that defines the <b>freight rate</b>, the <b>laycan</b>, demurrage, and despatch.</p><p>The <b>freight rate</b> is the price of transportation. It depends on the route, the size of the vessel, the type of cargo, and market conditions. The <b>laycan</b> (laydays and cancelling date) is the period during which the vessel must arrive at the port of loading. If the vessel arrives before the laycan, the charterer may not be ready to load. If the vessel arrives after the <b>cancelling date</b>, the charterer may cancel the charter party.</p><p><b>Vessel nomination</b> is the process by which the charterer proposes a vessel for the cargo. The shipowner must confirm that the vessel is suitable and available. Once the nomination is accepted, the <b>fixture</b> is concluded. The vessel is then committed to the voyage.</p><p><b>Demurrage</b> and <b>despatch</b> are the financial incentives in the charter party. Demurrage is a penalty paid by the charterer if the loading or discharge takes longer than the agreed laytime. Despatch is a reward paid by the shipowner if the operations are completed faster than the laytime. These terms encourage efficiency and protect both parties from delays.</p><p>For a commodity trader, chartering is a critical skill. A trader who books the right vessel at the right time can reduce costs and avoid delays. A trader who ignores the laycan or the charter party terms may face demurrage charges, cancellations, or legal disputes. In commodity trading, freight is not just a cost — it is a key element of the deal.</p>",
+  "translation": "<p><b>Фрахтование</b> — это процесс найма судна для перевозки грузов. В торговле сырьевыми товарами трейдеры и фрахтователи должны найти подходящего <b>судовладельца</b> и согласовать условия <b>чартера</b> — договора, который регулирует использование судна. Чартер — это детальный документ, который определяет <b>фрахтовую ставку</b>, <b>лейкан</b>, демередж и диспач.</p><p><b>Фрахтовая ставка</b> — это цена перевозки. Она зависит от маршрута, размера судна, типа груза и рыночных условий. <b>Лейкан</b> (сталийные дни и дата аннулирования) — это период, в течение которого судно должно прибыть в порт погрузки. Если судно прибывает до лейкана, фрахтователь может быть не готов к погрузке. Если судно прибывает после <b>даты аннулирования</b>, фрахтователь может расторгнуть чартер.</p><p><b>Номинация судна</b> — это процесс, при котором фрахтователь предлагает судно для груза. Судовладелец должен подтвердить, что судно подходит и доступно. После принятия номинации заключается <b>фикстура</b>. Судно затем закрепляется за рейсом.</p><p><b>Демередж</b> и <b>диспач</b> — это финансовые стимулы в чартере. Демередж — это штраф, который платит фрахтователь, если погрузка или выгрузка занимает больше времени, чем согласованное сталийное время. Диспач — это премия, которую платит судовладелец, если операции завершены быстрее сталийного времени. Эти условия поощряют эффективность и защищают обе стороны от задержек.</p><p>Для трейдера сырьевыми товарами фрахтование — это критический навык. Трейдер, который заказывает правильное судно в нужное время, может снизить затраты и избежать задержек. Трейдер, который игнорирует лейкан или условия чартера, может столкнуться с демереджем, отменами или юридическими спорами. В торговле сырьевыми товарами фрахт — это не просто затраты, это ключевой элемент сделки.</p>",
+  "exercises": {
+    "A": {
+      "note": "chartering · charter party · vessel nomination · freight rate · demurrage · despatch · laycan · fixture",
+      "items": [
+        ["The process of hiring a vessel is ___.", "chartering"],
+        ["The ___ is the contract for using the vessel.", "charter party"],
+        ["The ___ is the proposal of a vessel by the charterer.", "vessel nomination"],
+        ["The ___ is the price of transportation.", "freight rate"],
+        ["The ___ is a penalty for exceeding laytime.", "demurrage"],
+        ["The ___ is a reward for finishing early.", "despatch"],
+        ["The ___ is the period when the vessel must arrive.", "laycan"],
+        ["The ___ is the concluded charter agreement.", "fixture"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно забронировать судно для следующей отгрузки.", "We need to book a vessel for the next shipment."],
+        ["Чартер определяет фрахтовую ставку и сталийное время.", "The charter party defines the freight rate and laytime."],
+        ["Судно должно прибыть в пределах лейкана.", "The vessel must arrive within the laycan."],
+        ["Демередж применяется, если погрузка превышает сталийное время.", "Demurrage applies if loading exceeds laytime."],
+        ["После номинации судна заключается фикстура.", "After vessel nomination, the fixture is concluded."]
+      ]
+    },
+    "C": [
+      { "q": "What is a charter party?", "options": ["a contract for using a vessel", "a type of cargo", "a shipping document"], "answer": "a contract for using a vessel" },
+      { "q": "What is the laycan?", "options": ["the period when the vessel must arrive", "the freight rate", "the demurrage penalty"], "answer": "the period when the vessel must arrive" },
+      { "q": "What is demurrage?", "options": ["a penalty for exceeding laytime", "a reward for early completion", "a type of vessel"], "answer": "a penalty for exceeding laytime" },
+      { "q": "What is despatch?", "options": ["a reward for finishing early", "a penalty for delay", "a freight rate"], "answer": "a reward for finishing early" },
+      { "q": "What is a fixture?", "options": ["the concluded charter agreement", "the vessel nomination", "the cargo weight"], "answer": "the concluded charter agreement" }
+    ],
+    "tf": [
+      ["The charter party defines the freight rate.", true],
+      ["The laycan is the period when the vessel must arrive.", true],
+      ["Demurrage is a reward for fast loading.", false],
+      ["Despatch is half the demurrage rate in many contracts.", true],
+      ["Vessel nomination is the process of proposing a vessel.", true]
+    ]
+  }
+}

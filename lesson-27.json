@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 27: Insurance & Cargo Risk",
+  "vocab": [
+    ["insurance", "/ɪnˈʃʊərəns/", "страхование — защита от финансовых потерь"],
+    ["cargo insurance", "/ˈkɑːɡəʊ ɪnˈʃʊərəns/", "страхование груза — покрытие рисков при перевозке"],
+    ["policy", "/ˈpɒləsi/", "полис — документ страхования"],
+    ["premium", "/ˈpriːmiəm/", "страховая премия — плата за страховку"],
+    ["claim", "/kleɪm/", "претензия — требование возмещения убытков"],
+    ["coverage", "/ˈkʌvərɪdʒ/", "покрытие — объём рисков, покрываемых страховкой"],
+    ["loss", "/lɒs/", "убыток — потеря или повреждение груза"],
+    ["peril", "/ˈperəl/", "опасность — событие, вызывающее убыток"],
+    ["marine insurance", "/məˈriːn ɪnˈʃʊərəns/", "морское страхование — страхование морских перевозок"],
+    ["to insure", "/tə ɪnˈʃʊə/", "страховать — оформлять страховку"],
+    ["underwriter", "/ˈʌndəraɪtə/", "страховщик — компания, принимающая риск"],
+    ["liability", "/ˌlaɪəˈbɪləti/", "ответственность — обязанность возместить ущерб"]
+  ],
+  "phrases": [
+    ["«We need cargo insurance for the shipment»", "«Нам нужно страхование груза для отгрузки». <i>Cargo insurance</i> = страхование груза."],
+    ["«The premium depends on the value of the cargo»", "«Премия зависит от стоимости груза». <i>Premium</i> = страховая премия."],
+    ["«We filed a claim for the damaged cargo»", "«Мы подали претензию за повреждённый груз». <i>File a claim</i> = подать претензию."],
+    ["«The policy covers natural disasters and accidents»", "«Полис покрывает стихийные бедствия и аварии». <i>Cover</i> = покрывать."]
+  ],
+  "dialogue": [
+    ["Trader", "We are shipping 20,000 tonnes of copper concentrate. Do we have cargo insurance?"],
+    ["Insurance Broker", "Yes. We have a marine insurance policy that covers the cargo from the port of loading to the port of discharge."],
+    ["Trader", "What risks are covered? Does it include liquefaction and damage from heavy weather?"],
+    ["Insurance Broker", "The policy covers natural disasters, accidents, and cargo damage. But liquefaction is a special risk — it may require an additional premium."],
+    ["Trader", "We need that coverage. The cargo is Group A, and the moisture content is close to the TML."],
+    ["Insurance Broker", "Understood. We will add the liquefaction coverage and adjust the premium accordingly."]
+  ],
+  "reading": "<p><b>Cargo insurance</b> is a critical part of commodity trading. When goods are transported across oceans, they face many risks: storms, accidents, theft, and damage. Without insurance, a trader could lose millions of dollars if the cargo is damaged or lost. <b>Marine insurance</b> is the most common type of insurance for commodity shipments.</p><p>An insurance <b>policy</b> is a contract between the trader and the <b>underwriter</b> (the insurance company). The policy defines the <b>coverage</b> — the risks that are covered — and the <b>premium</b> — the amount the trader pays for the insurance. The premium depends on the value of the cargo, the route, the type of goods, and the risks involved.</p><p>The policy covers specific <b>perils</b>. These may include natural disasters (storms, earthquakes), accidents (collisions, fires), and theft. Some policies also cover <b>liability</b> — for example, if the cargo damages the ship or a third party. However, some risks are excluded, such as war, strikes, or <b>liquefaction</b>. For these, the trader may need special coverage.</p><p>If the cargo is damaged or lost, the trader must file a <b>claim</b> with the insurance company. The claim must include evidence of the <b>loss</b>, such as photographs, survey reports, and shipping documents. The underwriter will then investigate and decide whether to pay the claim. The process can take time, so traders must document everything carefully.</p><p>For a commodity trader, insurance is not just a cost — it is a risk management tool. A trader who <b>insures</b> the cargo protects the company from catastrophic losses. A trader who ignores insurance may face financial ruin if something goes wrong. In international trade, insurance is essential — it is the safety net that allows business to continue.</p>",
+  "translation": "<p><b>Страхование груза</b> — критически важная часть торговли сырьевыми товарами. Когда товары транспортируются через океаны, они сталкиваются со многими рисками: штормами, авариями, кражей и повреждениями. Без страхования трейдер может потерять миллионы долларов, если груз повреждён или утерян. <b>Морское страхование</b> — наиболее распространённый тип страхования для сырьевых отгрузок.</p><p>Страховой <b>полис</b> — это договор между трейдером и <b>страховщиком</b> (страховой компанией). Полис определяет <b>покрытие</b> — риски, которые покрываются, — и <b>премию</b> — сумму, которую трейдер платит за страхование. Премия зависит от стоимости груза, маршрута, типа товара и связанных с ним рисков.</p><p>Полис покрывает определённые <b>опасности</b>. Они могут включать стихийные бедствия (штормы, землетрясения), аварии (столкновения, пожары) и кражу. Некоторые полисы также покрывают <b>ответственность</b> — например, если груз повреждает судно или третью сторону. Однако некоторые риски исключаются, такие как война, забастовки или <b>разжижение</b>. Для них трейдеру может понадобиться специальное покрытие.</p><p>Если груз повреждён или утерян, трейдер должен подать <b>претензию</b> в страховую компанию. Претензия должна включать доказательства <b>убытка</b>, такие как фотографии, отчёты сюрвейера и отгрузочные документы. Страховщик затем проведёт расследование и решит, выплачивать ли претензию. Процесс может занять время, поэтому трейдеры должны тщательно документировать всё.</p><p>Для трейдера сырьевыми товарами страхование — это не просто затраты, это инструмент управления рисками. Трейдер, который <b>страхует</b> груз, защищает компанию от катастрофических убытков. Трейдер, который игнорирует страхование, может столкнуться с финансовым крахом, если что-то пойдёт не так. В международной торговле страхование необходимо — это та страховочная сетка, которая позволяет бизнесу продолжаться.</p>",
+  "exercises": {
+    "A": {
+      "note": "insurance · cargo insurance · policy · premium · claim · coverage · loss · marine insurance",
+      "items": [
+        ["The financial protection against loss is ___.", "insurance"],
+        ["The ___ covers the goods during transportation.", "cargo insurance"],
+        ["The ___ is the insurance contract document.", "policy"],
+        ["The ___ is the payment for the insurance.", "premium"],
+        ["A ___ is a demand for compensation.", "claim"],
+        ["The ___ defines which risks are covered.", "coverage"],
+        ["A ___ is the financial damage to the cargo.", "loss"],
+        ["The ___ is insurance for sea transport.", "marine insurance"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно страхование груза для отгрузки.", "We need cargo insurance for the shipment."],
+        ["Премия зависит от стоимости груза.", "The premium depends on the value of the cargo."],
+        ["Мы подали претензию за повреждённый груз.", "We filed a claim for the damaged cargo."],
+        ["Полис покрывает стихийные бедствия и аварии.", "The policy covers natural disasters and accidents."],
+        ["Разжижение — это специальный риск, требующий дополнительной премии.", "Liquefaction is a special risk that requires an additional premium."]
+      ]
+    },
+    "C": [
+      { "q": "What is cargo insurance?", "options": ["protection against financial loss during transportation", "a type of shipping document", "a customs fee"], "answer": "protection against financial loss during transportation" },
+      { "q": "What is a premium?", "options": ["the payment for the insurance", "the value of the cargo", "the shipping cost"], "answer": "the payment for the insurance" },
+      { "q": "What is a claim?", "options": ["a demand for compensation", "a type of policy", "a shipping route"], "answer": "a demand for compensation" },
+      { "q": "What is an underwriter?", "options": ["an insurance company", "a shipowner", "a trader"], "answer": "an insurance company" },
+      { "q": "What is a peril?", "options": ["an event that causes loss", "a type of cargo", "a port"], "answer": "an event that causes loss" }
+    ],
+    "tf": [
+      ["Cargo insurance protects against financial loss.", true],
+      ["The premium is the value of the cargo.", false],
+      ["A claim is a demand for compensation.", true],
+      ["The policy defines the coverage.", true],
+      ["Liquefaction is always covered without extra premium.", false]
+    ]
+  }
+}

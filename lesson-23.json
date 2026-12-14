@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 23: Shipping Documents & Bill of Lading",
+  "vocab": [
+    ["bill of lading (B/L)", "/bɪl əv ˈleɪdɪŋ/", "коносамент — документ на груз, подтверждающий отгрузку"],
+    ["shipping documents", "/ˈʃɪpɪŋ ˈdɒkjʊmənts/", "отгрузочные документы — комплект документов для перевозки"],
+    ["certificate of origin", "/səˈtɪfɪkət əv ˈɒrɪdʒɪn/", "сертификат происхождения — документ, подтверждающий страну происхождения товара"],
+    ["certificate of quality", "/səˈtɪfɪkət əv ˈkwɒləti/", "сертификат качества — документ, подтверждающий качество груза"],
+    ["packing list", "/ˈpækɪŋ lɪst/", "упаковочный лист — список содержимого груза"],
+    ["commercial invoice", "/kəˈmɜːʃəl ˈɪnvɔɪs/", "коммерческий счёт — документ с ценой и условиями оплаты"],
+    ["customs declaration", "/ˈkʌstəmz ˌdekləˈreɪʃən/", "таможенная декларация — документ для таможни"],
+    ["original", "/əˈrɪdʒɪnl/", "оригинал — подлинный документ"],
+    ["copy", "/ˈkɒpi/", "копия — дубликат документа"],
+    ["to issue", "/tə ˈɪʃuː/", "выдавать — оформлять документ"],
+    ["to endorse", "/tə ɪnˈdɔːs/", "индоссировать — подписывать на обороте (передавать права)"],
+    ["title", "/ˈtaɪtl/", "право собственности — юридическое право на товар"]
+  ],
+  "phrases": [
+    ["«The bill of lading is the title document»", "«Коносамент — это документ о праве собственности». <i>Title document</i> = документ о праве."],
+    ["«The carrier issues the bill of lading»", "«Перевозчик выдаёт коносамент». <i>Issue</i> = выдавать."],
+    ["«The certificate of origin confirms the country of origin»", "«Сертификат происхождения подтверждает страну происхождения». <i>Confirm</i> = подтверждать."],
+    ["«The bill of lading must be endorsed to transfer title»", "«Коносамент должен быть индоссирован для передачи права собственности». <i>Endorse</i> = индоссировать."]
+  ],
+  "dialogue": [
+    ["Bank Officer", "We have received the shipping documents from the seller. Let me check them. The bill of lading, the commercial invoice, the certificate of origin..."],
+    ["You", "Yes. And the certificate of quality and the packing list. Are they all in order?"],
+    ["Bank Officer", "The bill of lading is issued by the carrier and endorsed by the shipper. The certificate of origin confirms the goods are from Peru. The invoice matches the contract terms."],
+    ["You", "Good. Can we release the payment?"],
+    ["Bank Officer", "Yes, all documents are in order. But we need the original bill of lading, not a copy. The original is required for title transfer."],
+    ["You", "Understood. The original will be sent by courier today."]
+  ],
+  "reading": "<p>In international trade, <b>shipping documents</b> are the key to getting paid. Under a Letter of Credit, the bank will only release payment if the seller provides the correct documents. The most important document is the <b>bill of lading (B/L)</b> — the document that confirms the cargo has been shipped on board the vessel.</p><p>The bill of lading has three functions: it is a receipt for the goods, it is a contract of carriage, and it is a <b>title</b> document. As a title document, the B/L represents ownership of the goods. Whoever holds the original B/L has the right to claim the cargo. To transfer ownership, the B/L must be <b>endorsed</b> by the shipper and delivered to the buyer.</p><p>Other important documents include the <b>commercial invoice</b>, which shows the price and payment terms; the <b>certificate of origin</b>, which confirms the country where the goods were produced; the <b>certificate of quality</b>, which confirms the chemical composition; and the <b>packing list</b>, which describes the contents of each package. The <b>customs declaration</b> is required for import and export clearance.</p><p>The documents must be consistent with each other. If the invoice says one price and the contract says another, the bank may reject the documents. If the B/L shows a different weight than the certificate of quality, the buyer may raise a dispute. This is why traders must check every document carefully before presenting them to the bank.</p><p>For a commodity trader, understanding shipping documents is essential. A trader who <b>issues</b> the wrong document or fails to <b>endorse</b> the B/L may not get paid. A trader who manages the documents properly can ensure smooth payment and delivery. In commodity trading, documents are not paperwork — they are money.</p>",
+  "translation": "<p>В международной торговле <b>отгрузочные документы</b> — это ключ к получению оплаты. По аккредитиву банк переведёт деньги только в том случае, если продавец предоставит правильные документы. Самый важный документ — <b>коносамент (B/L)</b> — документ, подтверждающий, что груз погружен на борт судна.</p><p>Коносамент выполняет три функции: он является распиской в получении груза, договором перевозки и документом о <b>праве собственности</b>. Как документ о праве собственности, B/L представляет владение товаром. Тот, кто держит оригинал B/L, имеет право требовать груз. Для передачи права собственности B/L должен быть <b>индоссирован</b> грузоотправителем и передан покупателю.</p><p>Другие важные документы включают <b>коммерческий счёт</b>, который показывает цену и условия оплаты; <b>сертификат происхождения</b>, который подтверждает страну производства товара; <b>сертификат качества</b>, который подтверждает химический состав; и <b>упаковочный лист</b>, который описывает содержимое каждой упаковки. <b>Таможенная декларация</b> требуется для импортной и экспортной очистки.</p><p>Документы должны быть согласованы между собой. Если в счёте указана одна цена, а в контракте другая, банк может отклонить документы. Если в B/L указан другой вес, чем в сертификате качества, покупатель может подать спор. Именно поэтому трейдеры должны тщательно проверять каждый документ перед представлением в банк.</p><p>Для трейдера сырьевыми товарами понимание отгрузочных документов необходимо. Трейдер, который <b>выдаёт</b> неправильный документ или не может <b>индоссировать</b> B/L, может не получить оплату. Трейдер, который правильно управляет документами, может обеспечить плавную оплату и доставку. В торговле сырьевыми товарами документы — это не бумажная работа, это деньги.</p>",
+  "exercises": {
+    "A": {
+      "note": "bill of lading · shipping documents · certificate of origin · certificate of quality · commercial invoice · customs declaration · original · endorse",
+      "items": [
+        ["The ___ confirms the cargo has been shipped on board.", "bill of lading"],
+        ["The ___ are required for payment under a Letter of Credit.", "shipping documents"],
+        ["The ___ confirms the country of origin.", "certificate of origin"],
+        ["The ___ confirms the chemical composition.", "certificate of quality"],
+        ["The ___ shows the price and payment terms.", "commercial invoice"],
+        ["The ___ is required for customs clearance.", "customs declaration"],
+        ["The ___ bill of lading is required for title transfer.", "original"],
+        ["The bill of lading must be ___ to transfer ownership.", "endorsed"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Коносамент — это документ о праве собственности.", "The bill of lading is the title document."],
+        ["Перевозчик выдаёт коносамент.", "The carrier issues the bill of lading."],
+        ["Сертификат происхождения подтверждает страну происхождения.", "The certificate of origin confirms the country of origin."],
+        ["Коносамент должен быть индоссирован для передачи права собственности.", "The bill of lading must be endorsed to transfer title."],
+        ["Документы должны быть согласованы между собой.", "The documents must be consistent with each other."]
+      ]
+    },
+    "C": [
+      { "q": "What is the bill of lading?", "options": ["a document confirming the cargo has been shipped", "a type of contract", "a customs declaration"], "answer": "a document confirming the cargo has been shipped" },
+      { "q": "What is the function of the bill of lading as a title document?", "options": ["it represents ownership of the goods", "it shows the price", "it confirms the quality"], "answer": "it represents ownership of the goods" },
+      { "q": "What does the certificate of origin confirm?", "options": ["the country where the goods were produced", "the chemical composition", "the price"], "answer": "the country where the goods were produced" },
+      { "q": "What is the commercial invoice?", "options": ["a document showing the price and payment terms", "a document confirming the quality", "a document for customs"], "answer": "a document showing the price and payment terms" },
+      { "q": "Why must the bill of lading be endorsed?", "options": ["to transfer ownership", "to pay customs", "to confirm quality"], "answer": "to transfer ownership" }
+    ],
+    "tf": [
+      ["The bill of lading is a receipt for the goods.", true],
+      ["The certificate of origin confirms the chemical composition.", false],
+      ["The original bill of lading is required for title transfer.", true],
+      ["Documents must be consistent with each other.", true],
+      ["A copy of the bill of lading is sufficient for payment under a Letter of Credit.", false]
+    ]
+  }
+}

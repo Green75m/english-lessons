@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 15: Review & Simulation — Price Negotiation",
+  "vocab": [
+    ["negotiation", "/nɪˌɡəʊʃiˈeɪʃən/", "переговоры — процесс обсуждения условий сделки"],
+    ["concession", "/kənˈseʃən/", "уступка — согласие на менее выгодные условия"],
+    ["counter-offer", "/ˈkaʊntər ˈɒfə/", "контрпредложение — ответное предложение покупателя или продавца"],
+    ["leverage", "/ˈliːvərɪdʒ/", "рычаг влияния — преимущество в переговорах"],
+    ["walk-away point", "/wɔːk əˈweɪ pɔɪnt/", "точка выхода — минимально приемлемые условия"],
+    ["package deal", "/ˈpækɪdʒ diːl/", "пакетная сделка — сделка с несколькими условиями одновременно"],
+    ["win-win", "/wɪn wɪn/", "взаимовыгодный — результат, устраивающий обе стороны"],
+    ["to compromise", "/tə ˈkɒmprəmaɪz/", "пойти на компромисс — согласиться на среднее решение"],
+    ["bottom line", "/ˈbɒtəm laɪn/", "главный итог — самая важная финансовая цифра"],
+    ["to close a deal", "/tə kləʊz ə diːl/", "заключить сделку — прийти к окончательному соглашению"],
+    ["trade-off", "/ˈtreɪd ɒf/", "компромиссный выбор — отказ от одного в пользу другого"],
+    ["sticking point", "/ˈstɪkɪŋ pɔɪnt/", "камень преткновения — вопрос, по которому не удаётся договориться"]
+  ],
+  "phrases": [
+    ["«Let's find a win-win solution»", "«Давайте найдём взаимовыгодное решение». <i>Win-win</i> = выгодно обеим сторонам."],
+    ["«What is your bottom line?»", "«Какова ваша минимальная приемлемая цена?». <i>Bottom line</i> = главный итог."],
+    ["«We can make a concession on the delivery date»", "«Мы можем пойти на уступку по дате поставки». <i>Make a concession</i> = пойти на уступку."],
+    ["«That's my walk-away point»", "«Это моя точка выхода». <i>Walk-away point</i> = предел, за которым сделка не состоится."]
+  ],
+  "dialogue": [
+    ["Buyer", "We've reviewed your offer for the copper concentrate. The price is too high. We need a 5% reduction."],
+    ["You", "I understand your concern. But the LME price has risen this month, and the TC/RC are already very low. A 5% reduction is not possible."],
+    ["Buyer", "What about a 3% reduction? And we can accept a longer delivery time."],
+    ["You", "We can offer a 2% reduction if you accept CIF Shanghai and an irrevocable letter of credit. That's our bottom line."],
+    ["Buyer", "Let me check with my team. If we agree to CIF and the L/C, can you also include the gold credit in the price?"],
+    ["You", "Yes, we can include the gold credit. That would be a win-win solution. Let's close the deal."]
+  ],
+  "reading": "<p>Price negotiation is the heart of commodity trading. It is not just about the price — it is about the entire <b>package deal</b>: delivery terms, payment conditions, quality specifications, and risk allocation. A skilled trader knows that a <b>win-win</b> outcome is better than a one-sided victory, because it builds long-term relationships.</p><p>Before entering a negotiation, a trader must know their <b>walk-away point</b> — the minimum conditions they are willing to accept. This is the <b>bottom line</b>. If the other party demands more than the walk-away point, the trader must be prepared to walk away from the deal. Knowing your bottom line gives you confidence and prevents you from making bad decisions under pressure.</p><p><b>Leverage</b> is the advantage a trader has in a negotiation. It can come from many sources: a unique product, a strong relationship, market conditions, or the ability to deliver quickly. A trader with strong leverage can demand better terms. A trader with weak leverage must be prepared to <b>compromise</b>.</p><p>During the negotiation, both sides make <b>concessions</b>. A concession is a concession only if it costs you something. If you give something that is easy for you but valuable to the other side, it is a smart <b>trade-off</b>. The key is to identify the <b>sticking point</b> — the issue that blocks the agreement — and find a creative solution. Sometimes, changing one term (like the delivery date) can unlock the entire deal.</p><p>Finally, the goal is to <b>close the deal</b>. A deal is not closed until both parties have signed the contract and the terms are clear. A good trader knows that the negotiation is not over until the contract is signed. And after the deal is closed, the relationship continues — because in commodity trading, the same counterparties often do business again.</p>",
+  "translation": "<p>Ценовые переговоры — это сердце торговли сырьевыми товарами. Речь идёт не только о цене — речь идёт о всей <b>пакетной сделке</b>: условиях поставки, условиях оплаты, спецификациях качества и распределении рисков. Опытный трейдер знает, что <b>взаимовыгодный</b> результат лучше односторонней победы, потому что он строит долгосрочные отношения.</p><p>Перед началом переговоров трейдер должен знать свою <b>точку выхода</b> — минимальные условия, которые он готов принять. Это его <b>главный итог</b>. Если другая сторона требует больше, чем точка выхода, трейдер должен быть готов отказаться от сделки. Знание своей точки выхода даёт уверенность и предотвращает принятие плохих решений под давлением.</p><p><b>Рычаг влияния</b> — это преимущество трейдера в переговорах. Оно может исходить из многих источников: уникальный продукт, сильные отношения, рыночные условия или способность быстро доставить. Трейдер с сильным рычагом может требовать лучших условий. Трейдер со слабым рычагом должен быть готов <b>пойти на компромисс</b>.</p><p>В ходе переговоров обе стороны делают <b>уступки</b>. Уступка — это уступка только тогда, когда она чего-то вам стоит. Если вы даёте что-то, что легко для вас, но ценно для другой стороны, это умный <b>компромиссный выбор</b>. Ключ — определить <b>камень преткновения</b> — вопрос, который блокирует соглашение, — и найти творческое решение. Иногда изменение одного условия (например, даты поставки) может разблокировать всю сделку.</p><p>Наконец, цель — <b>заключить сделку</b>. Сделка не заключена, пока обе стороны не подписали контракт и условия не ясны. Хороший трейдер знает, что переговоры не закончены, пока контракт не подписан. И после заключения сделки отношения продолжаются — потому что в торговле сырьевыми товарами одни и те же контрагенты часто делают бизнес снова.</p>",
+  "exercises": {
+    "A": {
+      "note": "negotiation · concession · counter-offer · leverage · walk-away point · package deal · win-win · bottom line",
+      "items": [
+        ["The process of discussing deal terms is ___.", "negotiation"],
+        ["A ___ is a concession that costs you something.", "concession"],
+        ["A ___ is a response to an offer.", "counter-offer"],
+        ["The advantage in a negotiation is ___.", "leverage"],
+        ["The minimum acceptable conditions are the ___.", "walk-away point"],
+        ["A ___ includes multiple terms at once.", "package deal"],
+        ["A ___ outcome benefits both sides.", "win-win"],
+        ["The most important financial figure is the ___.", "bottom line"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Давайте найдём взаимовыгодное решение.", "Let's find a win-win solution."],
+        ["Какова ваша минимальная приемлемая цена?", "What is your bottom line?"],
+        ["Мы можем пойти на уступку по дате поставки.", "We can make a concession on the delivery date."],
+        ["Это моя точка выхода.", "That's my walk-away point."],
+        ["Цель переговоров — заключить сделку.", "The goal of negotiation is to close a deal."]
+      ]
+    },
+    "C": [
+      { "q": "What is a walk-away point?", "options": ["the minimum acceptable conditions", "the maximum price", "the delivery date"], "answer": "the minimum acceptable conditions" },
+      { "q": "What is leverage?", "options": ["the advantage in a negotiation", "a type of contract", "a shipping term"], "answer": "the advantage in a negotiation" },
+      { "q": "What is a win-win outcome?", "options": ["a result that benefits both sides", "a result that benefits only the seller", "a result that benefits only the buyer"], "answer": "a result that benefits both sides" },
+      { "q": "What is a sticking point?", "options": ["the issue that blocks agreement", "the final price", "the delivery date"], "answer": "the issue that blocks agreement" },
+      { "q": "What should a trader know before entering a negotiation?", "options": ["their bottom line", "the competitor's price", "the ship's name"], "answer": "their bottom line" }
+    ],
+    "tf": [
+      ["Price negotiation is only about the price.", false],
+      ["A win-win outcome builds long-term relationships.", true],
+      ["A concession should cost you something.", true],
+      ["Leverage comes only from the product quality.", false],
+      ["A deal is closed when both parties sign the contract.", true]
+    ]
+  }
+}

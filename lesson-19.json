@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 19: Section 7 Ships & Specialized Fleet",
+  "vocab": [
+    ["Section 7 ship", "/ˈsekʃən ˈsevən ʃɪp/", "судно раздела 7 — специально построенное или оборудованное для перевозки разжижающихся грузов"],
+    ["specialized fleet", "/ˈspeʃəlaɪzd fliːt/", "специализированный флот — суда, предназначенные для особых грузов"],
+    ["enhanced stability", "/ɪnˈhɑːnst stəˈbɪləti/", "усиленная остойчивость — повышенная способность судна сопротивляться опрокидыванию"],
+    ["strengthened structure", "/ˈstreŋθənd ˈstrʌktʃə/", "усиленная конструкция — усиленные элементы корпуса судна"],
+    ["longitudinal bulkhead", "/ˌlɒŋɡɪˈtjuːdɪnl ˈbʌlkhed/", "продольная переборка — перегородка вдоль судна, разделяющая трюм"],
+    ["bilge system", "/bɪldʒ ˈsɪstəm/", "осушительная система — система удаления воды из трюма"],
+    ["to certify", "/tə ˈsɜːtɪfaɪ/", "сертифицировать — официально подтверждать соответствие"],
+    ["classification society", "/ˌklæsɪfɪˈkeɪʃən səˈsaɪəti/", "классификационное общество — организация, проверяющая суда (Lloyd's, DNV)"],
+    ["stability calculation", "/stəˈbɪləti ˌkælkjʊˈleɪʃən/", "расчёт остойчивости — вычисление устойчивости судна"],
+    ["to pump out", "/tə pʌmp aʊt/", "откачивать — удалять жидкость насосом"],
+    ["ballast", "/ˈbæləst/", "балласт — вода для регулировки остойчивости судна"],
+    ["modification", "/ˌmɒdɪfɪˈkeɪʃən/", "модификация — изменение конструкции судна"]
+  ],
+  "phrases": [
+    ["«The vessel is certified as a Section 7 ship»", "«Судно сертифицировано как судно раздела 7». <i>Certified</i> = сертифицировано."],
+    ["«The longitudinal bulkhead prevents cargo from shifting»", "«Продольная переборка не даёт грузу смещаться». <i>Prevent from</i> = предотвращать."],
+    ["«The classification society approved the modification»", "«Классификационное общество одобрило модификацию». <i>Approve</i> = одобрить."],
+    ["«The ship has enhanced stability for Group A cargoes»", "«Судно имеет усиленную остойчивость для грузов группы А». <i>Enhanced</i> = усиленный."]
+  ],
+  "dialogue": [
+    ["Charterer", "We need to ship a Group A cargo with moisture above the TML. Can we use a standard bulk carrier?"],
+    ["You", "No. A standard bulk carrier cannot carry cargo with moisture above the TML. We need a Section 7 ship."],
+    ["Charterer", "What is a Section 7 ship?"],
+    ["You", "It is a specially built or modified vessel certified by a classification society. It has a strengthened structure, longitudinal bulkheads, and enhanced stability to handle liquefaction."],
+    ["Charterer", "Where can we find such a vessel?"],
+    ["You", "We need to contact shipowners who operate specialized fleets. The vessel must have a certificate from a classification society confirming compliance with Section 7."]
+  ],
+  "reading": "<p>Under the IMSBC Code, <b>Group A cargoes</b> — such as metal concentrates — are prone to liquefaction. Normally, the cargo can only be loaded if the moisture content is below the TML. But what if the cargo has a moisture content above the TML? The IMSBC Code allows it in one case: if the vessel is a <b>Section 7 ship</b>.</p><p>A <b>Section 7 ship</b> is a specially built or modified vessel that meets the requirements of Section 7 of the IMSBC Code. These requirements are designed to prevent the vessel from capsizing even if the cargo liquefies. The key features of a Section 7 ship include: <b>enhanced stability</b>, <b>strengthened structure</b>, and the presence of <b>longitudinal bulkheads</b> that prevent the cargo from shifting to one side.</p><p>The vessel must also have a reliable <b>bilge system</b> capable of <b>pumping out</b> the liquid that forms during liquefaction. In addition, the ship must have a <b>stability calculation</b> that takes into account the possibility of liquefaction. The <b>classification society</b> — such as Lloyd's Register or DNV — must <b>certify</b> the vessel as compliant with Section 7.</p><p>Operating a <b>specialized fleet</b> is expensive. The construction and <b>modification</b> of Section 7 ships cost more than standard bulk carriers. Therefore, only a limited number of vessels are available. Traders who need to ship high-moisture cargo must plan ahead and book these vessels in advance. The <b>ballast</b> system is also important: proper ballast management helps maintain stability during the voyage.</p><p>For a commodity trader, understanding Section 7 ships is essential when dealing with high-moisture cargoes. A trader who tries to load high-moisture cargo on a standard bulk carrier may face rejection, delays, or a serious accident. A trader who uses a certified Section 7 ship can ship safely, even when the cargo does not meet the standard TML requirements.</p>",
+  "translation": "<p>Согласно Кодексу ММОГ, <b>грузы группы А</b> — такие как металлические концентраты — склонны к разжижению. Обычно груз можно загружать только в том случае, если содержание влаги ниже TML. Но что делать, если содержание влаги выше TML? Кодекс ММОГ допускает это в одном случае: если судно является <b>судном раздела 7</b>.</p><p><b>Судно раздела 7</b> — это специально построенное или модифицированное судно, соответствующее требованиям Раздела 7 Кодекса ММОГ. Эти требования разработаны для предотвращения опрокидывания судна даже в случае разжижения груза. Ключевые особенности судна раздела 7 включают: <b>усиленную остойчивость</b>, <b>усиленную конструкцию</b> и наличие <b>продольных переборок</b>, которые не дают грузу смещаться на один борт.</p><p>Судно также должно иметь надёжную <b>осушительную систему</b>, способную <b>откачивать</b> жидкость, образующуюся при разжижении. Кроме того, судно должно иметь <b>расчёт остойчивости</b>, учитывающий возможность разжижения. <b>Классификационное общество</b> — такое как Lloyd's Register или DNV — должно <b>сертифицировать</b> судно как соответствующее Разделу 7.</p><p>Эксплуатация <b>специализированного флота</b> дорогостояща. Строительство и <b>модификация</b> судов раздела 7 стоят дороже, чем стандартные балкиры. Поэтому доступно ограниченное количество таких судов. Трейдеры, которым нужно перевозить грузы с высокой влажностью, должны планировать заранее и бронировать эти суда. Система <b>балласта</b> также важна: правильное управление балластом помогает поддерживать остойчивость во время рейса.</p><p>Для трейдера сырьевыми товарами понимание судов раздела 7 необходимо при работе с грузами высокой влажности. Трейдер, который пытается загрузить груз с высокой влажностью на стандартный балкир, может столкнуться с отказом, задержками или серьёзной аварией. Трейдер, который использует сертифицированное судно раздела 7, может перевозить грузы безопасно, даже если груз не соответствует стандартным требованиям TML.</p>",
+  "exercises": {
+    "A": {
+      "note": "Section 7 ship · specialized fleet · enhanced stability · longitudinal bulkhead · bilge system · classification society · stability calculation · modification",
+      "items": [
+        ["A ___ can carry cargo with moisture above the TML.", "Section 7 ship"],
+        ["A ___ is designed for special cargoes.", "specialized fleet"],
+        ["The vessel has ___ to resist capsizing.", "enhanced stability"],
+        ["The ___ prevents cargo from shifting to one side.", "longitudinal bulkhead"],
+        ["The ___ pumps out liquid from the hold.", "bilge system"],
+        ["The ___ certifies the vessel as compliant.", "classification society"],
+        ["The ___ takes into account the possibility of liquefaction.", "stability calculation"],
+        ["The ___ of the ship cost more than a standard vessel.", "modification"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Судно сертифицировано как судно раздела 7.", "The vessel is certified as a Section 7 ship."],
+        ["Продольная переборка не даёт грузу смещаться.", "The longitudinal bulkhead prevents cargo from shifting."],
+        ["Классификационное общество одобрило модификацию.", "The classification society approved the modification."],
+        ["Судно имеет усиленную остойчивость для грузов группы А.", "The ship has enhanced stability for Group A cargoes."],
+        ["Осушительная система откачивает воду из трюма.", "The bilge system pumps out water from the hold."]
+      ]
+    },
+    "C": [
+      { "q": "What is a Section 7 ship?", "options": ["a specially built or modified vessel for Group A cargoes", "a container ship", "a fishing vessel"], "answer": "a specially built or modified vessel for Group A cargoes" },
+      { "q": "What does a Section 7 ship have to prevent capsizing?", "options": ["enhanced stability and longitudinal bulkheads", "a larger engine", "more crew"], "answer": "enhanced stability and longitudinal bulkheads" },
+      { "q": "Who certifies a Section 7 ship?", "options": ["a classification society", "the shipper", "the trader"], "answer": "a classification society" },
+      { "q": "Why is a specialized fleet expensive?", "options": ["construction and modification cost more", "it uses more fuel", "it requires more crew"], "answer": "construction and modification cost more" },
+      { "q": "What is the bilge system used for?", "options": ["pumping out liquid from the hold", "loading cargo", "measuring moisture"], "answer": "pumping out liquid from the hold" }
+    ],
+    "tf": [
+      ["A standard bulk carrier can carry cargo with moisture above the TML.", false],
+      ["A Section 7 ship has enhanced stability.", true],
+      ["The longitudinal bulkhead prevents cargo from shifting.", true],
+      ["A classification society certifies the vessel.", true],
+      ["A Section 7 ship is cheaper than a standard bulk carrier.", false]
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 28: Market Analysis & Reporting",
+  "vocab": [
+    ["market analysis", "/ˈmɑːkɪt əˈnæləsɪs/", "анализ рынка — изучение рыночных условий и тенденций"],
+    ["trend", "/trend/", "тренд, тенденция — общее направление изменения рынка"],
+    ["supply and demand", "/səˈplaɪ ənd dɪˈmɑːnd/", "спрос и предложение — основные факторы цены"],
+    ["price forecast", "/praɪs ˈfɔːkɑːst/", "прогноз цены — предсказание будущей цены"],
+    ["market report", "/ˈmɑːkɪt rɪˈpɔːt/", "отчёт о рынке — документ с обзором рыночной ситуации"],
+    ["KPI (Key Performance Indicator)", "/ˌkeɪ piː ˈaɪ/", "ключевой показатель эффективности — метрика для оценки результатов"],
+    ["data", "/ˈdeɪtə/", "данные — факты и цифры для анализа"],
+    ["to monitor", "/tə ˈmɒnɪtə/", "отслеживать — наблюдать за изменениями"],
+    ["volatility", "/ˌvɒləˈtɪləti/", "волатильность — степень колебаний рынка"],
+    ["to present", "/tə prɪˈzent/", "презентовать — представлять информацию"],
+    ["stakeholder", "/ˈsteɪkhəʊldə/", "заинтересованная сторона — лицо, заинтересованное в результате"],
+    ["to analyze", "/tə ˈænəlaɪz/", "анализировать — изучать данные"]
+  ],
+  "phrases": [
+    ["«We need to analyze the market trends»", "«Нам нужно проанализировать рыночные тенденции». <i>Analyze</i> = анализировать."],
+    ["«The price forecast shows an upward trend»", "«Прогноз цены показывает восходящий тренд». <i>Upward trend</i> = восходящий тренд."],
+    ["«We monitor supply and demand daily»", "«Мы отслеживаем спрос и предложение ежедневно». <i>Monitor</i> = отслеживать."],
+    ["«The market report is presented to stakeholders»", "«Отчёт о рынке представляется заинтересованным сторонам». <i>Present</i> = представлять."]
+  ],
+  "dialogue": [
+    ["Manager", "We need a market report for next week's meeting. What are the key trends in the copper market?"],
+    ["You", "The LME price has been rising due to low supply and strong demand from China. The price forecast suggests further increases."],
+    ["Manager", "What about volatility? Are there any risks?"],
+    ["You", "Yes. There is high volatility due to geopolitical tensions. We should monitor the situation daily and prepare a contingency plan."],
+    ["Manager", "Good. Include the KPIs and the price forecast in the report. The stakeholders need to see the numbers."],
+    ["You", "I will present the report on Monday. I will also include a section on logistics risks and compliance updates."]
+  ],
+  "reading": "<p><b>Market analysis</b> is essential for commodity trading. Traders must understand the <b>supply and demand</b> dynamics, the <b>trends</b> in prices, and the risks that could affect the market. A good <b>market report</b> helps the company make informed decisions about buying, selling, and hedging.</p><p>The first step in market analysis is to collect <b>data</b>. This includes prices from the LME, production data from mines, smelter capacity, inventory levels, and economic indicators. Traders use this data to identify <b>trends</b> — for example, whether the market is in a surplus or a deficit. They also <b>monitor</b> <b>volatility</b> — the degree of price fluctuations.</p><p>A <b>price forecast</b> is a prediction of future prices. It is based on historical data, current market conditions, and expectations about supply and demand. Forecasts are not always correct, but they help traders plan their strategy. A trader who expects prices to rise may buy now and sell later. A trader who expects prices to fall may hedge or delay purchases.</p><p>The market report must be <b>presented</b> clearly to <b>stakeholders</b> — management, traders, and sometimes clients. The report should include <b>KPIs</b> (Key Performance Indicators) such as profit margins, inventory levels, and compliance metrics. It should also include a summary of risks and <b>recommendations</b> for action.</p><p>For a commodity trader, market analysis is not just about numbers — it is about understanding the business environment. A trader who <b>analyzes</b> the market carefully can anticipate changes and act before competitors. A trader who ignores the market may be caught by surprise. In commodity trading, information is power — and market analysis is the key to that power.</p>",
+  "translation": "<p><b>Анализ рынка</b> необходим для торговли сырьевыми товарами. Трейдеры должны понимать динамику <b>спроса и предложения</b>, <b>тенденции</b> цен и риски, которые могут повлиять на рынок. Хороший <b>отчёт о рынке</b> помогает компании принимать обоснованные решения о покупке, продаже и хеджировании.</p><p>Первый шаг в анализе рынка — сбор <b>данных</b>. Это включает цены с LME, данные о добыче с шахт, мощности плавильных заводов, уровни запасов и экономические показатели. Трейдеры используют эти данные, чтобы выявить <b>тенденции</b> — например, находится ли рынок в профиците или дефиците. Они также <b>отслеживают</b> <b>волатильность</b> — степень колебаний цен.</p><p><b>Прогноз цены</b> — это предсказание будущих цен. Он основан на исторических данных, текущих рыночных условиях и ожиданиях относительно спроса и предложения. Прогнозы не всегда точны, но они помогают трейдерам планировать стратегию. Трейдер, ожидающий роста цен, может купить сейчас и продать позже. Трейдер, ожидающий падения цен, может хеджировать или отложить закупки.</p><p>Отчёт о рынке должен быть чётко <b>представлен</b> <b>заинтересованным сторонам</b> — руководству, трейдерам и иногда клиентам. Отчёт должен включать <b>KPI (ключевые показатели эффективности)</b>, такие как маржа прибыли, уровни запасов и метрики комплаенса. Он также должен включать сводку рисков и <b>рекомендации</b> к действию.</p><p>Для трейдера сырьевыми товарами анализ рынка — это не просто цифры, это понимание деловой среды. Трейдер, который тщательно <b>анализирует</b> рынок, может предвидеть изменения и действовать раньше конкурентов. Трейдер, который игнорирует рынок, может быть застигнут врасплох. В торговле сырьевыми товарами информация — это сила, а анализ рынка — ключ к этой силе.</p>",
+  "exercises": {
+    "A": {
+      "note": "market analysis · trend · supply and demand · price forecast · market report · KPI · data · monitor",
+      "items": [
+        ["___ is the study of market conditions.", "market analysis"],
+        ["A ___ is the general direction of price change.", "trend"],
+        ["The price is determined by ___ and demand.", "supply"],
+        ["A ___ predicts future prices.", "price forecast"],
+        ["The ___ summarizes the market situation.", "market report"],
+        ["A ___ measures performance.", "KPI"],
+        ["Traders collect ___ from the LME.", "data"],
+        ["Traders ___ volatility daily.", "monitor"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Нам нужно проанализировать рыночные тенденции.", "We need to analyze the market trends."],
+        ["Прогноз цены показывает восходящий тренд.", "The price forecast shows an upward trend."],
+        ["Мы отслеживаем спрос и предложение ежедневно.", "We monitor supply and demand daily."],
+        ["Отчёт о рынке представляется заинтересованным сторонам.", "The market report is presented to stakeholders."],
+        ["Волатильность рынка высока из-за геополитических рисков.", "Market volatility is high due to geopolitical risks."]
+      ]
+    },
+    "C": [
+      { "q": "What is market analysis?", "options": ["the study of market conditions and trends", "the shipping of cargo", "the signing of contracts"], "answer": "the study of market conditions and trends" },
+      { "q": "What is a trend?", "options": ["the general direction of price change", "a type of cargo", "a shipping document"], "answer": "the general direction of price change" },
+      { "q": "What is a price forecast?", "options": ["a prediction of future prices", "a historical price", "a penalty"], "answer": "a prediction of future prices" },
+      { "q": "What is a KPI?", "options": ["a key performance indicator", "a type of contract", "a shipping route"], "answer": "a key performance indicator" },
+      { "q": "What is volatility?", "options": ["the degree of price fluctuations", "the volume of cargo", "the exchange rate"], "answer": "the degree of price fluctuations" }
+    ],
+    "tf": [
+      ["Market analysis helps traders make informed decisions.", true],
+      ["A price forecast is always correct.", false],
+      ["Traders monitor volatility daily.", true],
+      ["A market report should include KPIs.", true],
+      ["Information is not important in commodity trading.", false]
+    ]
+  }
+}

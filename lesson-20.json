@@ -1,0 +1,70 @@
+{
+  "title": "Lesson 20: Port Handling & Terminal Operations",
+  "vocab": [
+    ["terminal", "/ˈtɜːmɪnl/", "терминал — место в порту для погрузки, выгрузки и хранения грузов"],
+    ["crane", "/kreɪn/", "кран — подъёмное устройство для перемещения грузов"],
+    ["loading", "/ˈləʊdɪŋ/", "погрузка — процесс загрузки груза на судно"],
+    ["discharge", "/dɪsˈtʃɑːdʒ/", "выгрузка — процесс разгрузки судна"],
+    ["stockpile", "/ˈstɒkpaɪl/", "штабель — складированный запас сыпучего груза"],
+    ["conveyor", "/kənˈveɪə/", "конвейер — устройство для непрерывной транспортировки груза"],
+    ["hopper", "/ˈhɒpə/", "бункер — ёмкость для загрузки сыпучего груза"],
+    ["weighbridge", "/ˈweɪbrɪdʒ/", "весовая — платформа для взвешивания грузов"],
+    ["port authority", "/pɔːt ɔːˈθɒrəti/", "портовая администрация — орган управления портом"],
+    ["berth", "/bɜːθ/", "причал — место стоянки судна в порту"],
+    ["to handle", "/tə ˈhændl/", "обрабатывать — выполнять операции с грузом"],
+    ["turnaround time", "/ˈtɜːnəraʊnd taɪm/", "время оборота — время от прибытия судна до его отхода"]
+  ],
+  "phrases": [
+    ["«The crane is loading the cargo onto the vessel»", "«Кран загружает груз на судно». <i>Load onto</i> = грузить на."],
+    ["«The cargo is stored in a stockpile at the terminal»", "«Груз хранится в штабеле на терминале». <i>Stockpile</i> = штабель."],
+    ["«The vessel is waiting for a free berth»", "«Судно ждёт свободный причал». <i>Berth</i> = причал."],
+    ["«We need to reduce the turnaround time»", "«Нам нужно сократить время оборота судна». <i>Turnaround time</i> = время оборота."]
+  ],
+  "dialogue": [
+    ["Port Manager", "Your vessel will arrive at the terminal tomorrow morning. The berth is ready. How much cargo do you have?"],
+    ["You", "We have 25,000 tonnes of copper concentrate. The cargo is in the stockpile near the conveyor."],
+    ["Port Manager", "Good. We will use the crane to load the cargo. The weighing will be done at the weighbridge before loading."],
+    ["You", "Can we reduce the turnaround time? We have a tight schedule."],
+    ["Port Manager", "We will try. But the port authority must approve the berth allocation and the loading plan. If everything goes well, the vessel can depart within 24 hours."]
+  ],
+  "reading": "<p>A <b>terminal</b> is the place in a port where cargo is loaded, discharged, and stored. In commodity trading, terminals are essential because they provide the infrastructure for handling bulk cargoes such as metal concentrates. The terminal has <b>cranes</b>, <b>conveyors</b>, <b>hoppers</b>, and <b>stockpiles</b> — all designed to move large volumes of material efficiently.</p><p>The <b>loading</b> process starts when the cargo arrives at the terminal. It may be stored in a <b>stockpile</b> or delivered directly from trucks or trains. The cargo is then weighed at a <b>weighbridge</b> and transferred to a <b>hopper</b>. From the hopper, a <b>conveyor</b> moves the material to the <b>crane</b>, which loads it into the ship's hold. The <b>discharge</b> process is similar, but in reverse: the crane unloads the cargo from the ship and moves it to the terminal.</p><p>The <b>port authority</b> manages the port operations. It allocates <b>berths</b> to vessels, approves loading and discharge plans, and ensures that safety and environmental regulations are followed. The <b>berth</b> is the place where the ship is moored. The availability of berths is critical — if a ship waits too long for a berth, the <b>turnaround time</b> increases, and demurrage charges may apply.</p><p><b>Turnaround time</b> is the total time a vessel spends in the port, from arrival to departure. It includes waiting for a berth, loading or discharging cargo, and completing customs formalities. Reducing turnaround time is a key goal for traders and shipowners, because a faster turnaround means lower costs and higher efficiency.</p><p>For a commodity trader, understanding port operations is essential. The trader must know which terminals can <b>handle</b> the specific cargo, what equipment is available, and how long the operations will take. A trader who plans port operations carefully can avoid delays, reduce costs, and ensure that the cargo arrives on time.</p>",
+  "translation": "<p><b>Терминал</b> — это место в порту, где груз загружается, выгружается и хранится. В торговле сырьевыми товарами терминалы необходимы, потому что они обеспечивают инфраструктуру для обработки навалочных грузов, таких как металлические концентраты. На терминале есть <b>краны</b>, <b>конвейеры</b>, <b>бункеры</b> и <b>штабеля</b> — всё это предназначено для эффективного перемещения больших объёмов материала.</p><p>Процесс <b>погрузки</b> начинается, когда груз прибывает на терминал. Он может храниться в <b>штабеле</b> или доставляться напрямую с грузовиков или поездов. Затем груз взвешивается на <b>весовой</b> и перемещается в <b>бункер</b>. Из бункера <b>конвейер</b> перемещает материал к <b>крану</b>, который загружает его в трюм судна. Процесс <b>выгрузки</b> аналогичен, но в обратном порядке: кран выгружает груз с судна и перемещает его на терминал.</p><p><b>Портовая администрация</b> управляет портовыми операциями. Она распределяет <b>причалы</b> между судами, утверждает планы погрузки и выгрузки и следит за соблюдением правил безопасности и экологических норм. <b>Причал</b> — это место, где судно стоит на привязи. Доступность причалов критически важна — если судно слишком долго ждёт причал, <b>время оборота</b> увеличивается, и могут применяться штрафы за демередж.</p><p><b>Время оборота</b> — это общее время, которое судно проводит в порту, от прибытия до отхода. Оно включает ожидание причала, погрузку или выгрузку груза и завершение таможенных формальностей. Сокращение времени оборота — ключевая цель для трейдеров и судовладельцев, потому что более быстрое время оборота означает более низкие затраты и более высокую эффективность.</p><p>Для трейдера сырьевыми товарами понимание портовых операций необходимо. Трейдер должен знать, какие терминалы могут <b>обрабатывать</b> конкретный груз, какое оборудование доступно и сколько времени займут операции. Трейдер, который тщательно планирует портовые операции, может избежать задержек, снизить затраты и обеспечить своевременное прибытие груза.</p>",
+  "exercises": {
+    "A": {
+      "note": "terminal · crane · loading · discharge · stockpile · conveyor · berth · turnaround time",
+      "items": [
+        ["The ___ is the place for loading and storing cargo.", "terminal"],
+        ["The ___ lifts the cargo onto the ship.", "crane"],
+        ["The ___ is the process of loading the ship.", "loading"],
+        ["The ___ is the process of unloading the ship.", "discharge"],
+        ["The cargo is stored in a ___.", "stockpile"],
+        ["The ___ moves material continuously.", "conveyor"],
+        ["The vessel is moored at the ___.", "berth"],
+        ["The ___ is the total time a ship spends in port.", "turnaround time"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Кран загружает груз на судно.", "The crane is loading the cargo onto the vessel."],
+        ["Груз хранится в штабеле на терминале.", "The cargo is stored in a stockpile at the terminal."],
+        ["Судно ждёт свободный причал.", "The vessel is waiting for a free berth."],
+        ["Нам нужно сократить время оборота судна.", "We need to reduce the turnaround time."],
+        ["Портовая администрация управляет портовыми операциями.", "The port authority manages port operations."]
+      ]
+    },
+    "C": [
+      { "q": "What is a terminal?", "options": ["a place for loading and storing cargo", "a type of ship", "a customs document"], "answer": "a place for loading and storing cargo" },
+      { "q": "What is a stockpile?", "options": ["a stored pile of bulk cargo", "a type of crane", "a shipping document"], "answer": "a stored pile of bulk cargo" },
+      { "q": "What is the berth?", "options": ["the place where the ship is moored", "the cargo hold", "the loading plan"], "answer": "the place where the ship is moored" },
+      { "q": "What does turnaround time include?", "options": ["waiting for berth, loading, and customs", "only the voyage", "only the loading"], "answer": "waiting for berth, loading, and customs" },
+      { "q": "Who manages port operations?", "options": ["the port authority", "the trader", "the shipper"], "answer": "the port authority" }
+    ],
+    "tf": [
+      ["A terminal has cranes and conveyors.", true],
+      ["A stockpile is a type of ship.", false],
+      ["Turnaround time includes waiting for a berth.", true],
+      ["The port authority allocates berths to vessels.", true],
+      ["Reducing turnaround time increases costs.", false]
+    ]
+  }
+}
