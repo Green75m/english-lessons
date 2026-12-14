@@ -1,0 +1,71 @@
+{
+  "title": "Lesson 8: TC/RC — Treatment and Refining Charges",
+  "vocab": [
+    ["TC/RC", "/tiː siː / ɑː siː/", "плата за переработку и рафинирование — комиссия завода за переработку концентрата"],
+    ["treatment charge", "/ˈtriːtmənt tʃɑːdʒ/", "плата за переработку — часть TC за обработку руды"],
+    ["refining charge", "/rɪˈfaɪnɪŋ tʃɑːdʒ/", "плата за рафинирование — часть RC за очистку металла"],
+    ["smelter", "/ˈsmeltə/", "плавильный завод — предприятие, перерабатывающее концентрат"],
+    ["spot market", "/spɒt ˈmɑːkɪt/", "спотовый рынок — рынок текущих, немедленных сделок"],
+    ["benchmark", "/ˈbentʃmɑːk/", "эталон — ориентир для сравнения цен"],
+    ["negative TC", "/ˈneɡətɪv tiː siː/", "отрицательная плата — ситуация, когда продавец доплачивает заводу"],
+    ["to process", "/tə ˈprəʊses/", "перерабатывать — обрабатывать сырьё"],
+    ["capacity", "/kəˈpæsəti/", "мощность — максимальный объём переработки"],
+    ["surcharge", "/ˈsɜːtʃɑːdʒ/", "надбавка — дополнительная плата сверх базовой"],
+    ["to negotiate", "/nɪˈɡəʊʃieɪt/", "вести переговоры — обсуждать условия"],
+    ["long-term contract", "/ˌlɒŋ ˈtɜːm ˈkɒntrækt/", "долгосрочный контракт — соглашение на длительный срок"]
+  ],
+  "phrases": [
+    ["«TC/RC are currently negative»", "«Плата за переработку (TC/RC) в настоящее время отрицательная». <i>Negative</i> /ˈneɡətɪv/ = отрицательный."],
+    ["«The smelter charges a treatment fee»", "«Завод взимает плату за переработку». <i>Charge</i> /tʃɑːdʒ/ = взимать плату."],
+    ["«The benchmark TC is set by long-term contracts»", "«Эталонная плата устанавливается долгосрочными контрактами». <i>Benchmark</i> = эталон."],
+    ["«Smelter capacity is growing faster than supply»", "«Мощности заводов растут быстрее, чем предложение». <i>Capacity</i> = мощность."]
+  ],
+  "dialogue": [
+    ["Buyer", "We have an offer for copper concentrate. What is the TC/RC?"],
+    ["You", "The current benchmark TC is around $80 per tonne, but the spot market is much lower."],
+    ["Buyer", "I heard that TC has gone negative recently. Is that true?"],
+    ["You", "Yes. Because concentrate is scarce and smelter capacity is growing, some deals have negative TC. The seller pays the smelter to take the cargo."],
+    ["Buyer", "That's a tough market for sellers. Can we negotiate a better TC in a long-term contract?"],
+    ["You", "We can try. Long-term contracts often have better terms than the spot market. But the volume must be large."]
+  ],
+  "reading": "<p><b>TC/RC</b> (Treatment and Refining Charges) are the fees that a <b>smelter</b> charges to <b>process</b> metal concentrate. The <b>treatment charge</b> (TC) is the fee for processing the ore. The <b>refining charge</b> (RC) is the fee for purifying the metal. Together, they are the smelter's main source of income — the difference between what it pays for the concentrate and what it sells the refined metal for.</p><p>TC/RC are usually expressed in dollars per tonne of concentrate (TC) and cents per pound of metal (RC). They are determined by the market: the <b>benchmark</b> is set by annual <b>long-term contracts</b> between major miners and smelters. The <b>spot market</b> — where individual cargoes are traded — often has different prices, which can be higher or lower than the benchmark.</p><p>In recent years, the market has changed dramatically. Because concentrate is scarce and smelter <b>capacity</b> has grown, TC/RC have fallen. In some cases, they have become <b>negative</b>: the seller pays the smelter to take the cargo. This is a remarkable situation. Normally, the smelter pays for the right to process the ore. But when there is too much smelter capacity and not enough concentrate, the balance of power shifts to the smelter.</p><p>For traders, TC/RC are a critical component of the price calculation. A difference of $10 per tonne in TC can change the profitability of a deal by hundreds of thousands of dollars on a large cargo. Traders must <b>negotiate</b> TC/RC carefully, considering not only the price but also the smelter's reliability, the quality of the concentrate, and the length of the contract.</p><p>There is also a <b>surcharge</b> in some cases. If the concentrate contains impurities above certain limits, the smelter may charge an additional fee for handling. This is why traders must understand the chemical composition of the cargo before agreeing to the TC/RC. In the end, TC/RC are not just a number — they are the result of a complex negotiation between miners, smelters, and traders.</p>",
+  "translation": "<p><b>TC/RC</b> (плата за переработку и рафинирование) — это комиссия, которую <b>плавильный завод</b> взимает за <b>переработку</b> металлического концентрата. <b>Плата за переработку</b> (TC) — это комиссия за обработку руды. <b>Плата за рафинирование</b> (RC) — это комиссия за очистку металла. Вместе они являются основным источником дохода завода — разница между тем, что он платит за концентрат, и тем, что он получает за рафинированный металл.</p><p>TC/RC обычно выражаются в долларах за тонну концентрата (TC) и центах за фунт металла (RC). Они определяются рынком: <b>эталон</b> устанавливается ежегодными <b>долгосрочными контрактами</b> между крупными шахтами и заводами. <b>Спотовый рынок</b> — где торгуются отдельные партии — часто имеет другие цены, которые могут быть выше или ниже эталона.</p><p>В последние годы рынок кардинально изменился. Поскольку концентрата мало, а <b>мощности</b> заводов выросли, TC/RC упали. В некоторых случаях они стали <b>отрицательными</b>: продавец платит заводу, чтобы тот взял груз. Это примечательная ситуация. Обычно завод платит за право перерабатывать руду. Но когда мощностей слишком много, а концентрата недостаточно, баланс сил смещается в пользу завода.</p><p>Для трейдеров TC/RC являются критическим компонентом расчёта цены. Разница в 10 долларов за тонну в TC может изменить прибыльность сделки на сотни тысяч долларов на крупной партии. Трейдеры должны тщательно <b>вести переговоры</b> по TC/RC, учитывая не только цену, но и надёжность завода, качество концентрата и срок контракта.</p><p>В некоторых случаях также есть <b>надбавка</b>. Если концентрат содержит примеси выше определённых пределов, завод может взимать дополнительную плату за обработку. Именно поэтому трейдеры должны понимать химический состав груза перед согласованием TC/RC. В конечном счёте TC/RC — это не просто число, а результат сложных переговоров между шахтами, заводами и трейдерами.</p>",
+  "exercises": {
+    "A": {
+      "note": "TC/RC · treatment charge · refining charge · smelter · spot market · benchmark · negative TC · capacity",
+      "items": [
+        ["The fee for processing ore is the ___.", "TC/RC"],
+        ["The ___ is the fee for processing the ore.", "treatment charge"],
+        ["The ___ is the fee for purifying the metal.", "refining charge"],
+        ["The ___ charges the fee to process the concentrate.", "smelter"],
+        ["The ___ is where individual cargoes are traded.", "spot market"],
+        ["The ___ is set by long-term contracts.", "benchmark"],
+        ["When the seller pays the smelter, TC is ___.", "negative"],
+        ["Smelter ___ has grown faster than concentrate supply.", "capacity"]
+      ]
+    },
+    "B": {
+      "items": [
+        ["Плата за переработку (TC/RC) в настоящее время отрицательная.", "TC/RC are currently negative."],
+        ["Завод взимает плату за переработку.", "The smelter charges a treatment fee."],
+        ["Эталонная плата устанавливается долгосрочными контрактами.", "The benchmark TC is set by long-term contracts."],
+        ["Мощности заводов растут быстрее, чем предложение.", "Smelter capacity is growing faster than supply."],
+        ["Разница в 10 долларов за тонну может изменить прибыльность сделки.", "A difference of $10 per tonne can change the profitability of a deal."]
+      ]
+    },
+    "C": [
+      { "q": "What does TC/RC stand for?", "options": ["Treatment and Refining Charges", "Total Cost and Revenue", "Transport and Cargo"], "answer": "Treatment and Refining Charges" },
+      { "q": "Who pays TC/RC?", "options": ["the miner or trader", "the smelter", "the buyer"], "answer": "the miner or trader" },
+      { "q": "What happens when concentrate is scarce and smelter capacity is high?", "options": ["TC/RC become negative", "TC/RC increase", "TC/RC stay the same"], "answer": "TC/RC become negative" },
+      { "q": "What is the benchmark TC/RC set by?", "options": ["long-term contracts", "the spot market", "the government"], "answer": "long-term contracts" },
+      { "q": "What can trigger a surcharge?", "options": ["impurities above limits", "high grade", "low moisture"], "answer": "impurities above limits" }
+    ],
+    "tf": [
+      ["TC/RC are the smelter's main source of income.", true],
+      ["TC/RC are always positive.", false],
+      ["The spot market often has different prices than the benchmark.", true],
+      ["Negative TC means the smelter pays the seller.", false],
+      ["Impurities can trigger an additional surcharge.", true]
+    ]
+  }
+}
